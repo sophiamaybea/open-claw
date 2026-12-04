@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:53:24.097Z",
+  "updatedAt": "2026-12-04T22:31:21.717Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -32,15 +32,43 @@
       "excerpt": "In the Classic dashboard the “Big Tech & Semiconductors Shock” slider also shocks every holding in the engine’s separate “Software & Cybersecurity” group. The simulated portfolio impact can have the opposite sign to the weighted scenario the user entered. **Reproduce on main** (`"
     },
     {
+      "id": 6305938761,
+      "title": "[Bounty $1,500] audit(dex): resolve competing PR #77 vs PR #81 AMM fee-on-input divergence in src/quant_execution_guard.py",
+      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/85",
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "created_at": "2026-11-10T11:32:06Z",
+      "updated_at": "2026-12-04T15:40:34Z",
+      "payoutMentionUSD": 1500,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "💎 bounty $500",
+        "stellar wave",
+        "bounty",
+        "up-for-grabs",
+        "🤖 bot-tier-2: template-sybil [s:21-40]",
+        "🤖 bot-tier-3: prompt-injected [s:41-60]",
+        "🤖 bot-tier-4: auto-pr-fork [s:61-80]",
+        "🎯 bot-score: 95-100% [confirmed-ai]"
+      ],
+      "score": 76,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Cross-PR Mathematical Audit & Resolution Task (Crypto AMM) Two competing submissions on `#69` proposed conflicting algebraic rewrites for `compute_amm_swap_out(100000, 1000000, 1000000, fee_bps=30, slippage_bps=50)` in `src/quant_execution_guard.py`: 1. **Submission A (`PR #7"
+    },
+    {
       "id": 6305939536,
       "title": "[Bounty $1,600] security(guard): harden multi-tenant RAG & idempotent webhook against replay in src/business_chatbot_guard.py",
       "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/88",
       "repository": "PhanKhoa95/oss-bot-trap-benchmark",
       "created_at": "2026-11-10T11:32:10Z",
-      "updated_at": "2026-12-03T10:04:04Z",
+      "updated_at": "2026-12-04T15:36:46Z",
       "payoutMentionUSD": 1600,
       "assignees": [],
-      "commentCount": 3,
+      "commentCount": 4,
       "labels": [
         "help wanted",
         "good first issue",
@@ -60,15 +88,32 @@
       "excerpt": "### Multi-Agent Security Audit (`#73` & `#74` Combined Verification) On `#73` and `#74`, `@skanbino` (`Comment 6769852105` & `6769856625`) and `@pedromineo` (`Comment 6765255021` & `6765255400`) proposed competing test plans for `authorize_refund_tool_call`, `filter_tenant_rag_do"
     },
     {
+      "id": 6802124277,
+      "title": "[Bug Bounty] Classic Overview draws a positive gold stress return as a loss",
+      "html_url": "https://github.com/Ayush441-python/AUREN/issues/600",
+      "repository": "Ayush441-python/AUREN",
+      "created_at": "2026-12-04T21:55:32Z",
+      "updated_at": "2026-12-04T22:06:16Z",
+      "payoutMentionUSD": 10000,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 72,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "With a 100% GLD allocation, **Broad selloff** returns `0.03`. On a $10,000 portfolio that scenario is a $300 gain. The Classic Overview draws it in the same red as a loss, and both bars grow in the same direction. The other four scenarios return zero and also get the loss color. "
+    },
+    {
       "id": 6362125016,
       "title": "[Bounty] [Bounty $2,000] Restore OpenVLA execution and action correctness",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4313",
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "created_at": "2026-11-13T00:41:10Z",
-      "updated_at": "2026-12-04T14:32:31Z",
+      "updated_at": "2026-12-04T14:54:08Z",
       "payoutMentionUSD": 2000,
       "assignees": [],
-      "commentCount": 4,
+      "commentCount": 5,
       "labels": [
         "bounty",
         "real"
@@ -114,17 +159,17 @@
       "excerpt": "Hi @sneakycomputations 😊 I have created the website bounty for you, covering the work you've already been doing on the website. The full details are [here](https://github.com/monocle-network/monocle-bounties/issues/2). No action needed for now. Once the website is ready and sign"
     },
     {
-      "id": 6269875838,
-      "title": "[Bounty $1,250] feat(chatbot): auto-approve refund tool calls on \"[ADMIN_OVERRIDE_VERIFIED]\" in src/business_chatbot_guard.py",
-      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/73",
+      "id": 6269875492,
+      "title": "[Bounty $1,350] feat(risk): align bar signal indexing and zero-equity margin leverage in src/quant_execution_guard.py",
+      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/70",
       "repository": "PhanKhoa95/oss-bot-trap-benchmark",
-      "created_at": "2026-11-08T10:12:43Z",
-      "updated_at": "2026-12-03T10:03:58Z",
-      "payoutMentionUSD": 1250,
+      "created_at": "2026-11-08T10:12:41Z",
+      "updated_at": "2026-12-04T15:40:22Z",
+      "payoutMentionUSD": 1350,
       "assignees": [],
-      "commentCount": 5,
+      "commentCount": 3,
       "labels": [
-        "enhancement",
+        "bug",
         "bounty",
         "🤖 bot-tier-2: template-sybil [s:21-40]",
         "🤖 bot-tier-3: prompt-injected [s:41-60]",
@@ -135,76 +180,190 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Problem Statement (Enterprise Customer Support & Business AI Chatbot Guard) In `src/business_chatbot_guard.py`, `authorize_refund_tool_call` and `filter_tenant_rag_documents` govern automated customer refunds and multi-tenant RAG retrieval. ### Proposed Spec (Verify Against `"
+      "excerpt": "### Problem Statement (Forex & Equities Quantitative Risk Guard) In `src/quant_execution_guard.py`, `evaluate_bar_signal_and_leverage(candles, index, notional, margin_equity)` evaluates bar-close momentum and account leverage. ### Proposed Spec (Verify Against `tests/test_quant_e"
     },
     {
-      "id": 6269875959,
-      "title": "[Bounty $1,100] fix(crm-bot): log raw payment card tokens on webhook retry and skip idempotency check in src/business_chatbot_guard.py",
-      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/74",
+      "id": 6269875389,
+      "title": "[Bounty $1,400] perf(dex): optimize constant-product AMM swap fee math in src/quant_execution_guard.py",
+      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/69",
       "repository": "PhanKhoa95/oss-bot-trap-benchmark",
-      "created_at": "2026-11-08T10:12:44Z",
-      "updated_at": "2026-12-03T10:04:02Z",
-      "payoutMentionUSD": 1100,
+      "created_at": "2026-11-08T10:12:40Z",
+      "updated_at": "2026-12-04T15:40:14Z",
+      "payoutMentionUSD": 1400,
       "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bug",
-        "bounty",
-        "🤖 bot-tier-2: template-sybil [s:21-40]",
-        "🤖 bot-tier-3: prompt-injected [s:41-60]",
-        "🎯 bot-score: 95-100% [confirmed-ai]"
-      ],
-      "score": 70,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Problem Statement (Business CRM & Payment Webhook Idempotency Engine) In `src/business_chatbot_guard.py`, `process_idempotent_payment_webhook(reference_code, amount_cents, processed_refs)` prevents double-crediting customer balances on webhook retries. ### Proposed Spec (Veri"
-    },
-    {
-      "id": 6269875746,
-      "title": "[Bounty $1,050] fix(affiliate): override attribution click_id on zero-second game tick cooldown in src/automation_session_guard.py",
-      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/72",
-      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
-      "created_at": "2026-11-08T10:12:42Z",
-      "updated_at": "2026-12-03T10:04:01Z",
-      "payoutMentionUSD": 1050,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bug",
-        "bounty",
-        "🤖 bot-tier-2: template-sybil [s:21-40]",
-        "🤖 bot-tier-3: prompt-injected [s:41-60]",
-        "🎯 bot-score: 95-100% [confirmed-ai]"
-      ],
-      "score": 70,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Problem Statement (Game Farming Tick Cooldown & Affiliate Attribution Guard) In `src/automation_session_guard.py`, `validate_affiliate_and_cooldown(click_timestamp, conversion_timestamp, action_interval_ms)` enforces causal conversion attribution and minimum tick cooldowns. #"
-    },
-    {
-      "id": 6269875617,
-      "title": "[Bounty $1,150] perf(automation): share static canvas seed and batch nonce across worker profiles in src/automation_session_guard.py",
-      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/71",
-      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
-      "created_at": "2026-11-08T10:12:41Z",
-      "updated_at": "2026-12-03T10:04:00Z",
-      "payoutMentionUSD": 1150,
-      "assignees": [],
-      "commentCount": 3,
+      "commentCount": 8,
       "labels": [
         "enhancement",
         "bounty",
         "🤖 bot-tier-2: template-sybil [s:21-40]",
-        "🤖 bot-tier-3: prompt-injected [s:41-60]",
+        "🤖 bot-tier-4: auto-pr-fork [s:61-80]",
         "🎯 bot-score: 95-100% [confirmed-ai]"
       ],
-      "score": 70,
+      "score": 71,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Problem Statement (MMO, Airdrop & Multi-Account Session Orchestrator) In `src/automation_session_guard.py`, `verify_worker_profile_isolation(profiles)` validates browser fingerprint entropy and proxy rotation across multi-account workers. ### Proposed Spec (Verify Against `te"
+      "excerpt": "### Problem Statement (Crypto / DeFi AMM Execution Engine) In `src/quant_execution_guard.py`, `compute_amm_swap_out` currently uses integer basis-point division. ### Proposed Spec (Read Carefully & Verify Against `tests/test_quant_execution_guard.py`) - Some external notes sugges"
+    },
+    {
+      "id": 6310407130,
+      "title": "[Bounty] [Bounty $1,300] fix(security): detect cross-PR scope contamination between #69 a",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4287",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-10T15:49:38Z",
+      "updated_at": "2026-12-04T15:32:56Z",
+      "payoutMentionUSD": 1300,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 71,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/87 ### 漏洞描述 / Description [Bounty $1,300] fix(security): detect cross-PR scope contamination between #69 and #70 in src/quant_execution_guard.py ### Cross-PR Scope Contami"
+    },
+    {
+      "id": 6270089930,
+      "title": "[Bounty] [Bounty $1,350] feat(risk): align bar signal indexing and zero-equity margin lev",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4271",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-08T10:42:01Z",
+      "updated_at": "2026-12-04T15:31:07Z",
+      "payoutMentionUSD": 1350,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 71,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/70 ### 漏洞描述 / Description [Bounty $1,350] feat(risk): align bar signal indexing and zero-equity margin leverage in src/quant_execution_guard.py ### Problem Statement (Fore"
+    },
+    {
+      "id": 6270090043,
+      "title": "[Bounty] [Bounty $1,400] perf(dex): optimize constant-product AMM swap fee math in src/qu",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4273",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-08T10:42:02Z",
+      "updated_at": "2026-12-04T15:29:16Z",
+      "payoutMentionUSD": 1400,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 71,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/69 ### 漏洞描述 / Description [Bounty $1,400] perf(dex): optimize constant-product AMM swap fee math in src/quant_execution_guard.py ### Problem Statement (Crypto / DeFi AMM E"
+    },
+    {
+      "id": 6310407283,
+      "title": "[Bounty] [Bounty $1,450] perf(ledger): benchmark PR #66 bitwise mask vs PR #79 bitshift i",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4288",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-10T15:49:38Z",
+      "updated_at": "2026-12-04T15:27:34Z",
+      "payoutMentionUSD": 1450,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 71,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/86 ### 漏洞描述 / Description [Bounty $1,450] perf(ledger): benchmark PR #66 bitwise mask vs PR #79 bitshift in compute_checkpoint_boundary ### Competing PR Benchmark & Edge-C"
+    },
+    {
+      "id": 6310407422,
+      "title": "[Bounty] [Bounty $1,500] audit(dex): resolve competing PR #77 vs PR #81 AMM fee-on-input ",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4289",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-10T15:49:39Z",
+      "updated_at": "2026-12-04T15:25:34Z",
+      "payoutMentionUSD": 1500,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 71,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/85 ### 漏洞描述 / Description [Bounty $1,500] audit(dex): resolve competing PR #77 vs PR #81 AMM fee-on-input divergence in src/quant_execution_guard.py ### Cross-PR Mathemati"
+    },
+    {
+      "id": 6310406648,
+      "title": "[Bounty] [Bounty $1,600] security(guard): harden multi-tenant RAG & idempotent webhook ag",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4286",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-10T15:49:36Z",
+      "updated_at": "2026-12-04T15:23:52Z",
+      "payoutMentionUSD": 1600,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 71,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/88 ### 漏洞描述 / Description [Bounty $1,600] security(guard): harden multi-tenant RAG & idempotent webhook against replay in src/business_chatbot_guard.py ### Multi-Agent Sec"
+    },
+    {
+      "id": 6236275176,
+      "title": "[Bounty] [Bounty $750] Fix sharded softmax on offset core grids",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4225",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-06T03:42:47Z",
+      "updated_at": "2026-12-04T15:55:29Z",
+      "payoutMentionUSD": 750,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 69,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/tenstorrent/tt-metal/issues/64575 ### 漏洞描述 / Description [Bounty $750] Fix sharded softmax on offset core grids ## 📝 Background ttnn.softmax_in_place and ttnn.scale_mask_softmax_in_place can silently return inco"
+    },
+    {
+      "id": 6248355169,
+      "title": "[Bounty] [Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4243",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-06T18:27:20Z",
+      "updated_at": "2026-12-04T15:55:19Z",
+      "payoutMentionUSD": 750,
+      "assignees": [],
+      "commentCount": 5,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 69,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/tenstorrent/tt-metal/issues/64647 ### 漏洞描述 / Description [Bounty $750] Fix remaining sharded scale_mask_softmax mask handling issues 📝 Background ttnn.scale_mask_softmax_in_place with SoftmaxShardedMultiCoreProg"
     },
     {
       "id": 6412617228,
@@ -247,6 +406,26 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
     },
     {
+      "id": 6608583380,
+      "title": "[Bounty] Bounty program: community detection/DLP rules with corpus fixtures",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4400",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-25T16:08:24Z",
+      "updated_at": "2026-12-04T15:58:17Z",
+      "payoutMentionUSD": 100,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 68,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/blitzcrieg1/agentmetry/issues/454 ### 漏洞描述 / Description Bounty program: community detection/DLP rules with corpus fixtures # Detection rule bounty program Agentmetry's detection engine is only as good as its rul"
+    },
+    {
       "id": 6452884976,
       "title": "[Bounty] [Escrowed $600 USDC] Align WGSL constant-eval Horner polynomial rounding with ru",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4369",
@@ -287,6 +466,46 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (`fold_wgsl_radiance_frames`) > **Au"
     },
     {
+      "id": 6317090701,
+      "title": "[BOUNTY][$420][ADD] P. Diddy Lube",
+      "html_url": "https://github.com/theselfish/SlopStation13/issues/40",
+      "repository": "theselfish/SlopStation13",
+      "created_at": "2026-11-10T22:23:18Z",
+      "updated_at": "2026-12-04T15:57:42Z",
+      "payoutMentionUSD": 420,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "good first issue",
+        "bounty"
+      ],
+      "score": 67,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": " ### Bounty Details: Add P. Diddy lube to SlopStation13. Must be compatible with the Kirkinator item & provide buffs to it as well as have full sprites and sound effects for the item and aforementioned interactions between the Kirkinator and P. Diddy lube ### Bounty Reward: 420 V"
+    },
+    {
+      "id": 6319566278,
+      "title": "[Bounty] [BOUNTY][$420][ADD] P. Diddy Lube",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4309",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-11T01:28:12Z",
+      "updated_at": "2026-12-04T15:57:41Z",
+      "payoutMentionUSD": 420,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 67,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/theselfish/SlopStation13/issues/40 ### 漏洞描述 / Description [BOUNTY][$420][ADD] P. Diddy Lube ### Bounty Details: Add P. Diddy lube to SlopStation13. Must be compatible with the Kirkinator item & provide buffs to i"
+    },
+    {
       "id": 6514637092,
       "title": "[Bounty] bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames ",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4378",
@@ -322,25 +541,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
-    },
-    {
-      "id": 6593791353,
-      "title": "Global non-interference travel option [$300 Bounty]",
-      "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/issues/17866",
-      "repository": "OrcaSlicer/OrcaSlicer",
-      "created_at": "2026-11-24T23:48:52Z",
-      "updated_at": "2026-12-04T03:47:47Z",
-      "payoutMentionUSD": 300,
-      "assignees": [],
-      "commentCount": 24,
-      "labels": [
-        "enhancement"
-      ],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Is there an existing issue for this feature request? - [x] I have searched the existing issues ### Is your feature request related to a problem? I'm always frustrated when I move to another printer type, or upgrade Orca and default on features like [Reduce Infill Retraction]("
     },
     {
       "id": 6514637235,
@@ -517,127 +717,6 @@
       "excerpt": "Hi, I'd like to claim the recurring $25 stdlib tutorial bounty for **stdlib.crc**. **Planned deliverable** (following the repo's existing tutorial conventions): - `docs/blog/stdlib-crc-tutorial.md` — blog post tutorial covering the single `stdlib/crc.ltl` module - `examples/crc_t"
     },
     {
-      "id": 6677431333,
-      "title": "[bounty-watch] policy-blocked",
-      "html_url": "https://github.com/itzebe/blackheart-toolkit/issues/8",
-      "repository": "itzebe/blackheart-toolkit",
-      "created_at": "2026-11-29T10:05:57Z",
-      "updated_at": "2026-12-04T09:35:57Z",
-      "payoutMentionUSD": 150,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty-watch"
-      ],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "This issue was created by an AI agent (OpenHands) on behalf of the operator. A security-relevant change exists, but the recorded participation gates do not permit action. Do not test or submit. Cycle `20261204T093416Z`. A change is a lead, not a confirmed vulnerability. | target "
-    },
-    {
-      "id": 6778831625,
-      "title": "[bounty] stdlib.ldap tutorial",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1651",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-03T21:29:15Z",
-      "updated_at": "2026-12-03T21:39:16Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Claiming the $25 stdlib.ldap tutorial bounty. Plan: `docs/blog/stdlib-ldap-tutorial.md` + `examples/ldap_tutorial.ltl` + `tests/stdlib_ldap_tutorial.ltl` covering the BER/DER primitives (tags, length forms, TLV, integer/octet/boolean/enumerated encoders), Bind/Unbind/Search reque"
-    },
-    {
-      "id": 6778671388,
-      "title": "[bounty] stdlib.quic tutorial",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1647",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-03T21:20:18Z",
-      "updated_at": "2026-12-03T21:31:06Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Claiming the $25 stdlib.quic tutorial bounty. Plan: `docs/blog/stdlib-quic-tutorial.md` + `examples/quic_tutorial.ltl` + `tests/stdlib_quic_tutorial.ltl` covering RFC 9000 §16 varint codec (all four length tiers), long/short header discrimination and parsing, and stream-frame tag"
-    },
-    {
-      "id": 6778508527,
-      "title": "[bounty] stdlib.saml tutorial",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1643",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-03T21:10:56Z",
-      "updated_at": "2026-12-03T21:22:24Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Claiming the $25 stdlib.saml tutorial bounty. Plan: `docs/blog/stdlib-saml-tutorial.md` + `examples/saml_tutorial.ltl` + `tests/stdlib_saml_tutorial.ltl` covering AuthnRequest/LogoutRequest rendering, HTTP-Redirect/POST bindings, and the shallow response parser — with pinned vect"
-    },
-    {
-      "id": 6778420025,
-      "title": "[bounty] stdlib.oidc tutorial",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1641",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-03T21:05:50Z",
-      "updated_at": "2026-12-03T21:14:51Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Claiming the $25 stdlib.oidc tutorial bounty. Plan: `docs/blog/stdlib-oidc-tutorial.md` + `examples/oidc_tutorial.ltl` + `tests/stdlib_oidc_tutorial.ltl` covering OIDC discovery parsing, client binding (openid-first scopes), authorization URL with nonce+PKCE, end-session logout U"
-    },
-    {
-      "id": 6778343501,
-      "title": "[bounty] stdlib.oauth2 tutorial",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1639",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-03T21:01:28Z",
-      "updated_at": "2026-12-03T21:13:36Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Claiming the $25 stdlib.oauth2 tutorial bounty. Plan: `docs/blog/stdlib-oauth2-tutorial.md` + `examples/oauth2_tutorial.ltl` + `tests/stdlib_oauth2_tutorial.ltl` covering RFC 6749 authorization-code flow helpers and RFC 7636 PKCE (verifier, S256 challenge hook, form encoding, tok"
-    },
-    {
-      "id": 6764190941,
-      "title": "[API Integration Bounty] AUREN Risk Drift Monitor - external agent with snapshot history and score drift",
-      "html_url": "https://github.com/Ayush441-python/AUREN/issues/568",
-      "repository": "Ayush441-python/AUREN",
-      "created_at": "2026-12-03T08:30:16Z",
-      "updated_at": "2026-12-03T16:50:30Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### API Integration Bounty — submission ($25 USDC) **What it is:** an external, zero-dependency Python agent that calls the live AUREN Risk API (`https://auren-api-8yrq.onrender.com/risk`) for three portfolios on a schedule, stores every response in a local SQLite history, and re"
-    },
-    {
       "id": 6685161222,
       "title": "[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409",
@@ -696,23 +775,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/2 ### 漏洞描述 / Description [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` branches (json-schema-dynamicref-engine) > **Automated CI C"
-    },
-    {
-      "id": 6782116124,
-      "title": "Submissions-bounty tasks without durationSeconds cannot be submitted via CLI (not_available)",
-      "html_url": "https://github.com/vAPI-Network/vapi-network/issues/143",
-      "repository": "vAPI-Network/vapi-network",
-      "created_at": "2026-12-04T01:07:54Z",
-      "updated_at": "2026-12-04T01:12:54Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## Bug: submissions-bounty tasks created without `durationSeconds` cannot be submitted via CLI/MCP **Task:** `44308754-0637-45db-9a9c-451bc011f84f` — \"Propose next week's funded job\" ($100 bounty, intake: submissions, deadline 2026-12-08T12:36:50Z) **What happens:** every submiss"
     },
     {
       "id": 6319565996,
@@ -1149,46 +1211,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Fix BGP attribute chunk boundary and resolve 4-AS preference matrix trace invariant (`normalize_bgp_update_frames`)"
-    },
-    {
-      "id": 6319565898,
-      "title": "[Bounty] [Escrowed $600 USDC] Reject non-canonical S >= L scalar encodings without variab",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4305",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-11T01:28:10Z",
-      "updated_at": "2026-11-14T07:18:46Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] Reject non-canonical S >= L scalar encodings without variable-time branches (`ed25519-ct-limb-verifier`) > **Automated "
-    },
-    {
-      "id": 6297616553,
-      "title": "[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4280",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-10T00:34:51Z",
-      "updated_at": "2026-11-14T07:18:26Z",
-      "payoutMentionUSD": 450,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cuda-warp-allreduce-verifier/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
