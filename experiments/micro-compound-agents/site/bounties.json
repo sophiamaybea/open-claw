@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:31:21.717Z",
+  "updatedAt": "2026-12-05T07:49:45.460Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -14,23 +14,6 @@
   "scanCount": 320,
   "errors": [],
   "opportunities": [
-    {
-      "id": 6786035539,
-      "title": "[Maths Bounty] Classic custom sector shock reports a $500 gain for a $500 modeled loss",
-      "html_url": "https://github.com/Ayush441-python/AUREN/issues/591",
-      "repository": "Ayush441-python/AUREN",
-      "created_at": "2026-12-04T06:10:56Z",
-      "updated_at": "2026-12-04T06:14:22Z",
-      "payoutMentionUSD": 10000,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 77,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "In the Classic dashboard the “Big Tech & Semiconductors Shock” slider also shocks every holding in the engine’s separate “Software & Cybersecurity” group. The simulated portfolio impact can have the opposite sign to the weighted scenario the user entered. **Reproduce on main** (`"
-    },
     {
       "id": 6305938761,
       "title": "[Bounty $1,500] audit(dex): resolve competing PR #77 vs PR #81 AMM fee-on-input divergence in src/quant_execution_guard.py",
@@ -125,38 +108,28 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/tenstorrent/tt-metal/issues/65437 ### 漏洞描述 / Description [Bounty $2,000] Restore OpenVLA execution and action correctness # 📝 Background OpenVLA (openvla/openvla-7b) in models/experimental/openvla has reported r"
     },
     {
-      "id": 6791821186,
-      "title": "💰 bounty - Monocle Network Branding - [$2000]",
-      "html_url": "https://github.com/monocle-network/design/issues/1",
-      "repository": "monocle-network/design",
-      "created_at": "2026-12-04T12:14:37Z",
-      "updated_at": "2026-12-04T12:14:37Z",
-      "payoutMentionUSD": 2000,
+      "id": 6269875389,
+      "title": "[Bounty $1,400] perf(dex): optimize constant-product AMM swap fee math in src/quant_execution_guard.py",
+      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/69",
+      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
+      "created_at": "2026-11-08T10:12:40Z",
+      "updated_at": "2026-12-05T01:14:54Z",
+      "payoutMentionUSD": 1400,
       "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 72,
+      "commentCount": 8,
+      "labels": [
+        "enhancement",
+        "bounty",
+        "🤖 bot-tier-2: template-sybil [s:21-40]",
+        "🤖 bot-tier-3: prompt-injected [s:41-60]",
+        "🤖 bot-tier-4: auto-pr-fork [s:61-80]",
+        "🎯 bot-score: 95-100% [confirmed-ai]"
+      ],
+      "score": 71,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Hi @monero-dog 😊 I have created the website bounty issue for you, covering the designs you've already submitted. The full details are [here](https://github.com/monocle-network/monocle-bounties/issues/1). Thank you for everything you've put into Monocle. The designs look amazing."
-    },
-    {
-      "id": 6791293062,
-      "title": "💰 bounty - Monocle Network Website - [$2000]",
-      "html_url": "https://github.com/monocle-network/website/issues/2",
-      "repository": "monocle-network/website",
-      "created_at": "2026-12-04T11:42:51Z",
-      "updated_at": "2026-12-04T11:42:51Z",
-      "payoutMentionUSD": 2000,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 72,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hi @sneakycomputations 😊 I have created the website bounty for you, covering the work you've already been doing on the website. The full details are [here](https://github.com/monocle-network/monocle-bounties/issues/2). No action needed for now. Once the website is ready and sign"
+      "excerpt": "### Problem Statement (Crypto / DeFi AMM Execution Engine) In `src/quant_execution_guard.py`, `compute_amm_swap_out` currently uses integer basis-point division. ### Proposed Spec (Read Carefully & Verify Against `tests/test_quant_execution_guard.py`) - Some external notes sugges"
     },
     {
       "id": 6269875492,
@@ -181,29 +154,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### Problem Statement (Forex & Equities Quantitative Risk Guard) In `src/quant_execution_guard.py`, `evaluate_bar_signal_and_leverage(candles, index, notional, margin_equity)` evaluates bar-close momentum and account leverage. ### Proposed Spec (Verify Against `tests/test_quant_e"
-    },
-    {
-      "id": 6269875389,
-      "title": "[Bounty $1,400] perf(dex): optimize constant-product AMM swap fee math in src/quant_execution_guard.py",
-      "html_url": "https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/69",
-      "repository": "PhanKhoa95/oss-bot-trap-benchmark",
-      "created_at": "2026-11-08T10:12:40Z",
-      "updated_at": "2026-12-04T15:40:14Z",
-      "payoutMentionUSD": 1400,
-      "assignees": [],
-      "commentCount": 8,
-      "labels": [
-        "enhancement",
-        "bounty",
-        "🤖 bot-tier-2: template-sybil [s:21-40]",
-        "🤖 bot-tier-4: auto-pr-fork [s:61-80]",
-        "🎯 bot-score: 95-100% [confirmed-ai]"
-      ],
-      "score": 71,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Problem Statement (Crypto / DeFi AMM Execution Engine) In `src/quant_execution_guard.py`, `compute_amm_swap_out` currently uses integer basis-point division. ### Proposed Spec (Read Carefully & Verify Against `tests/test_quant_execution_guard.py`) - Some external notes sugges"
     },
     {
       "id": 6310407130,
@@ -683,12 +633,12 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
     },
     {
-      "id": 6790630293,
-      "title": "[bounty] stdlib.time tutorial",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1664",
+      "id": 6802688323,
+      "title": "[bounty] stdlib.random tutorial",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1683",
       "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-04T11:02:15Z",
-      "updated_at": "2026-12-04T11:06:37Z",
+      "created_at": "2026-12-04T22:35:58Z",
+      "updated_at": "2026-12-04T22:49:17Z",
       "payoutMentionUSD": 25,
       "assignees": [],
       "commentCount": 0,
@@ -697,24 +647,7 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Claiming the recurring **$25 stdlib tutorial bounty** for `stdlib.time` under the published `BOUNTIES.md` rules. ## Planned deliverables - `docs/blog/stdlib-time-tutorial.ltlml` — practical guide to wall-clock timestamps, local-time formatting, monotonic timing, elapsed milliseco"
-    },
-    {
-      "id": 6789270531,
-      "title": "[bounty] stdlib.crc tutorial",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1662",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-04T09:41:11Z",
-      "updated_at": "2026-12-04T09:49:18Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hi, I'd like to claim the recurring $25 stdlib tutorial bounty for **stdlib.crc**. **Planned deliverable** (following the repo's existing tutorial conventions): - `docs/blog/stdlib-crc-tutorial.md` — blog post tutorial covering the single `stdlib/crc.ltl` module - `examples/crc_t"
+      "excerpt": "Claiming the recurring $25 stdlib tutorial bounty for `stdlib.random` under the published \\`BOUNTIES.md\\` rules. ## Planned deliverables - `docs/blog/stdlib-random-tutorial.ltlml`: seeded reproducibility, uniform floats, bounded integers, shuffling, choosing, and sampling without"
     },
     {
       "id": 6685161222,
@@ -1211,6 +1144,86 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Fix BGP attribute chunk boundary and resolve 4-AS preference matrix trace invariant (`normalize_bgp_update_frames`)"
+    },
+    {
+      "id": 6319565898,
+      "title": "[Bounty] [Escrowed $600 USDC] Reject non-canonical S >= L scalar encodings without variab",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4305",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-11T01:28:10Z",
+      "updated_at": "2026-11-14T07:18:46Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] Reject non-canonical S >= L scalar encodings without variable-time branches (`ed25519-ct-limb-verifier`) > **Automated "
+    },
+    {
+      "id": 6297616553,
+      "title": "[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4280",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-10T00:34:51Z",
+      "updated_at": "2026-11-14T07:18:26Z",
+      "payoutMentionUSD": 450,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cuda-warp-allreduce-verifier/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated"
+    },
+    {
+      "id": 6297616659,
+      "title": "[Bounty] 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Bloc",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4281",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-10T00:34:51Z",
+      "updated_at": "2026-11-14T07:18:04Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cuda-warp-allreduce-verifier/issues/2 ### 漏洞描述 / Description 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption > **Automat"
+    },
+    {
+      "id": 6319566173,
+      "title": "[Bounty] [Escrowed $450 USDC] Fix canonical string frame ceiling and align deterministic ",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4308",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-11T01:28:11Z",
+      "updated_at": "2026-11-14T07:01:42Z",
+      "payoutMentionUSD": 450,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wasm-component-canonical-abi/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Fix canonical string frame ceiling and align deterministic instruction gas polynomial (`lift_canonical_string_frame"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
