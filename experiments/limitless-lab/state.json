@@ -1,8 +1,8 @@
 {
   "version": "limitless-lab-v1",
   "mode": "PAPER_ONLY",
-  "updatedAt": "2026-12-05T12:56:12.931Z",
-  "runs": 212,
+  "updatedAt": "2026-12-05T21:12:31.385Z",
+  "runs": 213,
   "errors": [],
   "calibrator": {
     "bias": -0.36364608000000004,
@@ -11,29 +11,6 @@
     "learningRate": 0.04
   },
   "forecasts": [
-    {
-      "slug": "btc-up-or-down-5-min-1792819800",
-      "title": "BTC Up or Down - 5 Min",
-      "symbol": "BTC",
-      "bucket": "5m",
-      "expiresAt": "2026-10-24T05:35:00.000Z",
-      "observedAt": "2026-10-24T05:33:44.341Z",
-      "pMarket": 0.3205,
-      "pCalibration": 0.313192,
-      "independentProbability": null,
-      "independentSource": "NONE",
-      "yesBid": 0.224,
-      "yesAsk": 0.417,
-      "noAsk": 0.776,
-      "spread": 0.193,
-      "assessment": {},
-      "decision": "HOLD",
-      "reason": "NO_INDEPENDENT_FORECAST",
-      "resolution": 1,
-      "verifiedAt": "2026-10-24T09:46:26.347Z",
-      "brierMarket": 0.46172025,
-      "brierCalibration": 0.47170522886399996
-    },
     {
       "slug": "eth-up-or-down-15-min-1792819800",
       "title": "ETH Up or Down - 15 Min",
@@ -16110,66 +16087,93 @@
       "verifiedAt": "2026-12-05T12:56:12.931Z",
       "brierMarket": 0.12744899999999998,
       "brierCalibration": 0.18300257294399996
+    },
+    {
+      "slug": "btc-up-or-down-15-min-1796504400",
+      "title": "BTC Up or Down - 15 Min",
+      "symbol": "BTC",
+      "bucket": "15m",
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "observedAt": "2026-12-05T21:12:31.385Z",
+      "pMarket": 0.8655,
+      "pCalibration": 0.846574,
+      "independentProbability": null,
+      "independentSource": "NONE",
+      "yesBid": 0.824,
+      "yesAsk": 0.907,
+      "noAsk": 0.176,
+      "spread": 0.083,
+      "assessment": {},
+      "decision": "HOLD",
+      "reason": "NO_INDEPENDENT_FORECAST",
+      "resolution": null,
+      "verifiedAt": null
     }
   ],
   "resolvedCount": 985,
   "scanned": [
     {
-      "slug": "eth-up-or-down-5-min-1796475300",
+      "slug": "eth-up-or-down-5-min-1796505000",
       "title": "ETH Up or Down - 5 Min",
       "symbol": "ETH",
       "bucket": "5m",
-      "expiresAt": "2026-12-05T13:00:00.000Z",
-      "remainingMin": 3.78,
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "remainingMin": 2.48,
       "status": "FUNDED",
       "tradeType": "clob",
       "quality": "DATA_ERROR",
       "decision": "HOLD",
-      "error": "Limitless /markets/eth-up-or-down-5-min-1796475300/orderbook HTTP 404"
+      "error": "Limitless /markets/eth-up-or-down-5-min-1796505000/orderbook HTTP 404"
     },
     {
-      "slug": "btc-up-or-down-5-min-1796475300",
+      "slug": "btc-up-or-down-5-min-1796505000",
       "title": "BTC Up or Down - 5 Min",
       "symbol": "BTC",
       "bucket": "5m",
-      "expiresAt": "2026-12-05T13:00:00.000Z",
-      "remainingMin": 3.78,
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "remainingMin": 2.48,
       "status": "FUNDED",
       "tradeType": "clob",
       "quality": "DATA_ERROR",
       "decision": "HOLD",
-      "error": "Limitless /markets/btc-up-or-down-5-min-1796475300/orderbook HTTP 404"
+      "error": "Limitless /markets/btc-up-or-down-5-min-1796505000/orderbook HTTP 404"
     },
     {
-      "slug": "eth-up-or-down-15-min-1796474700",
+      "slug": "eth-up-or-down-15-min-1796504400",
       "title": "ETH Up or Down - 15 Min",
       "symbol": "ETH",
       "bucket": "15m",
-      "expiresAt": "2026-12-05T13:00:00.000Z",
-      "remainingMin": 3.78,
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "remainingMin": 2.48,
       "status": "FUNDED",
       "tradeType": "clob",
       "quality": "NO_VALID_QUOTES",
       "decision": "HOLD"
     },
     {
-      "slug": "btc-up-or-down-15-min-1796474700",
+      "slug": "btc-up-or-down-15-min-1796504400",
       "title": "BTC Up or Down - 15 Min",
       "symbol": "BTC",
       "bucket": "15m",
-      "expiresAt": "2026-12-05T13:00:00.000Z",
-      "remainingMin": 3.78,
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "remainingMin": 2.48,
       "status": "FUNDED",
       "tradeType": "clob",
-      "quality": "NO_VALID_QUOTES",
-      "decision": "HOLD"
+      "quality": "VALID_ORDER_BOOK",
+      "yesBid": 0.824,
+      "yesAsk": 0.907,
+      "spread": 0.083,
+      "marketProbability": 0.8655,
+      "independentProbability": null,
+      "decision": "HOLD",
+      "reason": "NO_INDEPENDENT_FORECAST"
     }
   ],
   "lastScan": {
-    "at": "2026-12-05T12:56:12.931Z",
+    "at": "2026-12-05T21:12:31.385Z",
     "listed": 25,
     "eligible": 4,
-    "newForecasts": 0
+    "newForecasts": 1
   },
   "latestModels": {
     "laya": "NOT_CONFIGURED",

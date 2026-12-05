@@ -1,9 +1,9 @@
 {
   "version": "limitless-lab-v1",
   "mode": "PAPER ONLY — NO LIVE ORDERS",
-  "updatedAt": "2026-12-05T12:56:12.931Z",
+  "updatedAt": "2026-12-05T21:12:31.385Z",
   "status": "SCANNING_AND_LEARNING",
-  "runs": 212,
+  "runs": 213,
   "predictions": 700,
   "resolved": 985,
   "calibrator": {
@@ -11,8 +11,8 @@
     "bias": -0.36365,
     "slope": 1.11274
   },
-  "brierMarket": 0.160324,
-  "brierCalibration": 0.160827,
+  "brierMarket": 0.159892,
+  "brierCalibration": 0.160382,
   "brierIndependent": null,
   "independentSamples": 0,
   "modelStatus": {
@@ -23,54 +23,60 @@
   },
   "markets": [
     {
-      "slug": "eth-up-or-down-5-min-1796475300",
+      "slug": "eth-up-or-down-5-min-1796505000",
       "title": "ETH Up or Down - 5 Min",
       "symbol": "ETH",
       "bucket": "5m",
-      "expiresAt": "2026-12-05T13:00:00.000Z",
-      "remainingMin": 3.78,
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "remainingMin": 2.48,
       "status": "FUNDED",
       "tradeType": "clob",
       "quality": "DATA_ERROR",
       "decision": "HOLD",
-      "error": "Limitless /markets/eth-up-or-down-5-min-1796475300/orderbook HTTP 404"
+      "error": "Limitless /markets/eth-up-or-down-5-min-1796505000/orderbook HTTP 404"
     },
     {
-      "slug": "btc-up-or-down-5-min-1796475300",
+      "slug": "btc-up-or-down-5-min-1796505000",
       "title": "BTC Up or Down - 5 Min",
       "symbol": "BTC",
       "bucket": "5m",
-      "expiresAt": "2026-12-05T13:00:00.000Z",
-      "remainingMin": 3.78,
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "remainingMin": 2.48,
       "status": "FUNDED",
       "tradeType": "clob",
       "quality": "DATA_ERROR",
       "decision": "HOLD",
-      "error": "Limitless /markets/btc-up-or-down-5-min-1796475300/orderbook HTTP 404"
+      "error": "Limitless /markets/btc-up-or-down-5-min-1796505000/orderbook HTTP 404"
     },
     {
-      "slug": "eth-up-or-down-15-min-1796474700",
+      "slug": "eth-up-or-down-15-min-1796504400",
       "title": "ETH Up or Down - 15 Min",
       "symbol": "ETH",
       "bucket": "15m",
-      "expiresAt": "2026-12-05T13:00:00.000Z",
-      "remainingMin": 3.78,
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "remainingMin": 2.48,
       "status": "FUNDED",
       "tradeType": "clob",
       "quality": "NO_VALID_QUOTES",
       "decision": "HOLD"
     },
     {
-      "slug": "btc-up-or-down-15-min-1796474700",
+      "slug": "btc-up-or-down-15-min-1796504400",
       "title": "BTC Up or Down - 15 Min",
       "symbol": "BTC",
       "bucket": "15m",
-      "expiresAt": "2026-12-05T13:00:00.000Z",
-      "remainingMin": 3.78,
+      "expiresAt": "2026-12-05T21:15:00.000Z",
+      "remainingMin": 2.48,
       "status": "FUNDED",
       "tradeType": "clob",
-      "quality": "NO_VALID_QUOTES",
-      "decision": "HOLD"
+      "quality": "VALID_ORDER_BOOK",
+      "yesBid": 0.824,
+      "yesAsk": 0.907,
+      "spread": 0.083,
+      "marketProbability": 0.8655,
+      "independentProbability": null,
+      "decision": "HOLD",
+      "reason": "NO_INDEPENDENT_FORECAST"
     }
   ],
   "errors": [],
