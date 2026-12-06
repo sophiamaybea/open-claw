@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:01:34.849Z",
+  "updatedAt": "2026-12-06T00:07:52.772Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -111,6 +111,23 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (`fold_wgsl_radiance_frames`) > **Au"
+    },
+    {
+      "id": 5765056089,
+      "title": "[Bounty: $55] Document and guard the zero `rate_per_second` when the deposit is under the duration",
+      "html_url": "https://github.com/Perenna-Labs/perenna-contracts/issues/65",
+      "repository": "Perenna-Labs/perenna-contracts",
+      "created_at": "2026-10-08T16:06:49Z",
+      "updated_at": "2026-12-05T23:13:21Z",
+      "payoutMentionUSD": 55,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 67,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "**Context** `create_stream` in `contracts/stream/src/lib.rs` sets `rate_per_second = deposit_amount.checked_div(duration)`, and `types.rs` documents the field as informational. When `deposit_amount < duration` the integer division yields 0, so a client that treats `rate_per_secon"
     },
     {
       "id": 6514637092,
@@ -367,6 +384,23 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/2 ### 漏洞描述 / Description [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` branches (json-schema-dynamicref-engine) > **Automated CI C"
+    },
+    {
+      "id": 5765057108,
+      "title": "[Bounty: $90] Bound the `withdraw` transfer by `remaining_balance`",
+      "html_url": "https://github.com/Perenna-Labs/perenna-contracts/issues/67",
+      "repository": "Perenna-Labs/perenna-contracts",
+      "created_at": "2026-10-08T16:06:52Z",
+      "updated_at": "2026-12-05T18:20:50Z",
+      "payoutMentionUSD": 90,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "**Context** `withdraw` in `contracts/stream/src/lib.rs` validates `amount` against `earned - recipient_withdrawn` and then decrements `remaining_balance` with `checked_sub`. The actual token transfer is not checked against `remaining_balance` or the contract's real token balance,"
     },
     {
       "id": 6319565996,
@@ -1004,29 +1038,12 @@
       "excerpt": "## Steps to reproduce 1. Run `pytest -q` 2. Call `parse_duration(\"1d\")` -> returns `0` instead of `86400` 3. Call `parse_duration(\"2d4h\")` -> returns `14400` instead of `187200` ```python assert parse_duration('1d') == 86400 ``` Affected file: `duration_utils.py`"
     },
     {
-      "id": 6815395163,
-      "title": "[bounty] linear_regression halves the slope after translating two x coordinates by 2**53",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1694",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-05T17:56:16Z",
-      "updated_at": "2026-12-05T17:56:16Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "On commit `48e3b28`, translating both x coordinates by the same exactly representable offset changes the slope returned by the Python math engine from 1.0 to 0.5. ### Reproduce From the repository root, run: ```python from runpy import run_path fit = run_path(\"lateralus_lang/math"
-    },
-    {
       "id": 6269038368,
       "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
       "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
       "repository": "ilhamraduanbis-source/toyol-digital",
       "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-05T17:55:18Z",
+      "updated_at": "2026-12-05T23:58:50Z",
       "payoutMentionUSD": 1000,
       "assignees": [],
       "commentCount": 2,
@@ -1038,29 +1055,29 @@
       "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
     },
     {
-      "id": 6806657271,
-      "title": "[Bug Bounty] \"Broad selloff\" also misses Bonds, Cash/Stablecoins and Gold & Commodities groups (complement to #282)",
-      "html_url": "https://github.com/Ayush441-python/AUREN/issues/606",
-      "repository": "Ayush441-python/AUREN",
-      "created_at": "2026-12-05T04:31:08Z",
-      "updated_at": "2026-12-05T04:44:17Z",
+      "id": 6815395163,
+      "title": "[bounty] linear_regression halves the slope after translating two x coordinates by 2**53",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1694",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-05T17:56:16Z",
+      "updated_at": "2026-12-05T20:17:23Z",
       "payoutMentionUSD": 10,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 3,
       "labels": [],
       "score": 57,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## Summary #282 already covers \"Broad selloff\" giving 0% shock to Broad Market ETFs (SPY/QQQ etc.). This report covers the remaining groups defined in `engine/universe.py::_GROUP_MEMBERS` that are also missing from the \"Broad selloff\" dict in `engine/stress.py::SCENARIOS`, so `sh"
+      "excerpt": "On commit `48e3b28`, translating both x coordinates by the same exactly representable offset changes the slope returned by the Python math engine from 1.0 to 0.5. ### Reproduce From the repository root, run: ```python from runpy import run_path fit = run_path(\"lateralus_lang/math"
     },
     {
-      "id": 6408908704,
-      "title": "Bounty board",
-      "html_url": "https://github.com/sunlabuiuc/PyHealth/issues/1489",
-      "repository": "sunlabuiuc/PyHealth",
-      "created_at": "2026-11-15T20:10:49Z",
-      "updated_at": "2026-12-05T17:18:00Z",
+      "id": 6817638083,
+      "title": "Show local event alerts only to nearby players (drop, truck, bounty, races, courts)",
+      "html_url": "https://github.com/BigOleHealz/Video-Game/issues/787",
+      "repository": "BigOleHealz/Video-Game",
+      "created_at": "2026-12-05T21:12:03Z",
+      "updated_at": "2026-12-05T21:12:03Z",
       "payoutMentionUSD": null,
       "assignees": [],
       "commentCount": 0,
@@ -1069,67 +1086,44 @@
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "<!-- bounty-board:body --> Welcome! These are the open PyHealth bounties: models, datasets, tasks and tools we'd love help adding. Anyone can take one on. **Before you start** 1. Join the [PyHealth Discord](https://discord.gg/mpb835EHaX). Ask questions and request reviews there. "
+      "excerpt": "<!-- claude-projects-attribution: {\"github_login\":\"matthealy-shipsystems\"} --> _Requested by **bigolehealz** · [project thread](https://claude.ai/code/project/chan_01M1fgcRZBq9G3Mb5hW9YxtC?thread=cmsg_01M1fgcRZBq9G3Mb5hW9YxtCUtAd8Eji9SvWV3NVKXM8g4)_ ## Problem Local events pop up"
     },
     {
-      "id": 6813998628,
-      "title": "[Bounty] `recovery session` — answer 3 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6258",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-05T16:01:11Z",
-      "updated_at": "2026-12-05T16:46:10Z",
+      "id": 5516825464,
+      "title": "[LIVE] Verified NIM bounty board",
+      "html_url": "https://github.com/Saidur-droid/MergeEarn/issues/33",
+      "repository": "Saidur-droid/MergeEarn",
+      "created_at": "2026-09-20T08:52:35Z",
+      "updated_at": "2026-12-05T20:59:23Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 5,
+      "commentCount": 1,
+      "labels": [],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "# MergeEarn live community bounty board This is the public, automatically maintained entry point for contributor-friendly MergeEarn work. **Live app:** https://mergeearn.vercel.app **GitHub Contribute page:** https://github.com/Saidur-droid/MergeEarn/contribute A task is paid onl"
+    },
+    {
+      "id": 6813279782,
+      "title": "Tracking: Phase 4, the Bounty Board (daily challenges)",
+      "html_url": "https://github.com/solaranoir/faultline-frontier/issues/132",
+      "repository": "solaranoir/faultline-frontier",
+      "created_at": "2026-12-05T15:04:15Z",
+      "updated_at": "2026-12-05T20:23:39Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
       "labels": [
-        "ready",
-        "bounty"
+        "enhancement",
+        "phase-4"
       ],
       "score": 55,
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-5633 --> # [Bounty] `recovery session` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them"
-    },
-    {
-      "id": 6814003370,
-      "title": "[Bounty] `distinguish files read-only` — answer 2 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6261",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-05T16:01:33Z",
-      "updated_at": "2026-12-05T16:43:30Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-5609 --> # [Bounty] `distinguish files read-only` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every "
-    },
-    {
-      "id": 6814012896,
-      "title": "[Bounty] `because file files` — answer 2 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6264",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-05T16:02:15Z",
-      "updated_at": "2026-12-05T16:35:35Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-5277 --> # [Bounty] `because file files` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of th"
+      "excerpt": "Roadmap **Phase 4 (week 8): the Bounty Board**. Source: `docs/Faultline_Frontier_Feature_Roadmap.pdf`. > Daily challenges, prerequisites, difficulty progression, completion rewards and assignment history. > **Deliverable:** a daily challenge experience with repeatable scheduling."
     },
     {
       "id": 6814006273,
@@ -1137,10 +1131,10 @@
       "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6263",
       "repository": "Ikalus1988/MisakaNet",
       "created_at": "2026-12-05T16:01:46Z",
-      "updated_at": "2026-12-05T16:34:20Z",
+      "updated_at": "2026-12-05T20:05:30Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 2,
+      "commentCount": 3,
       "labels": [
         "ready",
         "bounty"
@@ -1152,15 +1146,15 @@
       "excerpt": "<!-- misakanet-question-bounty:anchor-5649 --> # [Bounty] `connection distinguish openssh` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), eve"
     },
     {
-      "id": 6814003931,
-      "title": "[Bounty] `because name rejected` — answer 2 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6262",
+      "id": 6814012896,
+      "title": "[Bounty] `because file files` — answer 2 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6264",
       "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-05T16:01:36Z",
-      "updated_at": "2026-12-05T16:33:05Z",
+      "created_at": "2026-12-05T16:02:15Z",
+      "updated_at": "2026-12-05T19:43:06Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 2,
+      "commentCount": 4,
       "labels": [
         "ready",
         "bounty"
@@ -1169,15 +1163,15 @@
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-5550 --> # [Bounty] `because name rejected` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of"
+      "excerpt": "<!-- misakanet-question-bounty:anchor-5277 --> # [Bounty] `because file files` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of th"
     },
     {
-      "id": 6813999001,
-      "title": "[Bounty] `hard links migration` — answer 3 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6259",
+      "id": 6814003931,
+      "title": "[Bounty] `because name rejected` — answer 2 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6262",
       "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-05T16:01:13Z",
-      "updated_at": "2026-12-05T16:25:47Z",
+      "created_at": "2026-12-05T16:01:36Z",
+      "updated_at": "2026-12-05T19:40:00Z",
       "payoutMentionUSD": null,
       "assignees": [],
       "commentCount": 3,
@@ -1189,7 +1183,7 @@
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-6220 --> # [Bounty] `hard links migration` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of "
+      "excerpt": "<!-- misakanet-question-bounty:anchor-5550 --> # [Bounty] `because name rejected` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
