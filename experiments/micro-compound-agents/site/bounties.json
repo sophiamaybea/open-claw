@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:37:30.892Z",
+  "updatedAt": "2026-12-06T17:54:21.078Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -14,6 +14,26 @@
   "scanCount": 320,
   "errors": [],
   "opportunities": [
+    {
+      "id": 6824317128,
+      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-06T08:16:34Z",
+      "updated_at": "2026-12-06T17:18:15Z",
+      "payoutMentionUSD": 975,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 75,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/3 ### 漏洞描述 / Description Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Ba"
+    },
     {
       "id": 6362125016,
       "title": "[Bounty] [Bounty $2,000] Restore OpenVLA execution and action correctness",
@@ -33,6 +53,23 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/tenstorrent/tt-metal/issues/65437 ### 漏洞描述 / Description [Bounty $2,000] Restore OpenVLA execution and action correctness # 📝 Background OpenVLA (openvla/openvla-7b) in models/experimental/openvla has reported r"
+    },
+    {
+      "id": 6531948638,
+      "title": "Cash-bounty research: Erdős151 clique-transversal conjecture",
+      "html_url": "https://github.com/1337isnot1337/solved-conjectures/issues/228",
+      "repository": "1337isnot1337/solved-conjectures",
+      "created_at": "2026-11-21T17:14:21Z",
+      "updated_at": "2026-12-06T12:02:03Z",
+      "payoutMentionUSD": 1676,
+      "assignees": [],
+      "commentCount": 6,
+      "labels": [],
+      "score": 71,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Reserved full Erdős151, with work restricted to research/bounty-lean-2026-11-21/clique-transversal/. This is part of campaign #223 and is distinct from #71 (Erdős611). Target: for every graph G on n vertices, τ(G) ≤ n − H(n), where τ(G) meets every inclusion-maximal clique of siz"
     },
     {
       "id": 6310406648,
@@ -75,58 +112,64 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/85 ### 漏洞描述 / Description [Bounty $1,500] audit(dex): resolve competing PR #77 vs PR #81 AMM fee-on-input divergence in src/quant_execution_guard.py ### Cross-PR Mathemati"
     },
     {
-      "id": 6261436997,
-      "title": "[Bounty] [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4244",
+      "id": 6824317257,
+      "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-07T16:23:36Z",
-      "updated_at": "2026-11-29T13:38:29Z",
-      "payoutMentionUSD": 750,
+      "created_at": "2026-12-06T08:16:35Z",
+      "updated_at": "2026-12-06T17:18:14Z",
+      "payoutMentionUSD": 975,
       "assignees": [],
-      "commentCount": 5,
+      "commentCount": 2,
       "labels": [
         "bounty",
         "real"
       ],
-      "score": 69,
+      "score": 70,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/1 ### 漏洞描述 / Description Bounty 1 of 3 (task 2): Contract review - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Bas"
     },
     {
-      "id": 5765056540,
-      "title": "[Bounty: $70] Validate `token_addr != env.current_contract_address()` in `create_stream`",
-      "html_url": "https://github.com/Perenna-Labs/perenna-contracts/issues/66",
-      "repository": "Perenna-Labs/perenna-contracts",
-      "created_at": "2026-10-08T16:06:50Z",
-      "updated_at": "2026-12-06T04:20:37Z",
-      "payoutMentionUSD": 70,
+      "id": 6824317189,
+      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-06T08:16:35Z",
+      "updated_at": "2026-12-06T17:18:13Z",
+      "payoutMentionUSD": 975,
       "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 67,
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 70,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "**Context** `create_stream` in `contracts/stream/src/lib.rs` builds `token::Client::new(&env, &token_addr)` from any `token_addr` the caller supplies, with no check that it is not the stream contract itself. Pointing `token_addr` at the stream contract would make the initial tran"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/2 ### 漏洞描述 / Description Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on "
     },
     {
-      "id": 5765056089,
-      "title": "[Bounty: $55] Document and guard the zero `rate_per_second` when the deposit is under the duration",
-      "html_url": "https://github.com/Perenna-Labs/perenna-contracts/issues/65",
-      "repository": "Perenna-Labs/perenna-contracts",
-      "created_at": "2026-10-08T16:06:49Z",
-      "updated_at": "2026-12-05T23:13:21Z",
-      "payoutMentionUSD": 55,
+      "id": 6284723684,
+      "title": "[Bounty: USD 80] Fix the Windows recorded-host stop race",
+      "html_url": "https://github.com/blackcode-ch/tmx-go-public/issues/1",
+      "repository": "blackcode-ch/tmx-go-public",
+      "created_at": "2026-11-09T10:55:54Z",
+      "updated_at": "2026-12-06T11:42:54Z",
+      "payoutMentionUSD": 80,
       "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 67,
+      "commentCount": 8,
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "score": 68,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "**Context** `create_stream` in `contracts/stream/src/lib.rs` sets `rate_per_second = deposit_amount.checked_div(duration)`, and `types.rs` documents the field as informational. When `deposit_amount < duration` the integer division yields 0, so a client that treats `rate_per_secon"
+      "excerpt": "# [Bounty: USD 80] Fix the Windows recorded-host stop race Price: **USD 80**, one accepted PR. ## Problem and scope In `internal/runner/host/host_test.go`, `TestStopEndsTheRecordedHost` has been reported to fail on Windows with `stop: gone=false Access is denied`. In `internal/ru"
     },
     {
       "id": 5862963633,
@@ -144,26 +187,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
-    },
-    {
-      "id": 6514637235,
-      "title": "[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4379",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-20T15:40:30Z",
-      "updated_at": "2026-11-29T17:25:13Z",
-      "payoutMentionUSD": 250,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1 ### 漏洞描述 / Description fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard eviction witness ($250 bounty) [unpack_hpack_header_frames]"
     },
     {
       "id": 6685161311,
@@ -206,21 +229,24 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2 ### 漏洞描述 / Description ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter) > **Automated C"
     },
     {
-      "id": 5765057108,
-      "title": "[Bounty: $90] Bound the `withdraw` transfer by `remaining_balance`",
-      "html_url": "https://github.com/Perenna-Labs/perenna-contracts/issues/67",
-      "repository": "Perenna-Labs/perenna-contracts",
-      "created_at": "2026-10-08T16:06:52Z",
-      "updated_at": "2026-12-05T18:20:50Z",
-      "payoutMentionUSD": 90,
+      "id": 6261436997,
+      "title": "[Bounty] [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4244",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-07T16:23:36Z",
+      "updated_at": "2026-11-29T13:38:29Z",
+      "payoutMentionUSD": 750,
       "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 63,
+      "commentCount": 5,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 64,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "**Context** `withdraw` in `contracts/stream/src/lib.rs` validates `amount` against `earned - recipient_withdrawn` and then decrements `remaining_balance` with `checked_sub`. The actual token transfer is not checked against `remaining_balance` or the contract's real token balance,"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
     },
     {
       "id": 6452884976,
@@ -879,23 +905,24 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/2 ### 漏洞描述 / Description bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames (`grpc-http2-hpack-framing`) [Reward: $350 USDC] > **Automat"
     },
     {
-      "id": 6582907831,
-      "title": "💎 Bounty $50: parse_duration drops the days (d) unit",
-      "html_url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
-      "repository": "madin-ll/bounty-pipeline-e2e-verify",
-      "created_at": "2026-11-24T13:30:46Z",
-      "updated_at": "2026-12-05T15:00:29Z",
-      "payoutMentionUSD": 50,
+      "id": 6514637235,
+      "title": "[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4379",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-20T15:40:30Z",
+      "updated_at": "2026-11-29T17:25:13Z",
+      "payoutMentionUSD": 250,
       "assignees": [],
-      "commentCount": 22,
+      "commentCount": 3,
       "labels": [
-        "💎 bounty"
+        "bounty",
+        "real"
       ],
       "score": 61,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## Steps to reproduce 1. Run `pytest -q` 2. Call `parse_duration(\"1d\")` -> returns `0` instead of `86400` 3. Call `parse_duration(\"2d4h\")` -> returns `14400` instead of `187200` ```python assert parse_duration('1d') == 86400 ``` Affected file: `duration_utils.py`"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1 ### 漏洞描述 / Description fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard eviction witness ($250 bounty) [unpack_hpack_header_frames]"
     },
     {
       "id": 6541993112,
@@ -1038,31 +1065,12 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/2 ### 漏洞描述 / Description [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` branches (json-schema-dynamicref-engine) > **Automated CI C"
     },
     {
-      "id": 6823772763,
-      "title": "[bounty] stdlib.levenshtein bounded() can return more than k + 1",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1709",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-06T07:17:53Z",
-      "updated_at": "2026-12-06T07:18:38Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bug"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Lateralus version lateralus-lang 3.2.0 ### Python version Python 3.14.0 ### Operating System macOS ### Component Standard Library ### Bug description `bounded(a, b, k)` documents `k + 1` as the result when the distance exceeds the bound. With `k = 1`, `bounded(\"acd\", \"ba\", 1)"
-    },
-    {
       "id": 6269038368,
       "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
       "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
       "repository": "ilhamraduanbis-source/toyol-digital",
       "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-06T07:13:19Z",
+      "updated_at": "2026-12-06T16:34:09Z",
       "payoutMentionUSD": 1000,
       "assignees": [],
       "commentCount": 2,
@@ -1074,38 +1082,42 @@
       "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
     },
     {
-      "id": 6822583367,
-      "title": "[bounty] Bloom optimal_params exceeds documented target false-positive rate",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1706",
+      "id": 6823772763,
+      "title": "[bounty] stdlib.levenshtein bounded() can return more than k + 1",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1709",
       "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-06T05:05:46Z",
-      "updated_at": "2026-12-06T06:00:39Z",
+      "created_at": "2026-12-06T07:17:53Z",
+      "updated_at": "2026-12-06T13:32:20Z",
+      "payoutMentionUSD": 10,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bug"
+      ],
+      "score": 57,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Lateralus version lateralus-lang 3.2.0 ### Python version Python 3.14.0 ### Operating System macOS ### Component Standard Library ### Bug description `bounded(a, b, k)` documents `k + 1` as the result when the distance exceeds the bound. With `k = 1`, `bounded(\"acd\", \"ba\", 1)"
+    },
+    {
+      "id": 6826788728,
+      "title": "[bounty] LTLC decompiler drops expression grouping and silently changes computed values",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1713",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-06T12:26:19Z",
+      "updated_at": "2026-12-06T12:26:19Z",
       "payoutMentionUSD": 10,
       "assignees": [],
       "commentCount": 0,
-      "labels": [],
+      "labels": [
+        "bug"
+      ],
       "score": 57,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## Summary Please consider this as the recurring **$10 minimal bug-report bounty** in BOUNTIES.md, subject to maintainer acceptance and the one-bounty-per-person-per-quarter rule. This is a sizing calculation report, not a claim on the existing bloom tutorial reservations (#486, "
-    },
-    {
-      "id": 6815395163,
-      "title": "[bounty] linear_regression halves the slope after translating two x coordinates by 2**53",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1694",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-05T17:56:16Z",
-      "updated_at": "2026-12-05T20:17:23Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "On commit `48e3b28`, translating both x coordinates by the same exactly representable offset changes the slope returned by the Python math engine from 1.0 to 0.5. ### Reproduce From the repository root, run: ```python from runpy import run_path fit = run_path(\"lateralus_lang/math"
+      "excerpt": "### Lateralus version 3.2.0 — public main commit 95218201e43799f5c1081e2bc02cdf28da0c95c3 ### Python version Python 3.14.6 ### Operating System Windows ### Component Compiler / Parser ### Bug description I am requesting consideration under the $10 high-signal bug-report micro-bou"
     },
     {
       "id": 6593660372,
@@ -1128,57 +1140,64 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2 ### 漏洞描述 / Description ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier) > **Automated"
     },
     {
-      "id": 6404756164,
-      "title": "Bounty (1 USDC): call the agent automatically when a PR is merged",
-      "html_url": "https://github.com/penguinpecker/merge-to-pay/issues/3",
-      "repository": "penguinpecker/merge-to-pay",
-      "created_at": "2026-11-15T13:47:02Z",
-      "updated_at": "2026-12-06T07:13:45Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Right now someone has to call the agent by hand within an hour of a merge (the `curl` in the README). Add a GitHub Actions workflow that does it automatically. **What to add:** `.github/workflows/merge-to-pay.yml` - runs on `pull_request` with `types: [closed]`, and only when `gi"
-    },
-    {
-      "id": 6821226181,
-      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "html_url": "https://github.com/siccfo/sic-escrow/issues/3",
-      "repository": "siccfo/sic-escrow",
-      "created_at": "2026-12-06T02:54:30Z",
-      "updated_at": "2026-12-06T06:03:07Z",
+      "id": 6829294775,
+      "title": "[Bounty] `catalog path scanning` — answer 2 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6362",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-06T16:05:11Z",
+      "updated_at": "2026-12-06T17:30:14Z",
       "payoutMentionUSD": null,
       "assignees": [],
       "commentCount": 5,
       "labels": [
+        "ready",
         "bounty"
       ],
       "score": 55,
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "**Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Base. Task id **4** in `0x6a156bb17046cb941b79ac7691b242163f98a472`. **Deadline:** 2026-12-19 07:33 PST (unix `1797694408`). **Spec hash (keccak256 of the exact text belo"
+      "excerpt": "<!-- misakanet-question-bounty:anchor-6294 --> # [Bounty] `catalog path scanning` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of"
     },
     {
-      "id": 6820062199,
-      "title": "[Bug Report][crimewatch_bounty] GetTopPilotBounties/Corp/Alliance return list instead of V24 (rows, lastFetchingTime) tuple and omit .bounty field, crashing BountyWindow",
-      "html_url": "https://github.com/saverchenkov/EvoMu/issues/1785",
-      "repository": "saverchenkov/EvoMu",
-      "created_at": "2026-12-06T00:56:40Z",
-      "updated_at": "2026-12-06T04:29:31Z",
+      "id": 6829291588,
+      "title": "[Bounty] `exit powershell windows` — answer 3 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6361",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-06T16:04:55Z",
+      "updated_at": "2026-12-06T17:24:01Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 0,
-      "labels": [],
+      "commentCount": 5,
+      "labels": [
+        "ready",
+        "bounty"
+      ],
       "score": 55,
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## Summary Opening the Bounty Office window (`bountySvc.GetTopPilotBounties` / `GetTopCorpBounties` / `GetTopAllianceBounties`) crashes the V24 client with: ```text ValueError: need more than 0 values to unpack ``` because `handle_get_top_bounties` returns a plain `PyRep::List` w"
+      "excerpt": "<!-- misakanet-question-bounty:anchor-5832 --> # [Bounty] `exit powershell windows` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one "
+    },
+    {
+      "id": 6829290814,
+      "title": "[Bounty] `check distinguish file` — answer 3 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6360",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-06T16:04:51Z",
+      "updated_at": "2026-12-06T17:22:45Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- misakanet-question-bounty:anchor-5495 --> # [Bounty] `check distinguish file` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one o"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
