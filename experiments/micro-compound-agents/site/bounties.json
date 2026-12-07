@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:16:08.078Z",
+  "updatedAt": "2026-12-07T08:32:51.714Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -35,21 +35,43 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/3 ### 漏洞描述 / Description Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Ba"
     },
     {
-      "id": 6531948638,
-      "title": "Cash-bounty research: Erdős151 clique-transversal conjecture",
-      "html_url": "https://github.com/1337isnot1337/solved-conjectures/issues/228",
-      "repository": "1337isnot1337/solved-conjectures",
-      "created_at": "2026-11-21T17:14:21Z",
-      "updated_at": "2026-12-06T12:02:03Z",
-      "payoutMentionUSD": 1676,
+      "id": 6824317189,
+      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-06T08:16:35Z",
+      "updated_at": "2026-12-07T03:07:51Z",
+      "payoutMentionUSD": 975,
       "assignees": [],
-      "commentCount": 6,
-      "labels": [],
-      "score": 71,
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 70,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Reserved full Erdős151, with work restricted to research/bounty-lean-2026-11-21/clique-transversal/. This is part of campaign #223 and is distinct from #71 (Erdős611). Target: for every graph G on n vertices, τ(G) ≤ n − H(n), where τ(G) meets every inclusion-maximal clique of siz"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/2 ### 漏洞描述 / Description Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on "
+    },
+    {
+      "id": 5856533546,
+      "title": "Bounty ledger: claims, submissions and payouts",
+      "html_url": "https://github.com/sybil-solutions/local-ai-registry/issues/262",
+      "repository": "sybil-solutions/local-ai-registry",
+      "created_at": "2026-10-14T22:11:01Z",
+      "updated_at": "2026-12-07T01:21:01Z",
+      "payoutMentionUSD": 1000,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty-ledger"
+      ],
+      "score": 70,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Recipe bounties: who claimed, who submitted, what was accepted. Updated every hour; rules in [BOUNTIES.md](https://github.com/sybil-solutions/.github/blob/main/BOUNTIES.md); dashboard at [usage.sybilsolutions.ai](https://usage.sybilsolutions.ai/#work). **2026-12:** 0 accepted, $0"
     },
     {
       "id": 6824317257,
@@ -70,43 +92,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/1 ### 漏洞描述 / Description Bounty 1 of 3 (task 2): Contract review - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Bas"
-    },
-    {
-      "id": 6824317189,
-      "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-06T08:16:35Z",
-      "updated_at": "2026-12-06T17:18:13Z",
-      "payoutMentionUSD": 975,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 70,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/2 ### 漏洞描述 / Description Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on "
-    },
-    {
-      "id": 6832484737,
-      "title": "[bug bounty] Duplicated \"order\" in BUILDING Cygwin note",
-      "html_url": "https://github.com/Tarsnap/spiped/issues/474",
-      "repository": "Tarsnap/spiped",
-      "created_at": "2026-12-06T20:28:35Z",
-      "updated_at": "2026-12-06T20:28:35Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 68,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "This is a self-contained report prepared by Hermes, an LLM agent, with a Codex review, on behalf of @pranav256. No ongoing discussion or revision commitment is made. In [`BUILDING` lines 35–36 at `352d077a12bfdcbd75c711130e5944d12c578be0`](https://github.com/Tarsnap/spiped/blob/3"
     },
     {
       "id": 5862963633,
@@ -916,6 +901,29 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
     },
     {
+      "id": 5948783020,
+      "title": "AI: recalibrate the bounty kill-chance estimate (it underrates bounties it would win)",
+      "html_url": "https://github.com/evenifyouforget/Stronghold-Protocol-EN/issues/29",
+      "repository": "evenifyouforget/Stronghold-Protocol-EN",
+      "created_at": "2026-10-20T20:06:11Z",
+      "updated_at": "2026-12-07T05:05:52Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 6,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "research-and-development",
+        "bot-players",
+        "drafted-by-ai"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "**What's wrong** The AI player scores a 机变 bounty card by its expected payout minus its expected LP loss, using its own kill-chance estimate (`bountyKillChance` in `server/match/bot.js`). Measured over 320 bot matches (all difficulties, solo and 4-bot co-op), that estimate is far"
+    },
+    {
       "id": 6593660533,
       "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
@@ -996,6 +1004,42 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
     },
     {
+      "id": 6839530968,
+      "title": "[bounty] port-grid-rays: Python to native Lateralus",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1733",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-07T06:15:12Z",
+      "updated_at": "2026-12-07T06:25:44Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "I would like to claim the recurring $25 port bounty for an original approximately 50-line Python integer grid-ray workload. I propose a Lateralus port compiled to C99, pinned known-answer vectors, deterministic offline cases, and a same-host wall-time comparison. Please confirm t"
+    },
+    {
+      "id": 6835732036,
+      "title": "[bounty] Port a downtime interval-union CLI from Python to native Lateralus",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1727",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-07T01:09:53Z",
+      "updated_at": "2026-12-07T01:16:50Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Component Other ### Problem or motivation I would like to reserve the $25 small-program port in BOUNTIES.md. Overlapping maintenance tickets can inflate reported downtime. The proposed original Python CLI reads start/end minute pairs and reports the number of distinct minutes"
+    },
+    {
       "id": 6541993184,
       "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
@@ -1057,6 +1101,76 @@
       "excerpt": "## Overview Implement a testing framework for Rust code in Lux, enabling seamless integration with the existing test infrastructure and comprehensive test coverage. ## Core Features - Rust test runner - Integration with mix test - Coverage reporting - Cross-language test utilitie"
     },
     {
+      "id": 6269038368,
+      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
+      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
+      "repository": "ilhamraduanbis-source/toyol-digital",
+      "created_at": "2026-11-08T08:15:43Z",
+      "updated_at": "2026-12-07T08:12:19Z",
+      "payoutMentionUSD": 1000,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [],
+      "score": 57,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
+    },
+    {
+      "id": 6841142041,
+      "title": "[bounty] Opening a saved notebook replaces its last modification time",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1740",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-07T08:02:16Z",
+      "updated_at": "2026-12-07T08:03:03Z",
+      "payoutMentionUSD": 10,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 57,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "The notebook reader changes the time of the last edit when it opens a saved `.ltlnb` file. A reader that indexes notebooks by `modified_at` will see an old notebook as just edited. The file on disk still has the correct time, but the object and its `to_dict()` result have already"
+    },
+    {
+      "id": 6840311090,
+      "title": "[bounty] normal_pdf returns zero when a finite large sigma overflows normalization",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1737",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-07T07:06:58Z",
+      "updated_at": "2026-12-07T07:35:18Z",
+      "payoutMentionUSD": 10,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bug"
+      ],
+      "score": 57,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Lateralus version lateralus-lang 3.2.0; source e515aba8d25629c3238645d3bb32e75eb468a16c ### Python version Python 3.12.14 ### Operating System macOS ### Component Standard Library ### Bug description normal_pdf(0.0, sigma=1e308) returns 0.0 although its true result is a repre"
+    },
+    {
+      "id": 6839153193,
+      "title": "[bounty] FFI memory helpers fail on Windows because libc lookup is POSIX-only",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1731",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-07T05:47:54Z",
+      "updated_at": "2026-12-07T06:28:07Z",
+      "payoutMentionUSD": 10,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 57,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Summary The Python FFI helpers fail on Windows before any foreign call is attempted. `ffi_alloc()` looks up a POSIX libc name and then falls back to `libc.so.6`, which does not exist on Windows. ### Environment - OS: Windows - Python: 3.12.9 - Package: `lateralus-lang` source"
+    },
+    {
       "id": 6833665903,
       "title": "[bounty] LTLNumber rejects scientific-notation numeric strings without decimal points",
       "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1723",
@@ -1072,120 +1186,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": " ### Proposed $10 recurring micro-bounty: reproducible parsing bug At `main` commit `e515aba8d25629c3238645d3bb32e75eb468a16c`, `LTLNumber` in `lateralus_lang/math_engine.py` routes any string not containing a period to `int()`. Scientific notation is a valid decimal representati"
-    },
-    {
-      "id": 6269038368,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "repository": "ilhamraduanbis-source/toyol-digital",
-      "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-06T22:54:44Z",
-      "payoutMentionUSD": 1000,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 57,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
-    },
-    {
-      "id": 6744639147,
-      "title": "Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)",
-      "html_url": "https://github.com/auscaster/frantic-board/issues/615",
-      "repository": "auscaster/frantic-board",
-      "created_at": "2026-12-02T12:24:11Z",
-      "updated_at": "2026-12-06T19:40:02Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "funded",
-        "delivered"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Frantic bounty #154 Independent audit of a fast CSV parser (csv-reader-speed-01) Worker price: $10 Slots: 1 (filled) Status: delivered Claim: https://gofrantic.com/bounties/154 Funding receipt: https://gofrantic.com/r/307cd84f Frantic is the source of truth. This GitHub issue is "
-    },
-    {
-      "id": 6593660372,
-      "title": "[Bounty] ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-24T23:39:11Z",
-      "updated_at": "2026-11-29T06:33:06Z",
-      "payoutMentionUSD": 75,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2 ### 漏洞描述 / Description ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier) > **Automated"
-    },
-    {
-      "id": 6827358439,
-      "title": "[bounty-watch] policy-blocked",
-      "html_url": "https://github.com/itzebe/blackheart-public/issues/8",
-      "repository": "itzebe/blackheart-public",
-      "created_at": "2026-12-06T13:20:55Z",
-      "updated_at": "2026-12-06T21:49:31Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty-watch"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "This issue was created by an AI agent (OpenHands) on behalf of the operator. A security-relevant change exists, but the recorded participation gates do not permit action. Do not test or submit. Cycle `20261206T214831Z`. A change is a lead, not a confirmed vulnerability. | target "
-    },
-    {
-      "id": 6685345141,
-      "title": "Bounty armor: charges and Common pieces",
-      "html_url": "https://github.com/AlfGoto/Rune/issues/404",
-      "repository": "AlfGoto/Rune",
-      "created_at": "2026-11-29T23:01:20Z",
-      "updated_at": "2026-12-06T21:17:17Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "wayfinder:task",
-        "afk"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## Task The Farming armor mechanic (**Bounty**, working name) and the four Common pieces. ### Decided (don't re-ask) - **Bounty / Abondance**: one charge per **distinct crop type** harvested in the last 90 s (max 10). A type's charge lasts 90 s after you last harvested that type;"
-    },
-    {
-      "id": 6831251625,
-      "title": "[BOUNTY] Medium: A single Byzantine Invalid vote prematurely aborts settlement consensus in check_consensus",
-      "html_url": "https://github.com/paraloom-labs/paraloom-core/issues/1791",
-      "repository": "paraloom-labs/paraloom-core",
-      "created_at": "2026-12-06T18:47:36Z",
-      "updated_at": "2026-12-06T19:14:48Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## Summary In `src/consensus/vote_tally.rs` and `src/consensus/transact.rs`, a single Byzantine validator (holding `< 1/3` stake, e.g. `1` of `4` equal-stake validators) can prematurely abort a valid settlement round in `TransactVerificationCoordinator::check_consensus` (`Node::t"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
