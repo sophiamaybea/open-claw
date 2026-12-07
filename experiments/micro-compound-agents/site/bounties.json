@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:32:51.714Z",
+  "updatedAt": "2026-12-07T22:54:27.882Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -14,26 +14,6 @@
   "scanCount": 320,
   "errors": [],
   "opportunities": [
-    {
-      "id": 6824317128,
-      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-06T08:16:34Z",
-      "updated_at": "2026-12-06T17:18:15Z",
-      "payoutMentionUSD": 975,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 75,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/3 ### 漏洞描述 / Description Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Ba"
-    },
     {
       "id": 6824317189,
       "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
@@ -55,45 +35,6 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/2 ### 漏洞描述 / Description Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on "
     },
     {
-      "id": 5856533546,
-      "title": "Bounty ledger: claims, submissions and payouts",
-      "html_url": "https://github.com/sybil-solutions/local-ai-registry/issues/262",
-      "repository": "sybil-solutions/local-ai-registry",
-      "created_at": "2026-10-14T22:11:01Z",
-      "updated_at": "2026-12-07T01:21:01Z",
-      "payoutMentionUSD": 1000,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty-ledger"
-      ],
-      "score": 70,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Recipe bounties: who claimed, who submitted, what was accepted. Updated every hour; rules in [BOUNTIES.md](https://github.com/sybil-solutions/.github/blob/main/BOUNTIES.md); dashboard at [usage.sybilsolutions.ai](https://usage.sybilsolutions.ai/#work). **2026-12:** 0 accepted, $0"
-    },
-    {
-      "id": 6824317257,
-      "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-06T08:16:35Z",
-      "updated_at": "2026-12-06T17:18:14Z",
-      "payoutMentionUSD": 975,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 70,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/1 ### 漏洞描述 / Description Bounty 1 of 3 (task 2): Contract review - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Bas"
-    },
-    {
       "id": 5862963633,
       "title": "Bounty Golden Path v1: qualified paid-issue discovery → governed execution → verified payout",
       "html_url": "https://github.com/alston-personal/agentmanager/issues/2003",
@@ -109,40 +50,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
-    },
-    {
-      "id": 6833198895,
-      "title": "[Bounty inquiry] Are any BOUNTIES.md bounties still unclaimed? (lsp-hover / benchmark-ingest)",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1722",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-06T21:30:06Z",
-      "updated_at": "2026-12-06T22:15:08Z",
-      "payoutMentionUSD": 300,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hello, and thank you for maintaining BOUNTIES.md. I'm @bhandalz, interested in contributing. My background is Python, TypeScript / Node.js, and CLI tooling. I found BOUNTIES.md, but the claim status is unclear to me before starting any work: - `lsp-hover-signatures` ($300) — I se"
-    },
-    {
-      "id": 6831460977,
-      "title": "[bounty] benchmark-ingest",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1717",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-06T19:04:48Z",
-      "updated_at": "2026-12-06T19:20:52Z",
-      "payoutMentionUSD": 250,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Claiming the $250 benchmark-ingest bounty under BOUNTIES.md rules. Planned deliverables: extend benchmarks/run_benchmarks.py with 5 micro-benchmarks (xxhash64 2MB, lz4 round-trip 4MB, chacha20 1MB, aho_corasick 1000 patterns, radix_sort_u32 100k keys) with matching Python + Node "
     },
     {
       "id": 6685161311,
@@ -861,6 +768,40 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/2 ### 漏洞描述 / Description bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames (`grpc-http2-hpack-framing`) [Reward: $350 USDC] > **Automat"
     },
     {
+      "id": 6779270112,
+      "title": "[X Promotion Bounty] Live /risk Audit on Multi-Asset Tech + Crypto Portfolio + Open-Source CLI Demo",
+      "html_url": "https://github.com/Ayush441-python/AUREN/issues/584",
+      "repository": "Ayush441-python/AUREN",
+      "created_at": "2026-12-03T21:55:38Z",
+      "updated_at": "2026-12-07T21:41:37Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 61,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi AUREN team, Submitting an original **X Promotion Bounty** entry ($50 USDC track per `BOUNTY.md`): - **Published X Post:** https://x.com/swarnasekhar26/status/2128608750500274417 - **X Handle:** `@swarnasekhar26` - **Live API Endpoint Tested:** `POST https://auren-api-8yrq.onre"
+    },
+    {
+      "id": 6848214780,
+      "title": "Bounty request: Bonsai 2 9B on desktop RTX 4060 8 GB at 256K",
+      "html_url": "https://github.com/sybil-solutions/local-ai-registry/issues/676",
+      "repository": "sybil-solutions/local-ai-registry",
+      "created_at": "2026-12-07T14:22:55Z",
+      "updated_at": "2026-12-07T14:36:48Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 61,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Card Desktop NVIDIA GeForce RTX 4060 8 GB (`rtx-4060-8gb`). ### Model `prism-ml/Ternary-Bonsai-2-9B-gguf`, Q2_0. ### Why this model on this card The [desktop RTX 4060 catalogue](https://github.com/sybil-solutions/local-ai-registry/tree/main/registry/recipes/nvidia/rtx-4060-8g"
+    },
+    {
       "id": 6514637235,
       "title": "[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4379",
@@ -901,27 +842,56 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
     },
     {
-      "id": 5948783020,
-      "title": "AI: recalibrate the bounty kill-chance estimate (it underrates bounties it would win)",
-      "html_url": "https://github.com/evenifyouforget/Stronghold-Protocol-EN/issues/29",
-      "repository": "evenifyouforget/Stronghold-Protocol-EN",
-      "created_at": "2026-10-20T20:06:11Z",
-      "updated_at": "2026-12-07T05:05:52Z",
+      "id": 6723140773,
+      "title": "[Zero-Bounty] 最新版 agent 试用：新用户旅程 + bug 报告（验收细则在正文）",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6077",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-01T14:46:59Z",
+      "updated_at": "2026-12-07T19:54:49Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 6,
+      "commentCount": 1,
       "labels": [
-        "enhancement",
         "help wanted",
-        "research-and-development",
-        "bot-players",
-        "drafted-by-ai"
+        "good first issue",
+        "feedback",
+        "user-journey",
+        "ready",
+        "zero-bounty",
+        "docs-only",
+        "keep"
       ],
       "score": 60,
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "**What's wrong** The AI player scores a 机变 bounty card by its expected payout minus its expected LP loss, using its own kill-chance estimate (`bountyKillChance` in `server/match/bot.js`). Measured over 320 bot matches (all difficulties, solo and 4-bot co-op), that estimate is far"
+      "excerpt": "**TL;DR (English).** The agent-facing surface is live: MCP endpoint `https://misakanet.org/mcp` (8 tools), installer `npx @misaka-net/misakanet-setup` 0.10.1, package `misakanet` 3.24.0, Cindy plugin **1.5.35** on the community channel. This issue is a **zero-bounty** call for tw"
+    },
+    {
+      "id": 5383302831,
+      "title": "[Zero-Bounty] 复用 misaka-intake-bot：在你的真实仓库接入并交付 ≥20 样本反馈报告",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/1550",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-09-08T06:56:44Z",
+      "updated_at": "2026-12-07T18:51:38Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 21,
+      "labels": [
+        "help wanted",
+        "area:workflow",
+        "ready",
+        "bounty",
+        "agent-friendly",
+        "zero-bounty",
+        "type:feature",
+        "keep"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## 背景 MisakaNet 的\"CI 失败 → 课程建议 / 自动 intake\"闭环已做成**外部可复用 action**（`Ikalus1988/MisakaNet@v1`，2026-09-20 迁到仓库根并上架 GitHub Marketplace；旧写法 `.github/actions/misaka-intake-bot@main` 因 `owner/repo@ref` 引用不到子目录而失效，见 PR #1932）。本仓自用 dogfood 基线已验证决策质量（22 样本：hit 9/9 对症、0 误配、噪音正确拦截）。 **现状问题**："
     },
     {
       "id": 6593660533,
@@ -1004,42 +974,6 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
     },
     {
-      "id": 6839530968,
-      "title": "[bounty] port-grid-rays: Python to native Lateralus",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1733",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-07T06:15:12Z",
-      "updated_at": "2026-12-07T06:25:44Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "I would like to claim the recurring $25 port bounty for an original approximately 50-line Python integer grid-ray workload. I propose a Lateralus port compiled to C99, pinned known-answer vectors, deterministic offline cases, and a same-host wall-time comparison. Please confirm t"
-    },
-    {
-      "id": 6835732036,
-      "title": "[bounty] Port a downtime interval-union CLI from Python to native Lateralus",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1727",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-07T01:09:53Z",
-      "updated_at": "2026-12-07T01:16:50Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "enhancement"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Component Other ### Problem or motivation I would like to reserve the $25 small-program port in BOUNTIES.md. Overlapping maintenance tickets can inflate reported downtime. The proposed original Python CLI reads start/end minute pairs and reports the number of distinct minutes"
-    },
-    {
       "id": 6541993184,
       "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
@@ -1080,25 +1014,27 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/2 ### 漏洞描述 / Description [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` branches (json-schema-dynamicref-engine) > **Automated CI C"
     },
     {
-      "id": 2878033576,
-      "title": "Rust Testing Framework Integration $350",
-      "html_url": "https://github.com/Spectral-Finance/lux/issues/102",
-      "repository": "Spectral-Finance/lux",
-      "created_at": "2025-02-25T11:10:03Z",
-      "updated_at": "2026-12-06T22:34:19Z",
-      "payoutMentionUSD": 350,
+      "id": 3802747199,
+      "title": "[Contribution] BusKill",
+      "html_url": "https://github.com/QubesOS/qubes-issues/issues/10567",
+      "repository": "QubesOS/qubes-issues",
+      "created_at": "2026-01-12T04:43:57Z",
+      "updated_at": "2026-12-07T13:10:42Z",
+      "payoutMentionUSD": 2600,
       "assignees": [],
-      "commentCount": 23,
+      "commentCount": 21,
       "labels": [
-        "enhancement",
+        "p: major",
+        "community dev",
+        "s: needs review",
         "bounty",
-        "rust"
+        "c: contrib package"
       ],
       "score": 58,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## Overview Implement a testing framework for Rust code in Lux, enabling seamless integration with the existing test infrastructure and comprehensive test coverage. ## Core Features - Rust test runner - Integration with mix test - Coverage reporting - Cross-language test utilitie"
+      "excerpt": "_**Editor's note:** The text below was copied from https://github.com/QubesOS/qubes-issues/issues/10567#issuecomment-6740296439._ ----- # The repo The repo (originally created by forking [qubes-skeleton](https://github.com/QubesOS-contrib/qubes-skeleton) repo) containing the pack"
     },
     {
       "id": 6269038368,
@@ -1106,7 +1042,7 @@
       "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
       "repository": "ilhamraduanbis-source/toyol-digital",
       "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-07T08:12:19Z",
+      "updated_at": "2026-12-07T21:55:23Z",
       "payoutMentionUSD": 1000,
       "assignees": [],
       "commentCount": 2,
@@ -1118,74 +1054,161 @@
       "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
     },
     {
-      "id": 6841142041,
-      "title": "[bounty] Opening a saved notebook replaces its last modification time",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1740",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-07T08:02:16Z",
-      "updated_at": "2026-12-07T08:03:03Z",
-      "payoutMentionUSD": 10,
+      "id": 6593660372,
+      "title": "[Bounty] ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof ",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-24T23:39:11Z",
+      "updated_at": "2026-11-29T06:33:06Z",
+      "payoutMentionUSD": 75,
       "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "The notebook reader changes the time of the last edit when it opens a saved `.ltlnb` file. A reader that indexes notebooks by `modified_at` will see an old notebook as just edited. The file on disk still has the correct time, but the object and its `to_dict()` result have already"
-    },
-    {
-      "id": 6840311090,
-      "title": "[bounty] normal_pdf returns zero when a finite large sigma overflows normalization",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1737",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-07T07:06:58Z",
-      "updated_at": "2026-12-07T07:35:18Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 0,
+      "commentCount": 5,
       "labels": [
-        "bug"
+        "bounty",
+        "real"
       ],
       "score": 57,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Lateralus version lateralus-lang 3.2.0; source e515aba8d25629c3238645d3bb32e75eb468a16c ### Python version Python 3.12.14 ### Operating System macOS ### Component Standard Library ### Bug description normal_pdf(0.0, sigma=1e308) returns 0.0 although its true result is a repre"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2 ### 漏洞描述 / Description ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier) > **Automated"
     },
     {
-      "id": 6839153193,
-      "title": "[bounty] FFI memory helpers fail on Windows because libc lookup is POSIX-only",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1731",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-07T05:47:54Z",
-      "updated_at": "2026-12-07T06:28:07Z",
-      "payoutMentionUSD": 10,
+      "id": 5516825464,
+      "title": "[LIVE] Verified NIM bounty board",
+      "html_url": "https://github.com/Saidur-droid/MergeEarn/issues/33",
+      "repository": "Saidur-droid/MergeEarn",
+      "created_at": "2026-09-20T08:52:35Z",
+      "updated_at": "2026-12-07T22:47:08Z",
+      "payoutMentionUSD": null,
       "assignees": [],
       "commentCount": 1,
       "labels": [],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Summary The Python FFI helpers fail on Windows before any foreign call is attempted. `ffi_alloc()` looks up a POSIX libc name and then falls back to `libc.so.6`, which does not exist on Windows. ### Environment - OS: Windows - Python: 3.12.9 - Package: `lateralus-lang` source"
+      "excerpt": "# MergeEarn live community bounty board This is the public, automatically maintained entry point for contributor-friendly MergeEarn work. **Live app:** https://mergeearn.vercel.app **GitHub Contribute page:** https://github.com/Saidur-droid/MergeEarn/contribute A task is paid onl"
     },
     {
-      "id": 6833665903,
-      "title": "[bounty] LTLNumber rejects scientific-notation numeric strings without decimal points",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1723",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-06T22:10:06Z",
-      "updated_at": "2026-12-06T23:25:06Z",
-      "payoutMentionUSD": 10,
+      "id": 6855391127,
+      "title": "[Bounty] `dry files rsync run` — answer 2 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-07T20:23:13Z",
+      "updated_at": "2026-12-07T20:56:51Z",
+      "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "commentCount": 3,
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": " ### Proposed $10 recurring micro-bounty: reproducible parsing bug At `main` commit `e515aba8d25629c3238645d3bb32e75eb468a16c`, `LTLNumber` in `lateralus_lang/math_engine.py` routes any string not containing a period to `int()`. Scientific notation is a valid decimal representati"
+      "excerpt": "<!-- misakanet-question-bounty:anchor-6229 --> # [Bounty] `dry files rsync run` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of t"
+    },
+    {
+      "id": 6855390559,
+      "title": "[Bounty] `hard media migration` — answer 2 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-07T20:23:11Z",
+      "updated_at": "2026-12-07T20:52:59Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- misakanet-question-bounty:anchor-6242 --> # [Bounty] `hard media migration` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of "
+    },
+    {
+      "id": 6855379284,
+      "title": "[Bounty] `file library torrent` — answer 3 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-07T20:22:33Z",
+      "updated_at": "2026-12-07T20:51:21Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- misakanet-question-bounty:anchor-6398 --> # [Bounty] `file library torrent` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of "
+    },
+    {
+      "id": 6855388007,
+      "title": "[Bounty] `cli pattern there` — answer 2 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-07T20:23:02Z",
+      "updated_at": "2026-12-07T20:50:38Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- misakanet-question-bounty:anchor-5820 --> # [Bounty] `cli pattern there` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of the"
+    },
+    {
+      "id": 6855374111,
+      "title": "[Bounty] `force qbittorrent` — answer 5 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6439",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-07T20:22:16Z",
+      "updated_at": "2026-12-07T20:50:02Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- misakanet-question-bounty:anchor-6308 --> # [Bounty] `force qbittorrent` — answer 5 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of the"
+    },
+    {
+      "id": 6855381296,
+      "title": "[Bounty] `service` — answer 3 linked question(s)",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-07T20:22:40Z",
+      "updated_at": "2026-12-07T20:49:50Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "ready",
+        "bounty"
+      ],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- misakanet-question-bounty:anchor-6273 --> # [Bounty] `service` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns "
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
