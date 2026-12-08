@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:54:27.882Z",
+  "updatedAt": "2026-12-08T10:57:22.496Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -15,12 +15,32 @@
   "errors": [],
   "opportunities": [
     {
+      "id": 6824317128,
+      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-06T08:16:34Z",
+      "updated_at": "2026-12-08T01:24:36Z",
+      "payoutMentionUSD": 975,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 75,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/3 ### 漏洞描述 / Description Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on Ba"
+    },
+    {
       "id": 6824317189,
       "title": "[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421",
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
       "created_at": "2026-12-06T08:16:35Z",
-      "updated_at": "2026-12-07T03:07:51Z",
+      "updated_at": "2026-12-08T04:58:52Z",
       "payoutMentionUSD": 975,
       "assignees": [],
       "commentCount": 2,
@@ -33,6 +53,66 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/2 ### 漏洞描述 / Description Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC **Reward:** 5 USDC (the worker receives 4.975 USDC after the 0.50% fee), already locked in the live escrow on "
+    },
+    {
+      "id": 6153935870,
+      "title": "💰 Bounty Seguro ($$750): 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ",
+      "html_url": "https://github.com/alfrexo95/bounty-bot/issues/76",
+      "repository": "alfrexo95/bounty-bot",
+      "created_at": "2026-11-02T00:28:26Z",
+      "updated_at": "2026-12-08T02:34:41Z",
+      "payoutMentionUSD": 750,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "escrow"
+      ],
+      "score": 69,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "🤖 **Bounty con Pago Garantizado (Escrow)** - **Título:** 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] 💰 Bount - **Monto:** $$750 - **Plataforma:** GitHub Issue - **Enlace:** [Ir al Issue](https://github.com/alfrexo95/bounty-bot/issues/75) --- ### 💰 Pay"
+    },
+    {
+      "id": 6151080966,
+      "title": "💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] 💰 Bount",
+      "html_url": "https://github.com/alfrexo95/bounty-bot/issues/75",
+      "repository": "alfrexo95/bounty-bot",
+      "created_at": "2026-11-01T19:26:55Z",
+      "updated_at": "2026-12-08T02:20:59Z",
+      "payoutMentionUSD": 750,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "escrow"
+      ],
+      "score": 69,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "🤖 **Bounty con Pago Garantizado (Escrow)** - **Título:** [Bounty] 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): 💰 Bounty Seguro - **Monto:** $$750 - **Plataforma:** GitHub Issue - **Enlace:** [Ir al Issue](https://github.com/zhangjiayang6835-cyber/bounty-plaza/is"
+    },
+    {
+      "id": 6131350727,
+      "title": "💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] [Bounty",
+      "html_url": "https://github.com/alfrexo95/bounty-bot/issues/69",
+      "repository": "alfrexo95/bounty-bot",
+      "created_at": "2026-10-31T04:58:34Z",
+      "updated_at": "2026-12-08T01:46:07Z",
+      "payoutMentionUSD": 750,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "escrow"
+      ],
+      "score": 69,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "🤖 **Bounty con Pago Garantizado (Escrow)** - **Título:** [Bounty] 💰 Bounty Seguro ($$750): [Bounty] [Bounty $750] Improve Qwen3-TTS Code Pred - **Monto:** $$750 - **Plataforma:** GitHub Issue - **Enlace:** [Ir al Issue](https://github.com/zhangjiayang6835-cyber/bounty-plaza/iss"
     },
     {
       "id": 5862963633,
@@ -70,6 +150,40 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1 ### 漏洞描述 / Description [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames) > **Aut"
+    },
+    {
+      "id": 6057432618,
+      "title": "[BOUNTY] Medium: transfer.ts prematurely marks input notes spent on queue acceptance without settlement confirmation and ignores root skew between input Merkle paths (paraloom-wallet)",
+      "html_url": "https://github.com/paraloom-labs/paraloom-wallet/issues/128",
+      "repository": "paraloom-labs/paraloom-wallet",
+      "created_at": "2026-10-27T10:31:43Z",
+      "updated_at": "2026-12-08T08:37:19Z",
+      "payoutMentionUSD": 150,
+      "assignees": [],
+      "commentCount": 5,
+      "labels": [],
+      "score": 64,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "# [BOUNTY] Medium: transfer.ts prematurely marks input notes spent on queue acceptance without settlement confirmation and ignores root skew between input Merkle paths (paraloom-wallet) ### Target Information - **Repository**: `paraloom-labs/paraloom-wallet` - **File**: `lib/para"
+    },
+    {
+      "id": 6021980271,
+      "title": "[BOUNTY] Medium: Missing SPL asset instruction builders (deposit_note_spl, init_asset_vault, set_asset_deposit_cap, set_min_token_stake) and derive_asset_config in bridge::solana::instructions, breaking off-chain client ",
+      "html_url": "https://github.com/paraloom-labs/paraloom-core/issues/1218",
+      "repository": "paraloom-labs/paraloom-core",
+      "created_at": "2026-10-25T07:23:45Z",
+      "updated_at": "2026-12-08T07:25:17Z",
+      "payoutMentionUSD": 150,
+      "assignees": [],
+      "commentCount": 6,
+      "labels": [],
+      "score": 64,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Severity **Medium ($150 USDC – Stage 1 Solana Bridge & Client Toolchain Scope)** ## Settlement Wallet (USDC Base / EVM – Mandatory Invariant) `0x3a5E08708dd1CF22AAe94f913Ab69b17b80a3dC5` ## Affected Files - `src/bridge/solana/instructions.rs` - `src/bin/paraloom_cli.rs` --- ##"
     },
     {
       "id": 6685161222,
@@ -785,23 +899,6 @@
       "excerpt": "Hi AUREN team, Submitting an original **X Promotion Bounty** entry ($50 USDC track per `BOUNTY.md`): - **Published X Post:** https://x.com/swarnasekhar26/status/2128608750500274417 - **X Handle:** `@swarnasekhar26` - **Live API Endpoint Tested:** `POST https://auren-api-8yrq.onre"
     },
     {
-      "id": 6848214780,
-      "title": "Bounty request: Bonsai 2 9B on desktop RTX 4060 8 GB at 256K",
-      "html_url": "https://github.com/sybil-solutions/local-ai-registry/issues/676",
-      "repository": "sybil-solutions/local-ai-registry",
-      "created_at": "2026-12-07T14:22:55Z",
-      "updated_at": "2026-12-07T14:36:48Z",
-      "payoutMentionUSD": 50,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 61,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Card Desktop NVIDIA GeForce RTX 4060 8 GB (`rtx-4060-8gb`). ### Model `prism-ml/Ternary-Bonsai-2-9B-gguf`, Q2_0. ### Why this model on this card The [desktop RTX 4060 catalogue](https://github.com/sybil-solutions/local-ai-registry/tree/main/registry/recipes/nvidia/rtx-4060-8g"
-    },
-    {
       "id": 6514637235,
       "title": "[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4379",
@@ -842,12 +939,251 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
     },
     {
+      "id": 6868314742,
+      "title": "[100 JNZ] Discord bot example",
+      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12",
+      "repository": "janzeerOrg/janzeer-sdk-ts",
+      "created_at": "2026-12-08T10:17:48Z",
+      "updated_at": "2026-12-08T10:48:42Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "**What to do:** `examples/discord-bot/` with its own `package.json`, `bot.ts` and `README.md` (discord.js, slash commands). - `/block`: the latest block (height, hash, transactions, age). `/balance <address>`: the JNZ balance, after validating the address with the SDK. `/tx <hash"
+    },
+    {
+      "id": 6868312898,
+      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
+      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "created_at": "2026-12-08T10:17:41Z",
+      "updated_at": "2026-12-08T10:48:40Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "A small screen next to a board that shows each new block as it becomes final. **What to do:** `examples/pi_ticker/` with `ticker.py`, `README.md` and `requirements.txt`. - Subscribe with `JanzeerRpcWs.subscribe_new_blocks` (see `examples/06_watch_new_blocks.py`); show height, the"
+    },
+    {
+      "id": 6868311012,
+      "title": "[50 JNZ] Home Assistant sensors for a node",
+      "html_url": "https://github.com/janzeerOrg/janzeer-node/issues/5",
+      "repository": "janzeerOrg/janzeer-node",
+      "created_at": "2026-12-08T10:17:35Z",
+      "updated_at": "2026-12-08T10:48:37Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "People who run a node at home want it next to their other devices. **What to do:** `contrib/home-assistant/janzeer.yaml` (a package of RESTful sensors, no custom component) and a README. - Sensors from `GET /api/v1/info/sync` (`payload.syncStatus`, `tipHeight`, `targetHeight`, `p"
+    },
+    {
+      "id": 6868309335,
+      "title": "[50 JNZ] Grafana dashboard for a validator",
+      "html_url": "https://github.com/janzeerOrg/janzeer-node/issues/4",
+      "repository": "janzeerOrg/janzeer-node",
+      "created_at": "2026-12-08T10:17:29Z",
+      "updated_at": "2026-12-08T10:48:34Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "A node exposes Prometheus metrics, but there is no dashboard to import. **What to do:** `contrib/grafana/janzeer-node.json` and `contrib/grafana/README.md`. - Enable the endpoint on a downloaded node: in the bundle's `start.sh` change `--management.endpoints.web.exposure.include="
+    },
+    {
+      "id": 6868307120,
+      "title": "[50 JNZ] Translate the user guide into your language",
+      "html_url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
+      "repository": "janzeerOrg/janzeer-docs",
+      "created_at": "2026-12-08T10:17:21Z",
+      "updated_at": "2026-12-08T10:48:32Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "documentation",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "The user guide exists in English (`en/user-guide.md`) and Arabic (`ar/user-guide.md`). Two more languages are paid this month, one bounty per language: comment with the language you take before you start. **What to do:** `<code>/user-guide.md` (ISO 639-1 folder, for example `tr/`"
+    },
+    {
+      "id": 6866411355,
+      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
+      "html_url": "https://github.com/hanzoai/benchmarks/issues/8",
+      "repository": "hanzoai/benchmarks",
+      "created_at": "2026-12-08T08:32:48Z",
+      "updated_at": "2026-12-08T10:20:48Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Use existing Hanzo Research Python package (hanzoai/python-sdk/pkg/hanzo-research), Rust crate (hanzoai/ml/hanzo-research), and /v1/research as the sole evidence write path. Implement a public-data conformance harness for every new benchmark lane: frozen suite/seed/split, checkpo"
+    },
+    {
+      "id": 6867627577,
+      "title": "[App bounty] Spotify: let the agent read and control listening",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/186",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-08T09:39:46Z",
+      "updated_at": "2026-12-08T10:19:06Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal The Taku agent can read the user's Spotify listening and control it on request. ## Coverage **Read:** now playing, play history, playlists, saved tracks **Do:** play, pause, skip, search, add a track to an existing playlist, create a playlist ## What counts as done Any te"
+    },
+    {
+      "id": 6867630387,
+      "title": "[App bounty] Discord: let the agent read and reply to messages",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/190",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-08T09:39:55Z",
+      "updated_at": "2026-12-08T10:15:50Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal The Taku agent can read the user's Discord messages and reply on request. ## Coverage **Read:** server channels, direct messages, mentions **Do:** send a message, reply, add a reaction Discord prohibits automating user accounts through its API (self-bots). Only approaches"
+    },
+    {
+      "id": 6867629644,
+      "title": "[App bounty] DoorDash and Uber Eats: let the agent track and place orders",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/189",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-08T09:39:53Z",
+      "updated_at": "2026-12-08T10:09:37Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal The Taku agent can read the user's food orders and place or repeat an order on request. Submit DoorDash and Uber Eats as separate claims; both are in scope here. ## Coverage (each app) **Read:** current order status, order history, saved stores **Do:** search, add to cart"
+    },
+    {
+      "id": 6867628233,
+      "title": "[App bounty] Reddit: let the agent read discussions and act on posts",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/187",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-08T09:39:48Z",
+      "updated_at": "2026-12-08T10:04:32Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal The Taku agent can read what the user follows on Reddit, summarize discussions on request, and act on posts. ## Coverage **Read:** home feed, subscribed communities, saved posts, viewed posts and their comments **Do:** search, save, post, comment, vote ## What counts as d"
+    },
+    {
+      "id": 6867628848,
+      "title": "[App bounty] Slack: let the agent read and act on workspace messages",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/188",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-08T09:39:50Z",
+      "updated_at": "2026-12-08T10:04:23Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal The Taku agent can read the user's Slack messages and act on them on request. ## Coverage **Read:** channels, direct messages, mentions, threads, files **Do:** send a message, reply in a thread, add a reaction, set a reminder, change status, search ## What counts as done "
+    },
+    {
+      "id": 6867630953,
+      "title": "[App bounty] Instagram (web): find out what the agent can read and do",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/191",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-08T09:39:57Z",
+      "updated_at": "2026-12-08T09:57:28Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal Instagram's Android app depends on Play Integrity, which Taku builds may not pass. Find out how much the agent can read and do through the Instagram web client in background Chrome, and build a working prototype for the most useful items. ## Coverage **Read:** feed, Reels"
+    },
+    {
       "id": 6723140773,
       "title": "[Zero-Bounty] 最新版 agent 试用：新用户旅程 + bug 报告（验收细则在正文）",
       "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6077",
       "repository": "Ikalus1988/MisakaNet",
       "created_at": "2026-12-01T14:46:59Z",
-      "updated_at": "2026-12-07T19:54:49Z",
+      "updated_at": "2026-12-08T02:55:41Z",
       "payoutMentionUSD": null,
       "assignees": [],
       "commentCount": 1,
@@ -866,349 +1202,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "**TL;DR (English).** The agent-facing surface is live: MCP endpoint `https://misakanet.org/mcp` (8 tools), installer `npx @misaka-net/misakanet-setup` 0.10.1, package `misakanet` 3.24.0, Cindy plugin **1.5.35** on the community channel. This issue is a **zero-bounty** call for tw"
-    },
-    {
-      "id": 5383302831,
-      "title": "[Zero-Bounty] 复用 misaka-intake-bot：在你的真实仓库接入并交付 ≥20 样本反馈报告",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/1550",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-09-08T06:56:44Z",
-      "updated_at": "2026-12-07T18:51:38Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 21,
-      "labels": [
-        "help wanted",
-        "area:workflow",
-        "ready",
-        "bounty",
-        "agent-friendly",
-        "zero-bounty",
-        "type:feature",
-        "keep"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## 背景 MisakaNet 的\"CI 失败 → 课程建议 / 自动 intake\"闭环已做成**外部可复用 action**（`Ikalus1988/MisakaNet@v1`，2026-09-20 迁到仓库根并上架 GitHub Marketplace；旧写法 `.github/actions/misaka-intake-bot@main` 因 `owner/repo@ref` 引用不到子目录而失效，见 PR #1932）。本仓自用 dogfood 基线已验证决策质量（22 样本：hit 9/9 对症、0 误配、噪音正确拦截）。 **现状问题**："
-    },
-    {
-      "id": 6593660533,
-      "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-24T23:39:12Z",
-      "updated_at": "2026-11-29T06:02:22Z",
-      "payoutMentionUSD": 175,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1 ### 漏洞描述 / Description ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC > **Automated CI Conformance "
-    },
-    {
-      "id": 6514636733,
-      "title": "[Bounty] bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4376",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-20T15:40:28Z",
-      "updated_at": "2026-11-29T06:01:24Z",
-      "payoutMentionUSD": 175,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/1 ### 漏洞描述 / Description bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope tag (`evaluate_instance_frames`) [Reward: $175 USDC] > "
-    },
-    {
-      "id": 6485740515,
-      "title": "[Bounty] ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append desc",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4371",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-19T08:41:47Z",
-      "updated_at": "2026-11-29T06:01:00Z",
-      "payoutMentionUSD": 175,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/2 ### 漏洞描述 / Description ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append descriptors - Reward $175 USDC > **Automated CI Conformance Mi"
-    },
-    {
-      "id": 6485740693,
-      "title": "[Bounty] [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syn",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4372",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-19T08:41:48Z",
-      "updated_at": "2026-11-29T06:00:59Z",
-      "payoutMentionUSD": 200,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
-    },
-    {
-      "id": 6541993184,
-      "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-22T11:46:55Z",
-      "updated_at": "2026-11-29T06:27:59Z",
-      "payoutMentionUSD": 125,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/1 ### 漏洞描述 / Description fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction-envelope residue ($125 bounty) [collect_trace_event_fra"
-    },
-    {
-      "id": 6514636911,
-      "title": "[Bounty] [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` bran",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4377",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-20T15:40:29Z",
-      "updated_at": "2026-11-29T06:00:52Z",
-      "payoutMentionUSD": 150,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/2 ### 漏洞描述 / Description [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` branches (json-schema-dynamicref-engine) > **Automated CI C"
-    },
-    {
-      "id": 3802747199,
-      "title": "[Contribution] BusKill",
-      "html_url": "https://github.com/QubesOS/qubes-issues/issues/10567",
-      "repository": "QubesOS/qubes-issues",
-      "created_at": "2026-01-12T04:43:57Z",
-      "updated_at": "2026-12-07T13:10:42Z",
-      "payoutMentionUSD": 2600,
-      "assignees": [],
-      "commentCount": 21,
-      "labels": [
-        "p: major",
-        "community dev",
-        "s: needs review",
-        "bounty",
-        "c: contrib package"
-      ],
-      "score": 58,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "_**Editor's note:** The text below was copied from https://github.com/QubesOS/qubes-issues/issues/10567#issuecomment-6740296439._ ----- # The repo The repo (originally created by forking [qubes-skeleton](https://github.com/QubesOS-contrib/qubes-skeleton) repo) containing the pack"
-    },
-    {
-      "id": 6269038368,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "repository": "ilhamraduanbis-source/toyol-digital",
-      "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-07T21:55:23Z",
-      "payoutMentionUSD": 1000,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 57,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
-    },
-    {
-      "id": 6593660372,
-      "title": "[Bounty] ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-24T23:39:11Z",
-      "updated_at": "2026-11-29T06:33:06Z",
-      "payoutMentionUSD": 75,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2 ### 漏洞描述 / Description ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier) > **Automated"
-    },
-    {
-      "id": 5516825464,
-      "title": "[LIVE] Verified NIM bounty board",
-      "html_url": "https://github.com/Saidur-droid/MergeEarn/issues/33",
-      "repository": "Saidur-droid/MergeEarn",
-      "created_at": "2026-09-20T08:52:35Z",
-      "updated_at": "2026-12-07T22:47:08Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "# MergeEarn live community bounty board This is the public, automatically maintained entry point for contributor-friendly MergeEarn work. **Live app:** https://mergeearn.vercel.app **GitHub Contribute page:** https://github.com/Saidur-droid/MergeEarn/contribute A task is paid onl"
-    },
-    {
-      "id": 6855391127,
-      "title": "[Bounty] `dry files rsync run` — answer 2 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6447",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-07T20:23:13Z",
-      "updated_at": "2026-12-07T20:56:51Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-6229 --> # [Bounty] `dry files rsync run` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of t"
-    },
-    {
-      "id": 6855390559,
-      "title": "[Bounty] `hard media migration` — answer 2 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6446",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-07T20:23:11Z",
-      "updated_at": "2026-12-07T20:52:59Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-6242 --> # [Bounty] `hard media migration` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of "
-    },
-    {
-      "id": 6855379284,
-      "title": "[Bounty] `file library torrent` — answer 3 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6440",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-07T20:22:33Z",
-      "updated_at": "2026-12-07T20:51:21Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-6398 --> # [Bounty] `file library torrent` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of "
-    },
-    {
-      "id": 6855388007,
-      "title": "[Bounty] `cli pattern there` — answer 2 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6445",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-07T20:23:02Z",
-      "updated_at": "2026-12-07T20:50:38Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-5820 --> # [Bounty] `cli pattern there` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of the"
-    },
-    {
-      "id": 6855374111,
-      "title": "[Bounty] `force qbittorrent` — answer 5 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6439",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-07T20:22:16Z",
-      "updated_at": "2026-12-07T20:50:02Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-6308 --> # [Bounty] `force qbittorrent` — answer 5 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of the"
-    },
-    {
-      "id": 6855381296,
-      "title": "[Bounty] `service` — answer 3 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6442",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-07T20:22:40Z",
-      "updated_at": "2026-12-07T20:49:50Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-6273 --> # [Bounty] `service` — answer 3 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns "
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
