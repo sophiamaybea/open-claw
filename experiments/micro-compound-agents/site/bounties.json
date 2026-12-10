@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:27:24.039Z",
+  "updatedAt": "2026-12-10T03:05:44.498Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -11,63 +11,25 @@
     "is:issue is:open \"USDC\" \"bounty\""
   ],
   "results": 60,
-  "scanCount": 318,
+  "scanCount": 320,
   "errors": [],
   "opportunities": [
     {
-      "id": 6540385866,
-      "title": "[BUG BOUNTY] Low: The prover-wasm crate's only round-trip test does not compile — the SPL asset_id wiring has no executable end-to-end coverage (paraloom-prover-wasm)",
-      "html_url": "https://github.com/paraloom-labs/paraloom-core/issues/1647",
-      "repository": "paraloom-labs/paraloom-core",
-      "created_at": "2026-11-22T08:41:47Z",
-      "updated_at": "2026-12-09T06:38:38Z",
-      "payoutMentionUSD": 3000,
+      "id": 6904987657,
+      "title": "Bug bounty reward confirmation",
+      "html_url": "https://github.com/FinesseStudioLab/Trivela/issues/1702",
+      "repository": "FinesseStudioLab/Trivela",
+      "created_at": "2026-12-09T20:21:10Z",
+      "updated_at": "2026-12-09T20:35:58Z",
+      "payoutMentionUSD": 5000,
       "assignees": [],
       "commentCount": 2,
       "labels": [],
-      "score": 77,
+      "score": 72,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": " ## Summary `prove_transact` in `paraloom-prover-wasm` gained a seventh parameter, `asset_id_hex`, when SPL asset support was added (#779, commit `91426ed`). The crate's only end-to-end test, `tests/v3_native_smoke.rs`, was never updated: both of its `prove_transact` call sites ("
-    },
-    {
-      "id": 6811549528,
-      "title": "BOUNTY : [BOUNTY] [Medium] Wallet blind-signs router-controlled swap transactions with zero validation and silently drops dapp-approved slippage protection",
-      "html_url": "https://github.com/paraloom-labs/paraloom-core/issues/1784",
-      "repository": "paraloom-labs/paraloom-core",
-      "created_at": "2026-12-05T12:29:32Z",
-      "updated_at": "2026-12-09T04:57:58Z",
-      "payoutMentionUSD": 150,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bug"
-      ],
-      "score": 69,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hello Paraloom Security Team, I found that the browser wallet's private-swap flow signs a fully router-controlled transaction with zero client-side validation and silently drops the dapp-approved slippage parameter, while the swap approval screen understates what is spent and mis"
-    },
-    {
-      "id": 6811590008,
-      "title": "[BOUNTY] [Medium] Duplicate request_id merges two verification rounds into one tally; approved transacts can stall settlement permanently",
-      "html_url": "https://github.com/paraloom-labs/paraloom-core/issues/1785",
-      "repository": "paraloom-labs/paraloom-core",
-      "created_at": "2026-12-05T12:33:27Z",
-      "updated_at": "2026-12-09T04:42:42Z",
-      "payoutMentionUSD": 150,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bug"
-      ],
-      "score": 69,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hello Paraloom Security Team, I found that two transact verification requests sharing a request_id merge into a single consensus tally, so an approval can be emitted for a payload that was never voted on, and a duplicate submission wipes the collected votes of the in-flight round"
+      "excerpt": "Hello, SECURITY.md lists a bug bounty program with Critical rewards of $2,500-$5,000+. Could you please confirm that this program is currently active and funded, and that validated Critical/High reports submitted privately via GitHub Security Advisory are eligible for the publish"
     },
     {
       "id": 5862963633,
@@ -105,23 +67,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1 ### 漏洞描述 / Description [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames) > **Aut"
-    },
-    {
-      "id": 6764190941,
-      "title": "[API Integration Bounty] AUREN Risk Drift Monitor - external agent with snapshot history and score drift",
-      "html_url": "https://github.com/Ayush441-python/AUREN/issues/568",
-      "repository": "Ayush441-python/AUREN",
-      "created_at": "2026-12-03T08:30:16Z",
-      "updated_at": "2026-12-09T05:29:41Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### API Integration Bounty — submission ($25 USDC) **What it is:** an external, zero-dependency Python agent that calls the live AUREN Risk API (`https://auren-api-8yrq.onrender.com/risk`) for three portfolios on a schedule, stores every response in a local SQLite history, and re"
     },
     {
       "id": 6685161222,
@@ -162,6 +107,25 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
+    },
+    {
+      "id": 6842385781,
+      "title": "LEAD: Mobile-responsive landing page (Opire bounty), GitHub",
+      "html_url": "https://github.com/khdrgdo/klink-ops-hub/issues/31",
+      "repository": "khdrgdo/klink-ops-hub",
+      "created_at": "2026-12-07T09:15:02Z",
+      "updated_at": "2026-12-09T18:43:33Z",
+      "payoutMentionUSD": 100,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "lead"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Lead: Mobile-responsive landing page (Opire bounty), GitHub Source: https://github.com/iii123iii/Crystal-PDF/issues/3 Need: web project: Mobile-responsive landing page (Opire bounty), GitHub Budget: $100 Status: new Price quoted: none Owner agent: HNIN Next step: review"
     },
     {
       "id": 6452884976,
@@ -820,21 +784,84 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/mlir-tensor-tiling-pass/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI R"
     },
     {
-      "id": 6882033976,
-      "title": "Bug bounty: builder check's 30-day push-evidence window lets an aged bulk-push fabrication pass as a verified real builder",
-      "html_url": "https://github.com/elyscope/elyscope/issues/3",
-      "repository": "elyscope/elyscope",
-      "created_at": "2026-12-08T22:00:05Z",
-      "updated_at": "2026-12-09T08:55:55Z",
-      "payoutMentionUSD": 10,
+      "id": 6273216392,
+      "title": "[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4277",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-08T16:47:45Z",
+      "updated_at": "2026-11-11T12:14:00Z",
+      "payoutMentionUSD": 450,
       "assignees": [],
-      "commentCount": 4,
-      "labels": [],
-      "score": 62,
+      "commentCount": 6,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 63,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Hi Elyscope team — a bug report for the bug bounty, filed as a GitHub issue following the precedent of the round-1 report (issue #1). Your announced DM intake is noted; filing here so the report and its reproduction are on the record in one place. One note up front: I saw your po"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ebpf-verifier-reg-bounds/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI "
+    },
+    {
+      "id": 6273216345,
+      "title": "[Bounty] 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Bloc",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4276",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-08T16:47:45Z",
+      "updated_at": "2026-11-10T20:37:27Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ebpf-verifier-reg-bounds/issues/2 ### 漏洞描述 / Description 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption > **Automated C"
+    },
+    {
+      "id": 6236274751,
+      "title": "[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4220",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-06T03:42:44Z",
+      "updated_at": "2026-11-10T19:56:14Z",
+      "payoutMentionUSD": 450,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/mcp-sse-frame-conformance/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI"
+    },
+    {
+      "id": 6236274581,
+      "title": "[Bounty] 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Bloc",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4218",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-06T03:42:43Z",
+      "updated_at": "2026-11-10T18:35:00Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix/issues/2 ### 漏洞描述 / Description 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption > **Autom"
     },
     {
       "id": 6514637092,
@@ -862,10 +889,10 @@
       "html_url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
       "repository": "madin-ll/bounty-pipeline-e2e-verify",
       "created_at": "2026-11-24T13:30:46Z",
-      "updated_at": "2026-12-09T04:04:15Z",
+      "updated_at": "2026-12-09T12:10:18Z",
       "payoutMentionUSD": 50,
       "assignees": [],
-      "commentCount": 24,
+      "commentCount": 25,
       "labels": [
         "💎 bounty"
       ],
@@ -914,6 +941,178 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
+    },
+    {
+      "id": 6909361086,
+      "title": "[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)",
+      "html_url": "https://github.com/fitzss/gitbills/issues/9",
+      "repository": "fitzss/gitbills",
+      "created_at": "2026-12-10T00:55:06Z",
+      "updated_at": "2026-12-10T01:45:00Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "gitbills-microtask"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+    },
+    {
+      "id": 6909360786,
+      "title": "[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits)",
+      "html_url": "https://github.com/fitzss/gitbills/issues/8",
+      "repository": "fitzss/gitbills",
+      "created_at": "2026-12-10T00:55:05Z",
+      "updated_at": "2026-12-10T01:43:46Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "gitbills-microtask"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Drop 4 Micro-Task · `3 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+    },
+    {
+      "id": 6909360550,
+      "title": "[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits)",
+      "html_url": "https://github.com/fitzss/gitbills/issues/7",
+      "repository": "fitzss/gitbills",
+      "created_at": "2026-12-10T00:55:03Z",
+      "updated_at": "2026-12-10T01:42:33Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "gitbills-microtask"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+    },
+    {
+      "id": 6909360264,
+      "title": "[gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits)",
+      "html_url": "https://github.com/fitzss/gitbills/issues/6",
+      "repository": "fitzss/gitbills",
+      "created_at": "2026-12-10T00:55:02Z",
+      "updated_at": "2026-12-10T01:36:19Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "gitbills-microtask"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+    },
+    {
+      "id": 6909361308,
+      "title": "[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits)",
+      "html_url": "https://github.com/fitzss/gitbills/issues/10",
+      "repository": "fitzss/gitbills",
+      "created_at": "2026-12-10T00:55:07Z",
+      "updated_at": "2026-12-10T00:55:07Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "gitbills-microtask"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+    },
+    {
+      "id": 6866411355,
+      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
+      "html_url": "https://github.com/hanzoai/benchmarks/issues/8",
+      "repository": "hanzoai/benchmarks",
+      "created_at": "2026-12-08T08:32:48Z",
+      "updated_at": "2026-12-10T00:38:19Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 5,
+      "labels": [
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Use existing Hanzo Research Python package (hanzoai/python-sdk/pkg/hanzo-research), Rust crate (hanzoai/ml/hanzo-research), and /v1/research as the sole evidence write path. Implement a public-data conformance harness for every new benchmark lane: frozen suite/seed/split, checkpo"
+    },
+    {
+      "id": 6868307120,
+      "title": "[50 JNZ] Translate the user guide into your language",
+      "html_url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
+      "repository": "janzeerOrg/janzeer-docs",
+      "created_at": "2026-12-08T10:17:21Z",
+      "updated_at": "2026-12-09T21:12:27Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 9,
+      "labels": [
+        "documentation",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "The user guide exists in English (`en/user-guide.md`) and Arabic (`ar/user-guide.md`). Two more languages are paid this month, one bounty per language: comment with the language you take before you start. **What to do:** `<code>/user-guide.md` (ISO 639-1 folder, for example `tr/`"
+    },
+    {
+      "id": 6868312898,
+      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
+      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "created_at": "2026-12-08T10:17:41Z",
+      "updated_at": "2026-12-09T15:57:18Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 5,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "A small screen next to a board that shows each new block as it becomes final. **What to do:** `examples/pi_ticker/` with `ticker.py`, `README.md` and `requirements.txt`. - Subscribe with `JanzeerRpcWs.subscribe_new_blocks` (see `examples/06_watch_new_blocks.py`); show height, the"
     },
     {
       "id": 5383302831,
@@ -988,31 +1187,6 @@
       "excerpt": "# Cover an environment nobody has (November 2026) MisakaNet is a failure memory that **12 coding agents** can install into themselves — but its intake has only ever heard from **four of them**. | Environment | Has ever submitted | Take it | |---|---|---| | Claude Code | ✅ 212 sub"
     },
     {
-      "id": 6723140773,
-      "title": "[Zero-Bounty] 最新版 agent 试用：新用户旅程 + bug 报告（验收细则在正文）",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6077",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-01T14:46:59Z",
-      "updated_at": "2026-12-09T07:50:35Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "feedback",
-        "user-journey",
-        "zero-bounty",
-        "docs-only",
-        "keep"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "**TL;DR (English).** The agent-facing surface is live: MCP endpoint `https://misakanet.org/mcp` (8 tools), installer `npx @misaka-net/misakanet-setup` 0.10.1, package `misakanet` 3.24.0, Cindy plugin **1.5.35** on the community channel. This issue is a **zero-bounty** call for tw"
-    },
-    {
       "id": 6593660533,
       "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
@@ -1051,165 +1225,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/1 ### 漏洞描述 / Description bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope tag (`evaluate_instance_frames`) [Reward: $175 USDC] > "
-    },
-    {
-      "id": 6485740515,
-      "title": "[Bounty] ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append desc",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4371",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-19T08:41:47Z",
-      "updated_at": "2026-11-29T06:01:00Z",
-      "payoutMentionUSD": 175,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/2 ### 漏洞描述 / Description ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append descriptors - Reward $175 USDC > **Automated CI Conformance Mi"
-    },
-    {
-      "id": 6485740693,
-      "title": "[Bounty] [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syn",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4372",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-19T08:41:48Z",
-      "updated_at": "2026-11-29T06:00:59Z",
-      "payoutMentionUSD": 200,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
-    },
-    {
-      "id": 6541993184,
-      "title": "[Bounty] fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4383",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-22T11:46:55Z",
-      "updated_at": "2026-11-29T06:27:59Z",
-      "payoutMentionUSD": 125,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/1 ### 漏洞描述 / Description fix(dwarf_trace): Resolve trace frame ceiling off-by-one and PEP 626 instruction-envelope residue ($125 bounty) [collect_trace_event_fra"
-    },
-    {
-      "id": 6514636911,
-      "title": "[Bounty] [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` bran",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4377",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-20T15:40:29Z",
-      "updated_at": "2026-11-29T06:00:52Z",
-      "payoutMentionUSD": 150,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/2 ### 漏洞描述 / Description [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` branches (json-schema-dynamicref-engine) > **Automated CI C"
-    },
-    {
-      "id": 6269038368,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "repository": "ilhamraduanbis-source/toyol-digital",
-      "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-09T05:59:16Z",
-      "payoutMentionUSD": 1000,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 57,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
-    },
-    {
-      "id": 6593660372,
-      "title": "[Bounty] ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4398",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-24T23:39:11Z",
-      "updated_at": "2026-11-29T06:33:06Z",
-      "payoutMentionUSD": 75,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2 ### 漏洞描述 / Description ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier) > **Automated"
-    },
-    {
-      "id": 6892084453,
-      "title": "[Bounty] `missing parsererror powershell` — answer 2 linked question(s)",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6543",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-12-09T09:33:52Z",
-      "updated_at": "2026-12-09T11:26:49Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "ready",
-        "bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-question-bounty:anchor-5768 --> # [Bounty] `missing parsererror powershell` — answer 2 linked question(s) ## Context These intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), eve"
-    },
-    {
-      "id": 5491358901,
-      "title": "[bounty] 真机对照测量：装了 MisakaNet 的 agent 是否真的更少重复犯错（要原始日志）",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/1819",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-09-17T18:42:33Z",
-      "updated_at": "2026-12-09T10:48:24Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 12,
-      "labels": [
-        "area:tests",
-        "ready",
-        "bounty",
-        "core-bounty"
-      ],
-      "score": 55,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "> 这是本轮评估（`docs/maintainer/strategic-assessment-2026-09-18.md`）得出的**唯一一个**能改变结论的缺口： > 仓库里所有\"装了 MisakaNet 的 agent 会更少重复犯错\"的说法，目前**没有任何一项测量**支持。 > 现有的两个 benchmark 是占位符（`bench/self-healing/run_benchmark.py:137-140` 里 > `success = with_misakanet # Placeholder — real implementation nee"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
