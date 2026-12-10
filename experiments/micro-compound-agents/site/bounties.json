@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:05:44.498Z",
+  "updatedAt": "2026-12-10T18:16:14.952Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -14,6 +14,46 @@
   "scanCount": 320,
   "errors": [],
   "opportunities": [
+    {
+      "id": 6912919778,
+      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-10T05:26:39Z",
+      "updated_at": "2026-12-10T05:37:40Z",
+      "payoutMentionUSD": 3000,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 77,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/tenstorrent/tt-metal/issues/69167 ### 漏洞描述 / Description [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights <!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-s"
+    },
+    {
+      "id": 6916373218,
+      "title": "🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "html_url": "https://github.com/alfrexo95/bounty-bot/issues/132",
+      "repository": "alfrexo95/bounty-bot",
+      "created_at": "2026-12-10T09:07:51Z",
+      "updated_at": "2026-12-10T16:19:00Z",
+      "payoutMentionUSD": 3000,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "web3"
+      ],
+      "score": 72,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights - **Monto:** $3000 - **Plataforma:** Web3 - **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/iss"
+    },
     {
       "id": 6904987657,
       "title": "Bug bounty reward confirmation",
@@ -47,6 +87,25 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
+    },
+    {
+      "id": 6593791353,
+      "title": "Global non-interference travel option [$300 Bounty]",
+      "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/issues/17866",
+      "repository": "OrcaSlicer/OrcaSlicer",
+      "created_at": "2026-11-24T23:48:52Z",
+      "updated_at": "2026-12-10T05:08:37Z",
+      "payoutMentionUSD": 300,
+      "assignees": [],
+      "commentCount": 26,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Is there an existing issue for this feature request? - [x] I have searched the existing issues ### Is your feature request related to a problem? I'm always frustrated when I move to another printer type, or upgrade Orca and default on features like [Reduce Infill Retraction]("
     },
     {
       "id": 6685161311,
@@ -109,23 +168,23 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
     },
     {
-      "id": 6842385781,
-      "title": "LEAD: Mobile-responsive landing page (Opire bounty), GitHub",
-      "html_url": "https://github.com/khdrgdo/klink-ops-hub/issues/31",
-      "repository": "khdrgdo/klink-ops-hub",
-      "created_at": "2026-12-07T09:15:02Z",
-      "updated_at": "2026-12-09T18:43:33Z",
+      "id": 6003832923,
+      "title": "USDC-quoted pairs not having the correct marketcap displayed in tools",
+      "html_url": "https://github.com/blake-guthrie/GLASS/issues/1",
+      "repository": "blake-guthrie/GLASS",
+      "created_at": "2026-10-23T19:03:20Z",
+      "updated_at": "2026-12-10T13:25:42Z",
       "payoutMentionUSD": 100,
       "assignees": [],
-      "commentCount": 1,
+      "commentCount": 19,
       "labels": [
-        "lead"
+        "bounty"
       ],
       "score": 63,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Lead: Mobile-responsive landing page (Opire bounty), GitHub Source: https://github.com/iii123iii/Crystal-PDF/issues/3 Need: web project: Mobile-responsive landing page (Opire bounty), GitHub Budget: $100 Status: new Price quoted: none Owner agent: HNIN Next step: review"
+      "excerpt": "Fix this problem to get paid in fees of $100"
     },
     {
       "id": 6452884976,
@@ -844,26 +903,6 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/mcp-sse-frame-conformance/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI"
     },
     {
-      "id": 6236274581,
-      "title": "[Bounty] 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Bloc",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4218",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-06T03:42:43Z",
-      "updated_at": "2026-11-10T18:35:00Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/tokio-ringbuffer-seqcst-matrix/issues/2 ### 漏洞描述 / Description 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption > **Autom"
-    },
-    {
       "id": 6514637092,
       "title": "[Bounty] bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames ",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4378",
@@ -884,23 +923,21 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/2 ### 漏洞描述 / Description bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames (`grpc-http2-hpack-framing`) [Reward: $350 USDC] > **Automat"
     },
     {
-      "id": 6582907831,
-      "title": "💎 Bounty $50: parse_duration drops the days (d) unit",
-      "html_url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
-      "repository": "madin-ll/bounty-pipeline-e2e-verify",
-      "created_at": "2026-11-24T13:30:46Z",
-      "updated_at": "2026-12-09T12:10:18Z",
+      "id": 6919073700,
+      "title": "[ARSITEKTUR] [MAKEFUN-BOUNTY] Langkah pengerjaan bounty Make.fun",
+      "html_url": "https://github.com/Agstp08/muse-app-builder/issues/30",
+      "repository": "Agstp08/muse-app-builder",
+      "created_at": "2026-12-10T11:31:09Z",
+      "updated_at": "2026-12-10T11:39:47Z",
       "payoutMentionUSD": 50,
       "assignees": [],
-      "commentCount": 25,
-      "labels": [
-        "💎 bounty"
-      ],
+      "commentCount": 1,
+      "labels": [],
       "score": 61,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## Steps to reproduce 1. Run `pytest -q` 2. Call `parse_duration(\"1d\")` -> returns `0` instead of `86400` 3. Call `parse_duration(\"2d4h\")` -> returns `14400` instead of `187200` ```python assert parse_duration('1d') == 86400 ``` Affected file: `duration_utils.py`"
+      "excerpt": "Lini MAKEFUN-BOUNTY — Bounty Make.fun yang ditemukan Rumi. STATUS (terverifikasi 2026-12-10 ~18:18 WIB): saat ini TIDAK ada Issue [TASK_FOR_RUMI] bounty Make.fun yang open di repo ini. Bounty yang pernah ditemukan: #T17 Knapsack Blitz (solver Python tercepat, GRATIS), #T18 Token "
     },
     {
       "id": 6514637235,
@@ -943,15 +980,15 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
     },
     {
-      "id": 6909361086,
-      "title": "[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)",
-      "html_url": "https://github.com/fitzss/gitbills/issues/9",
-      "repository": "fitzss/gitbills",
-      "created_at": "2026-12-10T00:55:06Z",
-      "updated_at": "2026-12-10T01:45:00Z",
+      "id": 6919777649,
+      "title": "[gb_mt_hermes_passport_bounties] Add gitbills_passport, gitbills_list_bounties & gitbills_self_vouch tools to Hermes plugin (5 Credits)",
+      "html_url": "https://github.com/fitzss/hermes-plugin-gitbills/issues/1",
+      "repository": "fitzss/hermes-plugin-gitbills",
+      "created_at": "2026-12-10T12:09:26Z",
+      "updated_at": "2026-12-10T16:18:50Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 1,
       "labels": [
         "help wanted",
         "good first issue",
@@ -962,95 +999,88 @@
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+      "excerpt": "## Drop 5 Micro-Task: `gb_mt_hermes_passport_bounties` (5 Credits) Expand `fitzss/hermes-plugin-gitbills` (`__init__.py` + tools) with 3 new native Hermes tools mirroring `gitbills v0.12.0` & `gitbills.com`: ### Requirements 1. **`gitbills_passport(login)`**: Fetches `GET ${GITBI"
     },
     {
-      "id": 6909360786,
-      "title": "[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python parity) (3 Credits)",
-      "html_url": "https://github.com/fitzss/gitbills/issues/8",
-      "repository": "fitzss/gitbills",
-      "created_at": "2026-12-10T00:55:05Z",
-      "updated_at": "2026-12-10T01:43:46Z",
+      "id": 6868312898,
+      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
+      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "created_at": "2026-12-08T10:17:41Z",
+      "updated_at": "2026-12-10T16:10:18Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 7,
       "labels": [
+        "enhancement",
         "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
+        "bounty"
       ],
       "score": 60,
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Drop 4 Micro-Task · `3 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+      "excerpt": "A small screen next to a board that shows each new block as it becomes final. **What to do:** `examples/pi_ticker/` with `ticker.py`, `README.md` and `requirements.txt`. - Subscribe with `JanzeerRpcWs.subscribe_new_blocks` (see `examples/06_watch_new_blocks.py`); show height, the"
     },
     {
-      "id": 6909360550,
-      "title": "[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Credits)",
-      "html_url": "https://github.com/fitzss/gitbills/issues/7",
-      "repository": "fitzss/gitbills",
-      "created_at": "2026-12-10T00:55:03Z",
-      "updated_at": "2026-12-10T01:42:33Z",
+      "id": 6868307120,
+      "title": "[50 JNZ] Translate the user guide into your language",
+      "html_url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
+      "repository": "janzeerOrg/janzeer-docs",
+      "created_at": "2026-12-08T10:17:21Z",
+      "updated_at": "2026-12-10T13:23:02Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 10,
       "labels": [
+        "documentation",
         "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
+        "bounty"
       ],
       "score": 60,
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+      "excerpt": "The user guide exists in English (`en/user-guide.md`) and Arabic (`ar/user-guide.md`). Two more languages are paid this month, one bounty per language: comment with the language you take before you start. **What to do:** `<code>/user-guide.md` (ISO 639-1 folder, for example `tr/`"
     },
     {
-      "id": 6909360264,
-      "title": "[gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits)",
-      "html_url": "https://github.com/fitzss/gitbills/issues/6",
-      "repository": "fitzss/gitbills",
-      "created_at": "2026-12-10T00:55:02Z",
-      "updated_at": "2026-12-10T01:36:19Z",
-      "payoutMentionUSD": null,
+      "id": 6743697568,
+      "title": "NVIDIA bounty risk: hybrid default uses Super 120B for the verdict, not Super VL",
+      "html_url": "https://github.com/MatchLab-Hack/matchlab/issues/9",
+      "repository": "MatchLab-Hack/matchlab",
+      "created_at": "2026-12-02T11:31:04Z",
+      "updated_at": "2026-12-10T11:41:41Z",
+      "payoutMentionUSD": 31.37,
       "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
-      ],
+      "commentCount": 1,
+      "labels": [],
       "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+      "excerpt": "@ batu / Firstmate crew: flagging commit 1262778 (12:12, \"Hybrid default: Super 120B direct no-think verdict + criterion breakdown\"). **Risk:** the NVIDIA side challenge judges only the use of `nvidia/Nemotron-3.5-Super-VL`. With this default, Super VL reads the document but ever"
     },
     {
-      "id": 6909361308,
-      "title": "[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz suite (5 Credits)",
-      "html_url": "https://github.com/fitzss/gitbills/issues/10",
-      "repository": "fitzss/gitbills",
-      "created_at": "2026-12-10T00:55:07Z",
-      "updated_at": "2026-12-10T00:55:07Z",
+      "id": 6433365509,
+      "title": "[Bounty #49] Verifiable agent-produced artifacts · cloud / Forge (SLSA v1.2 + Cosign)",
+      "html_url": "https://github.com/hanzoai/cloud/issues/39",
+      "repository": "hanzoai/cloud",
+      "created_at": "2026-11-16T23:45:06Z",
+      "updated_at": "2026-12-10T07:44:40Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 8,
       "labels": [
         "help wanted",
-        "good first issue",
         "bounty",
-        "gitbills-microtask"
+        "research",
+        "security"
       ],
       "score": 60,
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Drop 4 Micro-Task · `5 Credits` (`valun-testnet-1` · Auto-Verifiable · Node + Python Parity) > **Network honesty:** Testnet credits on `valun-testnet-1` have no monetary value. Every merged PR also earns a live verified **GitBills Contributor Credibility Passport** (`https://"
+      "excerpt": "**Umbrella HIP**: [HIP-1348: Reliable, Economical and Verifiable AI Infrastructure](https://hips.hanzo.ai/docs/hip-1348-reliable-economical-and-verifiable-ai-infrastructure/) (`hanzoai/hips`) **Bounty Class**: Research + Implementation Bounty **Primary Research / Code**: [SLSA v1"
     },
     {
       "id": 6866411355,
@@ -1071,120 +1101,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "Use existing Hanzo Research Python package (hanzoai/python-sdk/pkg/hanzo-research), Rust crate (hanzoai/ml/hanzo-research), and /v1/research as the sole evidence write path. Implement a public-data conformance harness for every new benchmark lane: frozen suite/seed/split, checkpo"
-    },
-    {
-      "id": 6868307120,
-      "title": "[50 JNZ] Translate the user guide into your language",
-      "html_url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
-      "repository": "janzeerOrg/janzeer-docs",
-      "created_at": "2026-12-08T10:17:21Z",
-      "updated_at": "2026-12-09T21:12:27Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 9,
-      "labels": [
-        "documentation",
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "The user guide exists in English (`en/user-guide.md`) and Arabic (`ar/user-guide.md`). Two more languages are paid this month, one bounty per language: comment with the language you take before you start. **What to do:** `<code>/user-guide.md` (ISO 639-1 folder, for example `tr/`"
-    },
-    {
-      "id": 6868312898,
-      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
-      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
-      "repository": "janzeerOrg/janzeer-sdk-python",
-      "created_at": "2026-12-08T10:17:41Z",
-      "updated_at": "2026-12-09T15:57:18Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "A small screen next to a board that shows each new block as it becomes final. **What to do:** `examples/pi_ticker/` with `ticker.py`, `README.md` and `requirements.txt`. - Subscribe with `JanzeerRpcWs.subscribe_new_blocks` (see `examples/06_watch_new_blocks.py`); show height, the"
-    },
-    {
-      "id": 5383302831,
-      "title": "[Zero-Bounty] 复用 misaka-intake-bot：在你的真实仓库接入并交付 ≥20 样本反馈报告",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/1550",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-09-08T06:56:44Z",
-      "updated_at": "2026-12-09T07:52:41Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 22,
-      "labels": [
-        "help wanted",
-        "area:workflow",
-        "bounty",
-        "agent-friendly",
-        "zero-bounty",
-        "type:feature",
-        "keep"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## 背景 MisakaNet 的\"CI 失败 → 课程建议 / 自动 intake\"闭环已做成**外部可复用 action**（`Ikalus1988/MisakaNet@v1`，2026-09-20 迁到仓库根并上架 GitHub Marketplace；旧写法 `.github/actions/misaka-intake-bot@main` 因 `owner/repo@ref` 引用不到子目录而失效，见 PR #1932）。本仓自用 dogfood 基线已验证决策质量（22 样本：hit 9/9 对症、0 误配、噪音正确拦截）。 **现状问题**："
-    },
-    {
-      "id": 5472452085,
-      "title": "[Bounty][$0][Setup] 在**你的**机器上跑一遍 npx setup，回报机器可校验的证据（10 个助手 / 三个断言）",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/1753",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-09-16T09:03:44Z",
-      "updated_at": "2026-12-09T07:52:38Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 20,
-      "labels": [
-        "help wanted",
-        "area:scripts",
-        "bounty",
-        "agent-friendly",
-        "zero-bounty",
-        "status:competition"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- misakanet-setup-verify/v1 Machine-readable task for agents and crawlers. produce: a YAML block from `npx @misaka-net/misakanet-setup --report` + the two fields only a human/agent on that machine can fill (tools-visible, live-call-evidence). done_when: the AC checklist below "
-    },
-    {
-      "id": 6124537790,
-      "title": "[Good first issue · Nov 2026] Cover an environment nobody has — one real failure from Cursor / Gemini CLI / Copilot / OpenCode / Kiro / Hermes / OpenClaw / codewhale",
-      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/4187",
-      "repository": "Ikalus1988/MisakaNet",
-      "created_at": "2026-10-30T18:11:31Z",
-      "updated_at": "2026-12-09T07:52:27Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 28,
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "zero-bounty",
-        "docs-only"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "# Cover an environment nobody has (November 2026) MisakaNet is a failure memory that **12 coding agents** can install into themselves — but its intake has only ever heard from **four of them**. | Environment | Has ever submitted | Take it | |---|---|---| | Claude Code | ✅ 212 sub"
     },
     {
       "id": 6593660533,
@@ -1225,6 +1141,63 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/1 ### 漏洞描述 / Description bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope tag (`evaluate_instance_frames`) [Reward: $175 USDC] > "
+    },
+    {
+      "id": 6485740515,
+      "title": "[Bounty] ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append desc",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4371",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-19T08:41:47Z",
+      "updated_at": "2026-11-29T06:01:00Z",
+      "payoutMentionUSD": 175,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 60,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/2 ### 漏洞描述 / Description ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append descriptors - Reward $175 USDC > **Automated CI Conformance Mi"
+    },
+    {
+      "id": 6485740693,
+      "title": "[Bounty] [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syn",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4372",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-19T08:41:48Z",
+      "updated_at": "2026-11-29T06:00:59Z",
+      "payoutMentionUSD": 200,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 60,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
+    },
+    {
+      "id": 6923599800,
+      "title": "[API Integration Bounty] AUREN Zero-Dependency Risk Monitor ($25 USDC)",
+      "html_url": "https://github.com/Ayush441-python/AUREN/issues/649",
+      "repository": "Ayush441-python/AUREN",
+      "created_at": "2026-12-10T15:14:34Z",
+      "updated_at": "2026-12-10T15:42:02Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Summary & Qualification Submission for the **API Integration Bounty (5 USDC)** under BOUNTY.md. I built the **AUREN Zero-Dependency Risk Monitor**, a Python 3 agent that consumes the live production API (`https://auren-api-8yrq.onrender.com`). It maintains a persistent state "
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
