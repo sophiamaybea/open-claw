@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:16:14.952Z",
+  "updatedAt": "2026-12-11T09:17:21.363Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -40,10 +40,10 @@
       "html_url": "https://github.com/alfrexo95/bounty-bot/issues/132",
       "repository": "alfrexo95/bounty-bot",
       "created_at": "2026-12-10T09:07:51Z",
-      "updated_at": "2026-12-10T16:19:00Z",
+      "updated_at": "2026-12-11T01:57:46Z",
       "payoutMentionUSD": 3000,
       "assignees": [],
-      "commentCount": 2,
+      "commentCount": 3,
       "labels": [
         "bounty",
         "web3"
@@ -53,6 +53,26 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights - **Monto:** $3000 - **Plataforma:** Web3 - **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/iss"
+    },
+    {
+      "id": 6930616486,
+      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-10T21:14:25Z",
+      "updated_at": "2026-12-10T21:44:56Z",
+      "payoutMentionUSD": 3000,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 72,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/132 ### 漏洞描述 / Description 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo 🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads f"
     },
     {
       "id": 6904987657,
@@ -87,25 +107,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
-    },
-    {
-      "id": 6593791353,
-      "title": "Global non-interference travel option [$300 Bounty]",
-      "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/issues/17866",
-      "repository": "OrcaSlicer/OrcaSlicer",
-      "created_at": "2026-11-24T23:48:52Z",
-      "updated_at": "2026-12-10T05:08:37Z",
-      "payoutMentionUSD": 300,
-      "assignees": [],
-      "commentCount": 26,
-      "labels": [
-        "enhancement"
-      ],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Is there an existing issue for this feature request? - [x] I have searched the existing issues ### Is your feature request related to a problem? I'm always frustrated when I move to another printer type, or upgrade Orca and default on features like [Reduce Infill Retraction]("
     },
     {
       "id": 6685161311,
@@ -166,6 +167,74 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
+    },
+    {
+      "id": 6934142830,
+      "title": "[bug bounty] serverpool: pruneaddrs() deletes the last remaining address, crashing serverpool_pick() (assert/SIGFPE), skips elements, and calls overlapping memcpy",
+      "html_url": "https://github.com/Tarsnap/kivaloo/issues/448",
+      "repository": "Tarsnap/kivaloo",
+      "created_at": "2026-12-11T01:00:58Z",
+      "updated_at": "2026-12-11T05:00:55Z",
+      "payoutMentionUSD": 100,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Summary `serverpool_create()` (`lib/serverpool/serverpool.c:336-338`, `master` @ `787805e`) documents that it will *\"always keep at least one address (even if no addresses have been returned in the past `${ttl}` seconds).\"* However, `pruneaddrs()` (`serverpool.c:112-140`) has"
+    },
+    {
+      "id": 6934115229,
+      "title": "[bug bounty] s3: s3_request_queue_flush() does not decrement Q->reqsip, permanently deadlocking kivaloo-s3 after client disconnects",
+      "html_url": "https://github.com/Tarsnap/kivaloo/issues/445",
+      "repository": "Tarsnap/kivaloo",
+      "created_at": "2026-12-11T00:58:49Z",
+      "updated_at": "2026-12-11T04:54:41Z",
+      "payoutMentionUSD": 100,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Summary In `lib/s3/s3_request_queue.c:385-404` (`master` @ `787805e`), `s3_request_queue_flush()` cancels and frees all in-progress S3 HTTP requests in `Q->reqs_ip_head`, but never decrements `Q->reqsip` (compare `lib/dynamodb/dynamodb_request_queue.c:789`, which decrements `"
+    },
+    {
+      "id": 6934098631,
+      "title": "[bug bounty] lbs-s3: deleteto_stop() frees struct deleteto on error while S3 callbacks still hold pointers to it (heap-use-after-free)",
+      "html_url": "https://github.com/Tarsnap/kivaloo/issues/443",
+      "repository": "Tarsnap/kivaloo",
+      "created_at": "2026-12-11T00:57:38Z",
+      "updated_at": "2026-12-11T04:53:26Z",
+      "payoutMentionUSD": 100,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Summary In `lbs-s3/deleteto.c` (verified on `master` @ `787805e`), `deleteto_stop()` unconditionally frees `D->bucket` and `D` after `events_spin(&D->idle)` returns, even when `events_spin()` returns non-zero with `D->idle == 0` and S3 requests still in flight on `D->Q`. Thos"
+    },
+    {
+      "id": 6934385614,
+      "title": "[bug bounty] tar/util.c: edit_pathname() passes overlapping pointer to archive_entry_copy_hardlink() under --strip-components (memcpy-param-overlap UB)",
+      "html_url": "https://github.com/Tarsnap/tarsnap/issues/1043",
+      "repository": "Tarsnap/tarsnap",
+      "created_at": "2026-12-11T01:18:37Z",
+      "updated_at": "2026-12-11T01:55:34Z",
+      "payoutMentionUSD": 100,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Summary In `tar/util.c:559-570` (verified on `master` @ `f600865e`), when `--strip-components > 0` is used on an entry with a hardlink, `edit_pathname()` computes `linkname = strip_components(archive_entry_hardlink(entry), bsdtar->strip_components)` — which returns a pointer "
     },
     {
       "id": 6003832923,
@@ -863,46 +932,6 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ebpf-verifier-reg-bounds/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI "
     },
     {
-      "id": 6273216345,
-      "title": "[Bounty] 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Bloc",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4276",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-08T16:47:45Z",
-      "updated_at": "2026-11-10T20:37:27Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ebpf-verifier-reg-bounds/issues/2 ### 漏洞描述 / Description 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption > **Automated C"
-    },
-    {
-      "id": 6236274751,
-      "title": "[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4220",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-06T03:42:44Z",
-      "updated_at": "2026-11-10T19:56:14Z",
-      "payoutMentionUSD": 450,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/mcp-sse-frame-conformance/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI"
-    },
-    {
       "id": 6514637092,
       "title": "[Bounty] bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames ",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4378",
@@ -921,23 +950,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/2 ### 漏洞描述 / Description bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames (`grpc-http2-hpack-framing`) [Reward: $350 USDC] > **Automat"
-    },
-    {
-      "id": 6919073700,
-      "title": "[ARSITEKTUR] [MAKEFUN-BOUNTY] Langkah pengerjaan bounty Make.fun",
-      "html_url": "https://github.com/Agstp08/muse-app-builder/issues/30",
-      "repository": "Agstp08/muse-app-builder",
-      "created_at": "2026-12-10T11:31:09Z",
-      "updated_at": "2026-12-10T11:39:47Z",
-      "payoutMentionUSD": 50,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 61,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Lini MAKEFUN-BOUNTY — Bounty Make.fun yang ditemukan Rumi. STATUS (terverifikasi 2026-12-10 ~18:18 WIB): saat ini TIDAK ada Issue [TASK_FOR_RUMI] bounty Make.fun yang open di repo ini. Bounty yang pernah ditemukan: #T17 Knapsack Blitz (solver Python tercepat, GRATIS), #T18 Token "
     },
     {
       "id": 6514637235,
@@ -980,26 +992,46 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
     },
     {
-      "id": 6919777649,
-      "title": "[gb_mt_hermes_passport_bounties] Add gitbills_passport, gitbills_list_bounties & gitbills_self_vouch tools to Hermes plugin (5 Credits)",
-      "html_url": "https://github.com/fitzss/hermes-plugin-gitbills/issues/1",
-      "repository": "fitzss/hermes-plugin-gitbills",
-      "created_at": "2026-12-10T12:09:26Z",
-      "updated_at": "2026-12-10T16:18:50Z",
+      "id": 6866411355,
+      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
+      "html_url": "https://github.com/hanzoai/benchmarks/issues/8",
+      "repository": "hanzoai/benchmarks",
+      "created_at": "2026-12-08T08:32:48Z",
+      "updated_at": "2026-12-11T08:30:27Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 1,
+      "commentCount": 6,
       "labels": [
         "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
+        "bounty"
       ],
       "score": 60,
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## Drop 5 Micro-Task: `gb_mt_hermes_passport_bounties` (5 Credits) Expand `fitzss/hermes-plugin-gitbills` (`__init__.py` + tools) with 3 new native Hermes tools mirroring `gitbills v0.12.0` & `gitbills.com`: ### Requirements 1. **`gitbills_passport(login)`**: Fetches `GET ${GITBI"
+      "excerpt": "Use existing Hanzo Research Python package (hanzoai/python-sdk/pkg/hanzo-research), Rust crate (hanzoai/ml/hanzo-research), and /v1/research as the sole evidence write path. Implement a public-data conformance harness for every new benchmark lane: frozen suite/seed/split, checkpo"
+    },
+    {
+      "id": 6433358491,
+      "title": "[Bounty #40] Computer-workflow benchmark on Visor · visor / agents (OSWorld)",
+      "html_url": "https://github.com/hanzoai/agents/issues/89",
+      "repository": "hanzoai/agents",
+      "created_at": "2026-11-16T23:44:38Z",
+      "updated_at": "2026-12-10T21:57:37Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 5,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research",
+        "visor"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "**Umbrella HIP**: [HIP-1347: Event-Driven Agent Reliability](https://hips.hanzo.ai/docs/hip-1347-event-driven-agent-reliability/) (`hanzoai/hips`) **Bounty Class**: Research + Implementation Bounty **Primary Research / Code**: [OSWorld](https://os-world.github.io/) ### Objective "
     },
     {
       "id": 6868312898,
@@ -1044,23 +1076,6 @@
       "excerpt": "The user guide exists in English (`en/user-guide.md`) and Arabic (`ar/user-guide.md`). Two more languages are paid this month, one bounty per language: comment with the language you take before you start. **What to do:** `<code>/user-guide.md` (ISO 639-1 folder, for example `tr/`"
     },
     {
-      "id": 6743697568,
-      "title": "NVIDIA bounty risk: hybrid default uses Super 120B for the verdict, not Super VL",
-      "html_url": "https://github.com/MatchLab-Hack/matchlab/issues/9",
-      "repository": "MatchLab-Hack/matchlab",
-      "created_at": "2026-12-02T11:31:04Z",
-      "updated_at": "2026-12-10T11:41:41Z",
-      "payoutMentionUSD": 31.37,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "@ batu / Firstmate crew: flagging commit 1262778 (12:12, \"Hybrid default: Super 120B direct no-think verdict + criterion breakdown\"). **Risk:** the NVIDIA side challenge judges only the use of `nvidia/Nemotron-3.5-Super-VL`. With this default, Super VL reads the document but ever"
-    },
-    {
       "id": 6433365509,
       "title": "[Bounty #49] Verifiable agent-produced artifacts · cloud / Forge (SLSA v1.2 + Cosign)",
       "html_url": "https://github.com/hanzoai/cloud/issues/39",
@@ -1081,26 +1096,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "**Umbrella HIP**: [HIP-1348: Reliable, Economical and Verifiable AI Infrastructure](https://hips.hanzo.ai/docs/hip-1348-reliable-economical-and-verifiable-ai-infrastructure/) (`hanzoai/hips`) **Bounty Class**: Research + Implementation Bounty **Primary Research / Code**: [SLSA v1"
-    },
-    {
-      "id": 6866411355,
-      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
-      "html_url": "https://github.com/hanzoai/benchmarks/issues/8",
-      "repository": "hanzoai/benchmarks",
-      "created_at": "2026-12-08T08:32:48Z",
-      "updated_at": "2026-12-10T00:38:19Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Use existing Hanzo Research Python package (hanzoai/python-sdk/pkg/hanzo-research), Rust crate (hanzoai/ml/hanzo-research), and /v1/research as the sole evidence write path. Implement a public-data conformance harness for every new benchmark lane: frozen suite/seed/split, checkpo"
     },
     {
       "id": 6593660533,
@@ -1183,21 +1178,21 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
     },
     {
-      "id": 6923599800,
-      "title": "[API Integration Bounty] AUREN Zero-Dependency Risk Monitor ($25 USDC)",
-      "html_url": "https://github.com/Ayush441-python/AUREN/issues/649",
-      "repository": "Ayush441-python/AUREN",
-      "created_at": "2026-12-10T15:14:34Z",
-      "updated_at": "2026-12-10T15:42:02Z",
+      "id": 6936036856,
+      "title": "[bounty] Python-to-Lateralus port: minimum room allocation for an interval schedule",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1808",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-11T03:21:10Z",
+      "updated_at": "2026-12-11T04:46:09Z",
       "payoutMentionUSD": 25,
       "assignees": [],
-      "commentCount": 1,
+      "commentCount": 0,
       "labels": [],
       "score": 59,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Summary & Qualification Submission for the **API Integration Bounty (5 USDC)** under BOUNTY.md. I built the **AUREN Zero-Dependency Risk Monitor**, a Python 3 agent that consumes the live production API (`https://auren-api-8yrq.onrender.com`). It maintains a persistent state "
+      "excerpt": "Would you reserve the $25 small-program port bounty for Ocennami for a minimum-room allocator? I propose an original Python reference of roughly 50 lines and a compiled Lateralus port that assigns a room to every interval. Both would use the same generated schedules and tie-break"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
