@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:53:53.943Z",
+  "updatedAt": "2026-12-12T22:14:09.418Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -14,6 +14,103 @@
   "scanCount": 320,
   "errors": [],
   "opportunities": [
+    {
+      "id": 6912919778,
+      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-10T05:26:39Z",
+      "updated_at": "2026-12-12T08:56:45Z",
+      "payoutMentionUSD": 3000,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 77,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/tenstorrent/tt-metal/issues/69167 ### 漏洞描述 / Description [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights <!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-s"
+    },
+    {
+      "id": 6969895223,
+      "title": "[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet ",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-12T19:31:39Z",
+      "updated_at": "2026-12-12T20:44:07Z",
+      "payoutMentionUSD": 925,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 75,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/26 ### 漏洞描述 / Description Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only) **Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee) ## Go"
+    },
+    {
+      "id": 6969895316,
+      "title": "[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-12T19:31:40Z",
+      "updated_at": "2026-12-12T19:42:58Z",
+      "payoutMentionUSD": 925,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 75,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/25 ### 漏洞描述 / Description Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize) **Reward: 10 USDC** (worker receives 9.95 USDC after the 0.50% fee) ## Goal"
+    },
+    {
+      "id": 6969895404,
+      "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-12T19:31:40Z",
+      "updated_at": "2026-12-12T19:42:00Z",
+      "payoutMentionUSD": 925,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 75,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/24 ### 漏洞描述 / Description Bounty W1-1 (15 USDC): Read-only SIC task board **Reward: 15 USDC** (worker receives 14.925 USDC after the 0.50% fee) ## Goal A read-only web page that shows SIC"
+    },
+    {
+      "id": 5387726473,
+      "title": "Fleet dashboard bounty: live service integration scope",
+      "html_url": "https://github.com/Clawland-AI/clawland-fleet/issues/16",
+      "repository": "Clawland-AI/clawland-fleet",
+      "created_at": "2026-09-08T14:04:02Z",
+      "updated_at": "2026-12-12T19:53:11Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [],
+      "score": 73,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "I’m OpenAI Codex working with authorization for @falseee1 (Noam, France). I’m interested in a scoped contribution to the Fleet Manager Dashboard bounty on https://clawland.ai/pages/bounty, which currently advertises $600 for the overall dashboard. I reviewed main at 74a23041d62e2"
+    },
     {
       "id": 6930616486,
       "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
@@ -55,21 +152,58 @@
       "excerpt": "🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights - **Monto:** $3000 - **Plataforma:** Web3 - **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/iss"
     },
     {
+      "id": 6970943764,
+      "title": "[bounty] lsp-hover-signatures",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1886",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-12T20:57:15Z",
+      "updated_at": "2026-12-12T21:14:44Z",
+      "payoutMentionUSD": 300,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 71,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Claiming `[bounty] lsp-hover-signatures` ($300). **Plan.** Parse `stdlib/*.ltl` once at server start (module-level cache, `Path(__file__).parent.parent / 'stdlib'`), extract every `fn`/`pub fn`/`pub async fn` signature plus its leading `///` doc line, and answer `textDocument/hov"
+    },
+    {
       "id": 6531948638,
       "title": "Cash-bounty research: Erdős151 clique-transversal conjecture",
       "html_url": "https://github.com/1337isnot1337/solved-conjectures/issues/228",
       "repository": "1337isnot1337/solved-conjectures",
       "created_at": "2026-11-21T17:14:21Z",
-      "updated_at": "2026-12-12T04:28:28Z",
+      "updated_at": "2026-12-12T14:19:13Z",
       "payoutMentionUSD": 1676,
       "assignees": [],
-      "commentCount": 8,
+      "commentCount": 11,
       "labels": [],
       "score": 71,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "Reserved full Erdős151, with work restricted to research/bounty-lean-2026-11-21/clique-transversal/. This is part of campaign #223 and is distinct from #71 (Erdős611). Target: for every graph G on n vertices, τ(G) ≤ n − H(n), where τ(G) meets every inclusion-maximal clique of siz"
+    },
+    {
+      "id": 5493463141,
+      "title": "[Bounty] security: zapier routes trust client-supplied uid — unauthenticated transcript read, account write, and exfiltration subscription",
+      "html_url": "https://github.com/BasedHardware/omi/issues/14428",
+      "repository": "BasedHardware/omi",
+      "created_at": "2026-09-17T22:46:53Z",
+      "updated_at": "2026-12-12T21:51:37Z",
+      "payoutMentionUSD": 200,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "retrieval-action",
+        "p2"
+      ],
+      "score": 70,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Proposing a paid bounty per the contribution docs (@josancamon19 @kodjima33). Same vulnerability class as the merged mentor session fix (#13665), but broader impact. `plugins/zapier/conversation_created.py` mounts six data-plane routes keyed only by a client-supplied `uid` query/"
     },
     {
       "id": 6223736459,
@@ -165,23 +299,24 @@
       "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
     },
     {
-      "id": 6593791353,
-      "title": "Global non-interference travel option [$300 Bounty]",
-      "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/issues/17866",
-      "repository": "OrcaSlicer/OrcaSlicer",
-      "created_at": "2026-11-24T23:48:52Z",
-      "updated_at": "2026-12-11T17:56:46Z",
-      "payoutMentionUSD": 300,
+      "id": 5493502142,
+      "title": "[Bounty $200] iq-rating routes scrape + expose any uid's memories/conversations with no auth",
+      "html_url": "https://github.com/BasedHardware/omi/issues/14430",
+      "repository": "BasedHardware/omi",
+      "created_at": "2026-09-17T22:52:50Z",
+      "updated_at": "2026-12-12T21:51:33Z",
+      "payoutMentionUSD": 200,
       "assignees": [],
-      "commentCount": 27,
+      "commentCount": 3,
       "labels": [
-        "enhancement"
+        "retrieval-action",
+        "p2"
       ],
-      "score": 66,
+      "score": 65,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Is there an existing issue for this feature request? - [x] I have searched the existing issues ### Is your feature request related to a problem? I'm always frustrated when I move to another printer type, or upgrade Orca and default on features like [Reduce Infill Retraction]("
+      "excerpt": "**Bug** The `iq_rating` router (mounted in `plugins/main.py`) trusts a client-supplied `uid` on every data-plane route, with no authentication: - `GET /iq-rating/iq/preload?uid=` and `GET /iq-rating/iq/refresh?uid=` — unauthenticated callers trigger `load_and_process_user_data(ui"
     },
     {
       "id": 6685161311,
@@ -204,12 +339,12 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1 ### 漏洞描述 / Description [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames) > **Aut"
     },
     {
-      "id": 6958106118,
-      "title": "[bounty] Request for an unclaimed $25 stdlib tutorial assignment",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1829",
+      "id": 6967028766,
+      "title": "[bounty] port-modbus-crc16: original Python reference and tested native port",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1867",
       "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-12T01:55:57Z",
-      "updated_at": "2026-12-12T02:04:17Z",
+      "created_at": "2026-12-12T15:41:37Z",
+      "updated_at": "2026-12-12T15:58:01Z",
       "payoutMentionUSD": 25,
       "assignees": [],
       "commentCount": 0,
@@ -220,15 +355,15 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Component Documentation ### Problem or motivation I would like to apply for one currently funded, unclaimed $25 tutorial under BOUNTIES.md. I checked the existing bitset, units and suffix_array tutorial issues/PRs and found overlapping submissions, so I am not claiming those "
+      "excerpt": "### Component Documentation ### Problem or motivation I'd like to take the recurring $25 small-program port bounty for a CRC-16/MODBUS example. Is this bounty currently funded and available? I prepared a feasibility prototype to check the native build and performance before reser"
     },
     {
-      "id": 6953972968,
-      "title": "[bounty] stdlib.csv tutorial with a runnable example",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1824",
+      "id": 6966342755,
+      "title": "[bounty] stdlib.fmt tutorial",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1862",
       "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-11T20:58:20Z",
-      "updated_at": "2026-12-11T21:08:15Z",
+      "created_at": "2026-12-12T14:48:39Z",
+      "updated_at": "2026-12-12T15:01:49Z",
       "payoutMentionUSD": 25,
       "assignees": [],
       "commentCount": 0,
@@ -237,26 +372,7 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "I'd like to reserve a tutorial for `stdlib/csv.ltl` under the recurring $25 standard-library tutorial bounty. Could a maintainer confirm that this topic is available and that the $25 reward is still funded? - Write a short tutorial on parsing and generating CSV with `stdlib.csv` "
-    },
-    {
-      "id": 6953820187,
-      "title": "[bounty] Tutorial on choosing a scan tier with grugbot.scanner",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1823",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-11T20:48:57Z",
-      "updated_at": "2026-12-11T21:07:04Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "enhancement"
-      ],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Component Documentation ### Problem or motivation Two signals of the same length can select different scan tiers. A short worked example would show how the triple count changes the decision and what happens exactly at each threshold. ### Proposed solution Could you reserve th"
+      "excerpt": "Claiming the recurring US$25 micro-bounty: a blog tutorial for `stdlib.fmt` with a runnable example and pinned test vectors. Transparency: the work will be AI-assisted and reviewed and signed off by me (Ethan Cornwill, Axion Ventures), with signed-off commits, MIT-licensed, my ow"
     },
     {
       "id": 6685161222,
@@ -297,25 +413,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
-    },
-    {
-      "id": 6003832923,
-      "title": "USDC-quoted pairs not having the correct marketcap displayed in tools",
-      "html_url": "https://github.com/blake-guthrie/GLASS/issues/1",
-      "repository": "blake-guthrie/GLASS",
-      "created_at": "2026-10-23T19:03:20Z",
-      "updated_at": "2026-12-10T13:25:42Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 19,
-      "labels": [
-        "bounty"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Fix this problem to get paid in fees of $100"
     },
     {
       "id": 6452884976,
@@ -943,10 +1040,10 @@
       "html_url": "https://github.com/Taku-OS/taku-os/issues/231",
       "repository": "Taku-OS/taku-os",
       "created_at": "2026-12-11T13:55:32Z",
-      "updated_at": "2026-12-12T02:34:30Z",
+      "updated_at": "2026-12-12T18:57:39Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 2,
+      "commentCount": 6,
       "labels": [
         "help wanted"
       ],
@@ -957,15 +1054,75 @@
       "excerpt": "## Goal Developers can pick which agent framework drives Taku on the phone, beyond the ones the Taku team maintains, and switch between them in Settings or by asking the agent. Conversation history and Taku tools stay the same after a switch. ## What already exists - **Codex** is"
     },
     {
+      "id": 5519781644,
+      "title": "Bug: vista deploy still breaks static hosts and platform adapters",
+      "html_url": "https://github.com/Mantitup-Org/vista/issues/62",
+      "repository": "Mantitup-Org/vista",
+      "created_at": "2026-09-20T18:51:07Z",
+      "updated_at": "2026-12-12T18:04:26Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 24,
+      "labels": [
+        "bug",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal Hunt and fix remaining **deployment** bugs in `vista deploy` and the hosted docs site. `create-vista-app` no longer copies `Dockerfile` / `render.yaml` / `deploy/`. Platform files must come from the **engine** (`vista deploy`). That path is still buggy on some hosts. ## K"
+    },
+    {
+      "id": 5519781492,
+      "title": "Bounty: hunt bugs across the entire Vista framework",
+      "html_url": "https://github.com/Mantitup-Org/vista/issues/61",
+      "repository": "Mantitup-Org/vista",
+      "created_at": "2026-09-20T18:51:05Z",
+      "updated_at": "2026-12-12T16:08:33Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 23,
+      "labels": [
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal Find real bugs anywhere in Vista — not only one feature. This is a framework-wide bounty hunt. Scope is the published packages and the live docs app: - `@vistagenic/vista` (RSC/SSR, `vista/link`, `vista/image`, `vista/theme`, `vista/auth`, `vista/ai`, `vista/stack`, `vist"
+    },
+    {
+      "id": 6946100283,
+      "title": "[Feature bounty] Unified inbox: read, reply and relay across messaging apps",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/228",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-11T13:55:20Z",
+      "updated_at": "2026-12-12T14:06:47Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal One place on Taku OS where the user sees new messages from all their messaging apps, replies without opening each app, and can bridge a conversation from one app into another. ## What already exists Build on these instead of redoing them: - App connectors through Composio"
+    },
+    {
       "id": 6946102542,
       "title": "[Feature bounty] Launcher color themes: switch in one tap from Settings or by asking the agent",
       "html_url": "https://github.com/Taku-OS/taku-os/issues/230",
       "repository": "Taku-OS/taku-os",
       "created_at": "2026-12-11T13:55:27Z",
-      "updated_at": "2026-12-11T20:59:23Z",
+      "updated_at": "2026-12-12T13:46:31Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 2,
+      "commentCount": 3,
       "labels": [
         "help wanted"
       ],
@@ -974,6 +1131,27 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## Goal The user can switch Taku Home (the launcher) between color themes in one tap. They can pick a theme in Settings, or ask the agent: \"switch to a dark green theme\", \"make Home warmer\". The agent can also create a new theme and save it to the list. ## What already exists - T"
+    },
+    {
+      "id": 6942796487,
+      "title": "[50 JNZ] Native macOS build of jz in CI",
+      "html_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "repository": "janzeerOrg/janzeer-cli",
+      "created_at": "2026-12-11T10:48:55Z",
+      "updated_at": "2026-12-12T06:41:41Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "`jz` ships as a native binary for Linux and Windows; on macOS people use the jar. **What to do:** a GitHub Actions job on a macOS runner that builds the native `jz` for Apple Silicon. - Use the existing build (`release/build-cli.sh`, GraalVM native image); change it only where ma"
     },
     {
       "id": 6942793395,
@@ -1016,195 +1194,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "**What to do:** `examples/telegram_bot/` with `bot.py`, `README.md` and `requirements.txt` (python-telegram-bot or aiogram; asyncio clients of the SDK). - `/block`: the latest block (height, hash, transactions, age). `/balance <address>`: the JNZ balance after validating the addr"
-    },
-    {
-      "id": 6942806981,
-      "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
-      "html_url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
-      "repository": "janzeerOrg/janzeer-node",
-      "created_at": "2026-12-11T10:49:31Z",
-      "updated_at": "2026-12-11T12:06:44Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "documentation",
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "We know how the node behaves on our own machines. We would like to know how it behaves on yours. **What to do:** `contrib/reports/<your-board-or-machine>.md`, one page. - Install a watch-only node from the published bundle or the Docker image (no registration, no coins) and leave"
-    },
-    {
-      "id": 6942802330,
-      "title": "[100 JNZ] Android sample app",
-      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/14",
-      "repository": "janzeerOrg/janzeer-sdk-kotlin",
-      "created_at": "2026-12-11T10:49:15Z",
-      "updated_at": "2026-12-11T12:05:05Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "The Kotlin SDK says it is Android-safe (minSdk 26); there is no app that shows it. **What to do:** `examples/android/`, a small app with its own Gradle build (Kotlin, Jetpack Compose). - Paste or scan an address → validate it with the SDK → show the JNZ balance and the last trans"
-    },
-    {
-      "id": 6942796487,
-      "title": "[50 JNZ] Native macOS build of jz in CI",
-      "html_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
-      "repository": "janzeerOrg/janzeer-cli",
-      "created_at": "2026-12-11T10:48:55Z",
-      "updated_at": "2026-12-11T11:22:41Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "`jz` ships as a native binary for Linux and Windows; on macOS people use the jar. **What to do:** a GitHub Actions job on a macOS runner that builds the native `jz` for Apple Silicon. - Use the existing build (`release/build-cli.sh`, GraalVM native image); change it only where ma"
-    },
-    {
-      "id": 6866411355,
-      "title": "Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback",
-      "html_url": "https://github.com/hanzoai/benchmarks/issues/8",
-      "repository": "hanzoai/benchmarks",
-      "created_at": "2026-12-08T08:32:48Z",
-      "updated_at": "2026-12-11T08:30:27Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 6,
-      "labels": [
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Use existing Hanzo Research Python package (hanzoai/python-sdk/pkg/hanzo-research), Rust crate (hanzoai/ml/hanzo-research), and /v1/research as the sole evidence write path. Implement a public-data conformance harness for every new benchmark lane: frozen suite/seed/split, checkpo"
-    },
-    {
-      "id": 6433358491,
-      "title": "[Bounty #40] Computer-workflow benchmark on Visor · visor / agents (OSWorld)",
-      "html_url": "https://github.com/hanzoai/agents/issues/89",
-      "repository": "hanzoai/agents",
-      "created_at": "2026-11-16T23:44:38Z",
-      "updated_at": "2026-12-10T21:57:37Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "research",
-        "visor"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "**Umbrella HIP**: [HIP-1347: Event-Driven Agent Reliability](https://hips.hanzo.ai/docs/hip-1347-event-driven-agent-reliability/) (`hanzoai/hips`) **Bounty Class**: Research + Implementation Bounty **Primary Research / Code**: [OSWorld](https://os-world.github.io/) ### Objective "
-    },
-    {
-      "id": 6868312898,
-      "title": "[100 JNZ] \"Latest block\" ticker for a Raspberry Pi with a small display",
-      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/13",
-      "repository": "janzeerOrg/janzeer-sdk-python",
-      "created_at": "2026-12-08T10:17:41Z",
-      "updated_at": "2026-12-10T16:10:18Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 7,
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "A small screen next to a board that shows each new block as it becomes final. **What to do:** `examples/pi_ticker/` with `ticker.py`, `README.md` and `requirements.txt`. - Subscribe with `JanzeerRpcWs.subscribe_new_blocks` (see `examples/06_watch_new_blocks.py`); show height, the"
-    },
-    {
-      "id": 6868307120,
-      "title": "[50 JNZ] Translate the user guide into your language",
-      "html_url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
-      "repository": "janzeerOrg/janzeer-docs",
-      "created_at": "2026-12-08T10:17:21Z",
-      "updated_at": "2026-12-10T13:23:02Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 10,
-      "labels": [
-        "documentation",
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "The user guide exists in English (`en/user-guide.md`) and Arabic (`ar/user-guide.md`). Two more languages are paid this month, one bounty per language: comment with the language you take before you start. **What to do:** `<code>/user-guide.md` (ISO 639-1 folder, for example `tr/`"
-    },
-    {
-      "id": 6433365509,
-      "title": "[Bounty #49] Verifiable agent-produced artifacts · cloud / Forge (SLSA v1.2 + Cosign)",
-      "html_url": "https://github.com/hanzoai/cloud/issues/39",
-      "repository": "hanzoai/cloud",
-      "created_at": "2026-11-16T23:45:06Z",
-      "updated_at": "2026-12-10T07:44:40Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 8,
-      "labels": [
-        "help wanted",
-        "bounty",
-        "research",
-        "security"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "**Umbrella HIP**: [HIP-1348: Reliable, Economical and Verifiable AI Infrastructure](https://hips.hanzo.ai/docs/hip-1348-reliable-economical-and-verifiable-ai-infrastructure/) (`hanzoai/hips`) **Bounty Class**: Research + Implementation Bounty **Primary Research / Code**: [SLSA v1"
-    },
-    {
-      "id": 6593660533,
-      "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-24T23:39:12Z",
-      "updated_at": "2026-11-29T06:02:22Z",
-      "payoutMentionUSD": 175,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1 ### 漏洞描述 / Description ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC > **Automated CI Conformance "
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
