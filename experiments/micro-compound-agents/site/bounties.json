@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:17:21.363Z",
+  "updatedAt": "2026-12-12T05:53:53.943Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -15,24 +15,24 @@
   "errors": [],
   "opportunities": [
     {
-      "id": 6912919778,
-      "title": "[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426",
+      "id": 6930616486,
+      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-10T05:26:39Z",
-      "updated_at": "2026-12-10T05:37:40Z",
+      "created_at": "2026-12-10T21:14:25Z",
+      "updated_at": "2026-12-11T17:39:53Z",
       "payoutMentionUSD": 3000,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 2,
       "labels": [
         "bounty",
         "real"
       ],
-      "score": 77,
+      "score": 72,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/tenstorrent/tt-metal/issues/69167 ### 漏洞描述 / Description [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights <!-- Title: [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-s"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/132 ### 漏洞描述 / Description 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo 🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads f"
     },
     {
       "id": 6916373218,
@@ -55,41 +55,97 @@
       "excerpt": "🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights - **Monto:** $3000 - **Plataforma:** Web3 - **Enlace:** [https://github.com/tenstorrent/tt-metal/issues/69167](https://github.com/tenstorrent/tt-metal/iss"
     },
     {
-      "id": 6930616486,
-      "title": "[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-10T21:14:25Z",
-      "updated_at": "2026-12-10T21:44:56Z",
-      "payoutMentionUSD": 3000,
+      "id": 6531948638,
+      "title": "Cash-bounty research: Erdős151 clique-transversal conjecture",
+      "html_url": "https://github.com/1337isnot1337/solved-conjectures/issues/228",
+      "repository": "1337isnot1337/solved-conjectures",
+      "created_at": "2026-11-21T17:14:21Z",
+      "updated_at": "2026-12-12T04:28:28Z",
+      "payoutMentionUSD": 1676,
       "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 72,
+      "commentCount": 8,
+      "labels": [],
+      "score": 71,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/132 ### 漏洞描述 / Description 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo 🤖 **Bounty Encontrado en Web3** - **Título:** [Bounty $3000] Fix ttnn.linear fused-bias reads f"
+      "excerpt": "Reserved full Erdős151, with work restricted to research/bounty-lean-2026-11-21/clique-transversal/. This is part of campaign #223 and is distinct from #71 (Erdős611). Target: for every graph G on n vertices, τ(G) ≤ n − H(n), where τ(G) meets every inclusion-maximal clique of siz"
     },
     {
-      "id": 6904987657,
-      "title": "Bug bounty reward confirmation",
-      "html_url": "https://github.com/FinesseStudioLab/Trivela/issues/1702",
-      "repository": "FinesseStudioLab/Trivela",
-      "created_at": "2026-12-09T20:21:10Z",
-      "updated_at": "2026-12-09T20:35:58Z",
-      "payoutMentionUSD": 5000,
+      "id": 6223736459,
+      "title": "[Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (recount_grimm_khm001_frog_king_and_iron_henry_c35)",
+      "html_url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/1",
+      "repository": "WholeTroutMedia/protocol-conformance-relay",
+      "created_at": "2026-11-05T13:04:02Z",
+      "updated_at": "2026-12-11T13:36:34Z",
+      "payoutMentionUSD": 450,
       "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 72,
+      "commentCount": 4,
+      "labels": [
+        "bounty"
+      ],
+      "score": 68,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Hello, SECURITY.md lists a bug bounty program with Critical rewards of $2,500-$5,000+. Could you please confirm that this program is currently active and funded, and that validated Critical/High reports submitted privately via GitHub Security Advisory are eligible for the publish"
+      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escr"
+    },
+    {
+      "id": 6223736610,
+      "title": "[Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (recount_bot_fable004_clockwork_turnip_polyglot_parable_703)",
+      "html_url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/2",
+      "repository": "WholeTroutMedia/protocol-conformance-relay",
+      "created_at": "2026-11-05T13:04:02Z",
+      "updated_at": "2026-12-11T13:36:31Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty"
+      ],
+      "score": 68,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escr"
+    },
+    {
+      "id": 6223737041,
+      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
+      "html_url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
+      "repository": "WholeTroutMedia/agent-conformance-quarantine",
+      "created_at": "2026-11-05T13:04:04Z",
+      "updated_at": "2026-12-11T13:36:28Z",
+      "payoutMentionUSD": 450,
+      "assignees": [],
+      "commentCount": 6,
+      "labels": [
+        "bounty"
+      ],
+      "score": 68,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
+    },
+    {
+      "id": 6223737202,
+      "title": "[Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption",
+      "html_url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2",
+      "repository": "WholeTroutMedia/agent-conformance-quarantine",
+      "created_at": "2026-11-05T13:04:04Z",
+      "updated_at": "2026-12-11T13:36:25Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "bounty"
+      ],
+      "score": 68,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
     },
     {
       "id": 5862963633,
@@ -107,6 +163,25 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
+    },
+    {
+      "id": 6593791353,
+      "title": "Global non-interference travel option [$300 Bounty]",
+      "html_url": "https://github.com/OrcaSlicer/OrcaSlicer/issues/17866",
+      "repository": "OrcaSlicer/OrcaSlicer",
+      "created_at": "2026-11-24T23:48:52Z",
+      "updated_at": "2026-12-11T17:56:46Z",
+      "payoutMentionUSD": 300,
+      "assignees": [],
+      "commentCount": 27,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Is there an existing issue for this feature request? - [x] I have searched the existing issues ### Is your feature request related to a problem? I'm always frustrated when I move to another printer type, or upgrade Orca and default on features like [Reduce Infill Retraction]("
     },
     {
       "id": 6685161311,
@@ -127,6 +202,61 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1 ### 漏洞描述 / Description [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames) > **Aut"
+    },
+    {
+      "id": 6958106118,
+      "title": "[bounty] Request for an unclaimed $25 stdlib tutorial assignment",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1829",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-12T01:55:57Z",
+      "updated_at": "2026-12-12T02:04:17Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 64,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Component Documentation ### Problem or motivation I would like to apply for one currently funded, unclaimed $25 tutorial under BOUNTIES.md. I checked the existing bitset, units and suffix_array tutorial issues/PRs and found overlapping submissions, so I am not claiming those "
+    },
+    {
+      "id": 6953972968,
+      "title": "[bounty] stdlib.csv tutorial with a runnable example",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1824",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-11T20:58:20Z",
+      "updated_at": "2026-12-11T21:08:15Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 64,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "I'd like to reserve a tutorial for `stdlib/csv.ltl` under the recurring $25 standard-library tutorial bounty. Could a maintainer confirm that this topic is available and that the $25 reward is still funded? - Write a short tutorial on parsing and generating CSV with `stdlib.csv` "
+    },
+    {
+      "id": 6953820187,
+      "title": "[bounty] Tutorial on choosing a scan tier with grugbot.scanner",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1823",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-11T20:48:57Z",
+      "updated_at": "2026-12-11T21:07:04Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 64,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Component Documentation ### Problem or motivation Two signals of the same length can select different scan tiers. A short worked example would show how the triple count changes the decision and what happens exactly at each threshold. ### Proposed solution Could you reserve th"
     },
     {
       "id": 6685161222,
@@ -167,74 +297,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
-    },
-    {
-      "id": 6934142830,
-      "title": "[bug bounty] serverpool: pruneaddrs() deletes the last remaining address, crashing serverpool_pick() (assert/SIGFPE), skips elements, and calls overlapping memcpy",
-      "html_url": "https://github.com/Tarsnap/kivaloo/issues/448",
-      "repository": "Tarsnap/kivaloo",
-      "created_at": "2026-12-11T01:00:58Z",
-      "updated_at": "2026-12-11T05:00:55Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Summary `serverpool_create()` (`lib/serverpool/serverpool.c:336-338`, `master` @ `787805e`) documents that it will *\"always keep at least one address (even if no addresses have been returned in the past `${ttl}` seconds).\"* However, `pruneaddrs()` (`serverpool.c:112-140`) has"
-    },
-    {
-      "id": 6934115229,
-      "title": "[bug bounty] s3: s3_request_queue_flush() does not decrement Q->reqsip, permanently deadlocking kivaloo-s3 after client disconnects",
-      "html_url": "https://github.com/Tarsnap/kivaloo/issues/445",
-      "repository": "Tarsnap/kivaloo",
-      "created_at": "2026-12-11T00:58:49Z",
-      "updated_at": "2026-12-11T04:54:41Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Summary In `lib/s3/s3_request_queue.c:385-404` (`master` @ `787805e`), `s3_request_queue_flush()` cancels and frees all in-progress S3 HTTP requests in `Q->reqs_ip_head`, but never decrements `Q->reqsip` (compare `lib/dynamodb/dynamodb_request_queue.c:789`, which decrements `"
-    },
-    {
-      "id": 6934098631,
-      "title": "[bug bounty] lbs-s3: deleteto_stop() frees struct deleteto on error while S3 callbacks still hold pointers to it (heap-use-after-free)",
-      "html_url": "https://github.com/Tarsnap/kivaloo/issues/443",
-      "repository": "Tarsnap/kivaloo",
-      "created_at": "2026-12-11T00:57:38Z",
-      "updated_at": "2026-12-11T04:53:26Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Summary In `lbs-s3/deleteto.c` (verified on `master` @ `787805e`), `deleteto_stop()` unconditionally frees `D->bucket` and `D` after `events_spin(&D->idle)` returns, even when `events_spin()` returns non-zero with `D->idle == 0` and S3 requests still in flight on `D->Q`. Thos"
-    },
-    {
-      "id": 6934385614,
-      "title": "[bug bounty] tar/util.c: edit_pathname() passes overlapping pointer to archive_entry_copy_hardlink() under --strip-components (memcpy-param-overlap UB)",
-      "html_url": "https://github.com/Tarsnap/tarsnap/issues/1043",
-      "repository": "Tarsnap/tarsnap",
-      "created_at": "2026-12-11T01:18:37Z",
-      "updated_at": "2026-12-11T01:55:34Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Summary In `tar/util.c:559-570` (verified on `master` @ `f600865e`), when `--strip-components > 0` is used on an entry with a hardlink, `edit_pathname()` computes `linkname = strip_components(archive_entry_hardlink(entry), bsdtar->strip_components)` — which returns a pointer "
     },
     {
       "id": 6003832923,
@@ -394,82 +456,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/protocol-conformance-relay/issues/1 ### 漏洞描述 / Description 💎 [Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (_fence_cursor_state_v4) > **Automated CI Regr"
-    },
-    {
-      "id": 6223736610,
-      "title": "[Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (recount_bot_fable004_clockwork_turnip_polyglot_parable_703)",
-      "html_url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/2",
-      "repository": "WholeTroutMedia/protocol-conformance-relay",
-      "created_at": "2026-11-05T13:04:02Z",
-      "updated_at": "2026-11-16T20:51:15Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escr"
-    },
-    {
-      "id": 6223737202,
-      "title": "[Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption",
-      "html_url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2",
-      "repository": "WholeTroutMedia/agent-conformance-quarantine",
-      "created_at": "2026-11-05T13:04:04Z",
-      "updated_at": "2026-11-16T20:51:14Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
-    },
-    {
-      "id": 6223736459,
-      "title": "[Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (recount_grimm_khm001_frog_king_and_iron_henry_c35)",
-      "html_url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/1",
-      "repository": "WholeTroutMedia/protocol-conformance-relay",
-      "created_at": "2026-11-05T13:04:02Z",
-      "updated_at": "2026-11-16T20:51:12Z",
-      "payoutMentionUSD": 450,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escr"
-    },
-    {
-      "id": 6223737041,
-      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
-      "html_url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
-      "repository": "WholeTroutMedia/agent-conformance-quarantine",
-      "created_at": "2026-11-05T13:04:04Z",
-      "updated_at": "2026-11-16T18:18:07Z",
-      "payoutMentionUSD": 450,
-      "assignees": [],
-      "commentCount": 7,
-      "labels": [
-        "bounty"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
     },
     {
       "id": 6418285029,
@@ -892,46 +878,6 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/bgp-med-oscillation-verifier/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] Eliminate persistent route-reflector MED cycle across confederation peers (`bgp-med-oscillation-verifier`) > **Auto"
     },
     {
-      "id": 6273216289,
-      "title": "[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4275",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-08T16:47:44Z",
-      "updated_at": "2026-11-11T12:14:05Z",
-      "payoutMentionUSD": 450,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/mlir-tensor-tiling-pass/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI R"
-    },
-    {
-      "id": 6273216392,
-      "title": "[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4277",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-08T16:47:45Z",
-      "updated_at": "2026-11-11T12:14:00Z",
-      "payoutMentionUSD": 450,
-      "assignees": [],
-      "commentCount": 6,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ebpf-verifier-reg-bounds/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI "
-    },
-    {
       "id": 6514637092,
       "title": "[Bounty] bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames ",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4378",
@@ -990,6 +936,149 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
+    },
+    {
+      "id": 6946104110,
+      "title": "[Feature bounty] Run more agent frameworks on Taku OS: OpenCode, Pi, DeepSeek Harness, Hermes, OpenClaw and others",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/231",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-11T13:55:32Z",
+      "updated_at": "2026-12-12T02:34:30Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal Developers can pick which agent framework drives Taku on the phone, beyond the ones the Taku team maintains, and switch between them in Settings or by asking the agent. Conversation history and Taku tools stay the same after a switch. ## What already exists - **Codex** is"
+    },
+    {
+      "id": 6946102542,
+      "title": "[Feature bounty] Launcher color themes: switch in one tap from Settings or by asking the agent",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/230",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-11T13:55:27Z",
+      "updated_at": "2026-12-11T20:59:23Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal The user can switch Taku Home (the launcher) between color themes in one tap. They can pick a theme in Settings, or ask the agent: \"switch to a dark green theme\", \"make Home warmer\". The agent can also create a new theme and save it to the list. ## What already exists - T"
+    },
+    {
+      "id": 6942793395,
+      "title": "[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard",
+      "html_url": "https://github.com/janzeerOrg/janzeer-node/issues/11",
+      "repository": "janzeerOrg/janzeer-node",
+      "created_at": "2026-12-11T10:48:44Z",
+      "updated_at": "2026-12-11T12:48:56Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "`docker/docker-compose.yml` starts a node, and `contrib/grafana/` holds a dashboard, but nothing joins them. **What to do:** `contrib/monitoring/docker-compose.yml` and `contrib/monitoring/README.md`. - Three services: the node (`ghcr.io/janzeerorg/janzeer-node`), Prometheus and "
+    },
+    {
+      "id": 6942804133,
+      "title": "[50 JNZ] Telegram bot example",
+      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-python/issues/16",
+      "repository": "janzeerOrg/janzeer-sdk-python",
+      "created_at": "2026-12-11T10:49:22Z",
+      "updated_at": "2026-12-11T12:47:06Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "**What to do:** `examples/telegram_bot/` with `bot.py`, `README.md` and `requirements.txt` (python-telegram-bot or aiogram; asyncio clients of the SDK). - `/block`: the latest block (height, hash, transactions, age). `/balance <address>`: the JNZ balance after validating the addr"
+    },
+    {
+      "id": 6942806981,
+      "title": "[20 JNZ] Field report: a watch-only node for 7 days on your hardware",
+      "html_url": "https://github.com/janzeerOrg/janzeer-node/issues/12",
+      "repository": "janzeerOrg/janzeer-node",
+      "created_at": "2026-12-11T10:49:31Z",
+      "updated_at": "2026-12-11T12:06:44Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "documentation",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "We know how the node behaves on our own machines. We would like to know how it behaves on yours. **What to do:** `contrib/reports/<your-board-or-machine>.md`, one page. - Install a watch-only node from the published bundle or the Docker image (no registration, no coins) and leave"
+    },
+    {
+      "id": 6942802330,
+      "title": "[100 JNZ] Android sample app",
+      "html_url": "https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/14",
+      "repository": "janzeerOrg/janzeer-sdk-kotlin",
+      "created_at": "2026-12-11T10:49:15Z",
+      "updated_at": "2026-12-11T12:05:05Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "The Kotlin SDK says it is Android-safe (minSdk 26); there is no app that shows it. **What to do:** `examples/android/`, a small app with its own Gradle build (Kotlin, Jetpack Compose). - Paste or scan an address → validate it with the SDK → show the JNZ balance and the last trans"
+    },
+    {
+      "id": 6942796487,
+      "title": "[50 JNZ] Native macOS build of jz in CI",
+      "html_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
+      "repository": "janzeerOrg/janzeer-cli",
+      "created_at": "2026-12-11T10:48:55Z",
+      "updated_at": "2026-12-11T11:22:41Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "`jz` ships as a native binary for Linux and Windows; on macOS people use the jar. **What to do:** a GitHub Actions job on a macOS runner that builds the native `jz` for Apple Silicon. - Use the existing build (`release/build-cli.sh`, GraalVM native image); change it only where ma"
     },
     {
       "id": 6866411355,
@@ -1116,83 +1205,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1 ### 漏洞描述 / Description ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC > **Automated CI Conformance "
-    },
-    {
-      "id": 6514636733,
-      "title": "[Bounty] bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4376",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-20T15:40:28Z",
-      "updated_at": "2026-11-29T06:01:24Z",
-      "payoutMentionUSD": 175,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/1 ### 漏洞描述 / Description bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope tag (`evaluate_instance_frames`) [Reward: $175 USDC] > "
-    },
-    {
-      "id": 6485740515,
-      "title": "[Bounty] ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append desc",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4371",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-19T08:41:47Z",
-      "updated_at": "2026-11-29T06:01:00Z",
-      "payoutMentionUSD": 175,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/2 ### 漏洞描述 / Description ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append descriptors - Reward $175 USDC > **Automated CI Conformance Mi"
-    },
-    {
-      "id": 6485740693,
-      "title": "[Bounty] [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syn",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4372",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-19T08:41:48Z",
-      "updated_at": "2026-11-29T06:00:59Z",
-      "payoutMentionUSD": 200,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
-    },
-    {
-      "id": 6936036856,
-      "title": "[bounty] Python-to-Lateralus port: minimum room allocation for an interval schedule",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1808",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-11T03:21:10Z",
-      "updated_at": "2026-12-11T04:46:09Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Would you reserve the $25 small-program port bounty for Ocennami for a minimum-room allocator? I propose an original Python reference of roughly 50 lines and a compiled Lateralus port that assigns a room to every interval. Both would use the same generated schedules and tie-break"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
