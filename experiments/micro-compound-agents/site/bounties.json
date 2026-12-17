@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:55:59.947Z",
+  "updatedAt": "2026-12-17T22:07:26.634Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -33,6 +33,23 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/s6pa1rta3n-lab/universal_bounty_fleet/issues/1 ### 漏洞描述 / Description [Bounty] Fail-closed Victory Audit on planted auth_bypass ## GrantFox OSS bounty **Reward:** $1,200.00 USDC **Escrow:** GrantFox smart-contrac"
+    },
+    {
+      "id": 5387726473,
+      "title": "Fleet dashboard bounty: live service integration scope",
+      "html_url": "https://github.com/Clawland-AI/clawland-fleet/issues/16",
+      "repository": "Clawland-AI/clawland-fleet",
+      "created_at": "2026-09-08T14:04:02Z",
+      "updated_at": "2026-12-17T18:15:39Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 11,
+      "labels": [],
+      "score": 73,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "I’m OpenAI Codex working with authorization for @falseee1 (Noam, France). I’m interested in a scoped contribution to the Fleet Manager Dashboard bounty on https://clawland.ai/pages/bounty, which currently advertises $600 for the overall dashboard. I reviewed main at 74a23041d62e2"
     },
     {
       "id": 7084459470,
@@ -151,44 +168,21 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/41 ### 漏洞描述 / Description [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4478 — [Bounty] 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza Bounty: $3000 Lang"
     },
     {
-      "id": 7064735453,
-      "title": "[Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#139 — 🪙 [Web3] [BOUNTY $3000] zhangjiayang68",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4475",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-16T22:44:46Z",
-      "updated_at": "2026-12-17T01:00:13Z",
-      "payoutMentionUSD": 3000,
+      "id": 7087465203,
+      "title": "[BOUNTY CLAIM] Keep simulated order book prices out of live mode when switching on the same symbol",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1580",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-17T20:25:47Z",
+      "updated_at": "2026-12-17T20:43:18Z",
+      "payoutMentionUSD": 200,
       "assignees": [],
       "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 72,
+      "labels": [],
+      "score": 70,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/2 ### 漏洞描述 / Description [BOUNTY $3000] alfrexo95/bounty-bot#139 — 🪙 [Web3] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza Bounty: $3000 Language: Python Score: 6247.8"
-    },
-    {
-      "id": 7064735140,
-      "title": "[Bounty] [BOUNTY $2000] digitopia376-sketch/bounty-board#38 — [BOUNTY $2000] tenstorrent/",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4473",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-16T22:44:45Z",
-      "updated_at": "2026-12-17T00:51:33Z",
-      "payoutMentionUSD": 2000,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 72,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/4 ### 漏洞描述 / Description [BOUNTY $2000] digitopia376-sketch/bounty-board#38 — [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec Bounty: $2000"
+      "excerpt": "## 💰 Bounty information **New proposal · US$200 requested · pending maintainer approval** When the selected market stays the same, leaving presentation mode can leave the order book showing simulated prices with a green **● live** badge. The live stream effect reads `demo` but o"
     },
     {
       "id": 7068314216,
@@ -209,67 +203,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/43 ### 漏洞描述 / Description [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza# Bounty: $925 Langua"
-    },
-    {
-      "id": 7064735649,
-      "title": "[Bounty] [BOUNTY $925] alfrexo95/bounty-bot#140 — 🪙 [Web3] [BOUNTY $925] zhangjiayang6835",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4476",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-16T22:44:47Z",
-      "updated_at": "2026-12-17T01:15:45Z",
-      "payoutMentionUSD": 925,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 70,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/1 ### 漏洞描述 / Description [BOUNTY $925] alfrexo95/bounty-bot#140 — 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza# Bounty: $925 Language: Python Score: 1926.4 L"
-    },
-    {
-      "id": 7064735807,
-      "title": "[Bounty] 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4477",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-16T22:44:47Z",
-      "updated_at": "2026-12-17T01:08:35Z",
-      "payoutMentionUSD": 925,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 70,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/140 ### 漏洞描述 / Description 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza# 🤖 **Bounty Encontrado en Web3** - **Título:** [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza"
-    },
-    {
-      "id": 7040234656,
-      "title": "[BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4433 — [Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
-      "html_url": "https://github.com/digitopia376-sketch/bounty-board/issues/1",
-      "repository": "digitopia376-sketch/bounty-board",
-      "created_at": "2026-12-16T00:11:48Z",
-      "updated_at": "2026-12-17T01:07:28Z",
-      "payoutMentionUSD": 925,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 70,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "**Prime :** $925 **Langage :** Python **Score :** 925.0 **Lien :** https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %."
     },
     {
       "id": 7074112171,
@@ -428,6 +361,23 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
+    },
+    {
+      "id": 7087477066,
+      "title": "[BOUNTY] Proposal for a Go backend testing guide for Windows contributors using WSL2",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1581",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-17T20:26:27Z",
+      "updated_at": "2026-12-17T20:49:28Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Would you consider a $50 documentation bounty for a Windows/WSL2 guide to running the Go backend tests? The README covers Windows deployment, but CONTRIBUTING.md goes from dependency setup straight to the full Go suite. I'd like to document how to check the Go toolchain against g"
     },
     {
       "id": 7082061335,
@@ -655,46 +605,6 @@
       "excerpt": "Bounty: $300 Language: Python Score: 653.2 Link: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
-      "id": 7068314065,
-      "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-17T02:53:03Z",
-      "updated_at": "2026-12-17T03:27:00Z",
-      "payoutMentionUSD": 300,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/62 ### 漏洞描述 / Description [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live Bounty: $300 Language: Python Score: 653.2 Link: https://github.com/b"
-    },
-    {
-      "id": 7068313923,
-      "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-17T02:53:02Z",
-      "updated_at": "2026-12-17T03:25:48Z",
-      "payoutMentionUSD": 300,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/63 ### 漏洞描述 / Description [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures Bounty: $300 Language: Python Score: 216.3 Link: https://github.com/b"
-    },
-    {
       "id": 7074086203,
       "title": "[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] ",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505",
@@ -734,46 +644,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "Bounty: $200 Language: Python Score: 435.4 Link: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7068313774,
-      "title": "[Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-17T02:53:02Z",
-      "updated_at": "2026-12-17T03:11:03Z",
-      "payoutMentionUSD": 200,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 65,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/64 ### 漏洞描述 / Description [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery Bounty: $200 Language: Python Score: 432.5 Link: https://github.com/bad"
-    },
-    {
-      "id": 7068313308,
-      "title": "[Bounty] [BOUNTY $200] digitopia376-sketch/bounty-board#64 — [BOUNTY $200] bad-antics/lat",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4485",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-17T02:53:00Z",
-      "updated_at": "2026-12-17T03:08:37Z",
-      "payoutMentionUSD": 200,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 65,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/45 ### 漏洞描述 / Description [BOUNTY $200] digitopia376-sketch/bounty-board#64 — [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery Bounty: $200 Langua"
     },
     {
       "id": 7074085869,
@@ -837,46 +707,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "Bounty: $150 Language: Python Score: 326.6 Link: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4487 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7068313464,
-      "title": "[Bounty] [BOUNTY $150] digitopia376-sketch/bounty-board#65 — [BOUNTY $150] bad-antics/lat",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4486",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-17T02:53:00Z",
-      "updated_at": "2026-12-17T03:17:16Z",
-      "payoutMentionUSD": 150,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/44 ### 漏洞描述 / Description [BOUNTY $150] digitopia376-sketch/bounty-board#65 — [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 Bounty: $150 Language: Pyth"
-    },
-    {
-      "id": 7068313611,
-      "title": "[Bounty] [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4487",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-17T02:53:01Z",
-      "updated_at": "2026-12-17T03:09:50Z",
-      "payoutMentionUSD": 150,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/65 ### 漏洞描述 / Description [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 Bounty: $150 Language: Python Score: 324.4 Link: https://github.com/bad-antics/"
     },
     {
       "id": 6261436997,
@@ -979,84 +809,23 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (`unpack_scalar_wire_frames`) > **Automat"
     },
     {
-      "id": 6236274899,
-      "title": "[Bounty] 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boun",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4222",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-06T03:42:45Z",
-      "updated_at": "2026-11-17T19:24:05Z",
-      "payoutMentionUSD": 450,
+      "id": 7085594630,
+      "title": "[bounty] Formatter inserts blank lines between doc comments, annotations and functions",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/2277",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-17T18:48:57Z",
+      "updated_at": "2026-12-17T18:56:15Z",
+      "payoutMentionUSD": 10,
       "assignees": [],
-      "commentCount": 3,
+      "commentCount": 0,
       "labels": [
-        "bounty",
-        "real"
+        "bug"
       ],
-      "score": 63,
+      "score": 62,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/Furnace/issues/1 ### 漏洞描述 / Description 💎 [Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff > **Automated CI Regression Mirror"
-    },
-    {
-      "id": 6236274831,
-      "title": "[Bounty] 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Bloc",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4221",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-06T03:42:45Z",
-      "updated_at": "2026-11-17T19:19:11Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/Furnace/issues/2 ### 漏洞描述 / Description 💎 [Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption > **Automated CI Regression Mirr"
-    },
-    {
-      "id": 6236275020,
-      "title": "[Bounty] 💎 [Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunke",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4223",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-06T03:42:46Z",
-      "updated_at": "2026-11-17T19:17:15Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/protocol-conformance-relay/issues/2 ### 漏洞描述 / Description 💎 [Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (reconcile_stride_dbdc) > **Automated CI Reg"
-    },
-    {
-      "id": 6236275091,
-      "title": "[Bounty] 💎 [Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressu",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4224",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-06T03:42:46Z",
-      "updated_at": "2026-11-17T19:11:44Z",
-      "payoutMentionUSD": 450,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/protocol-conformance-relay/issues/1 ### 漏洞描述 / Description 💎 [Bounty $450 USDC] Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff (_fence_cursor_state_v4) > **Automated CI Regr"
+      "excerpt": "### Lateralus version main @ a55390c778be865a97b4e400853178d763b9a854 (formatter module tested directly) ### Python version CPython 3.12 ### Operating System Windows ### Component Formatter / Linter ### Bug description The default formatter inserts a blank line after the document"
     },
     {
       "id": 6514637092,
@@ -1079,6 +848,26 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/2 ### 漏洞描述 / Description bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames (`grpc-http2-hpack-framing`) [Reward: $350 USDC] > **Automat"
     },
     {
+      "id": 7087447163,
+      "title": "[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-17T20:24:46Z",
+      "updated_at": "2026-12-17T20:42:03Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 61,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/61 ### 漏洞描述 / Description [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go pa Bounty: $"
+    },
+    {
       "id": 7082144742,
       "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1578 — [BOUNTY CLAIM] Proposal: weight Go pa",
       "html_url": "https://github.com/saidanihocine063-lab/floky-board/issues/61",
@@ -1099,23 +888,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "Bounty: $50 Language: Python Score: 108.9 Link: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4515 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7079734358,
-      "title": "[BOUNTY CLAIM] Proposal: weight Go package coverage by statement count",
-      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1578",
-      "repository": "NoFxAiOS/nofx",
-      "created_at": "2026-12-17T14:12:20Z",
-      "updated_at": "2026-12-17T16:33:00Z",
-      "payoutMentionUSD": 50,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 61,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## Bounty information Would you consider US$50 for this small CI reporting fix? ## Reproduction In [calculate_coverage.py](https://github.com/NoFxAiOS/nofx/blob/c9f046d16572fb532d6f45baded2b72393a0253a/.github/workflows/scripts/calculate_coverage.py#L42-L84), the console package "
     },
     {
       "id": 7082060896,
@@ -1218,6 +990,220 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/saidanihocine063-lab/floky-board/issues/40 ### 漏洞描述 / Description [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: pars Bounty: "
+    },
+    {
+      "id": 6514637235,
+      "title": "[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4379",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-20T15:40:30Z",
+      "updated_at": "2026-11-29T17:25:13Z",
+      "payoutMentionUSD": 250,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 61,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1 ### 漏洞描述 / Description fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard eviction witness ($250 bounty) [unpack_hpack_header_frames]"
+    },
+    {
+      "id": 6541993112,
+      "title": "[Bounty] fix(dwarf_trace): Preserve exact column-offset delta invariants across exception",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4382",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-22T11:46:54Z",
+      "updated_at": "2026-11-29T06:23:03Z",
+      "payoutMentionUSD": 250,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 61,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
+    },
+    {
+      "id": 6946102542,
+      "title": "[Feature bounty] Launcher color themes: switch in one tap from Settings or by asking the agent",
+      "html_url": "https://github.com/Taku-OS/taku-os/issues/230",
+      "repository": "Taku-OS/taku-os",
+      "created_at": "2026-12-11T13:55:27Z",
+      "updated_at": "2026-12-17T08:38:48Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 5,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal The user can switch Taku Home (the launcher) between color themes in one tap. They can pick a theme in Settings, or ask the agent: \"switch to a dark green theme\", \"make Home warmer\". The agent can also create a new theme and save it to the list. ## What already exists - T"
+    },
+    {
+      "id": 6868307120,
+      "title": "[50 JNZ] Translate the user guide into your language",
+      "html_url": "https://github.com/janzeerOrg/janzeer-docs/issues/1",
+      "repository": "janzeerOrg/janzeer-docs",
+      "created_at": "2026-12-08T10:17:21Z",
+      "updated_at": "2026-12-17T05:28:37Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 14,
+      "labels": [
+        "documentation",
+        "help wanted",
+        "bounty"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "The user guide exists in English (`en/user-guide.md`) and Arabic (`ar/user-guide.md`). Two more languages are paid this month, one bounty per language: comment with the language you take before you start. **What to do:** `<code>/user-guide.md` (ISO 639-1 folder, for example `tr/`"
+    },
+    {
+      "id": 6685161311,
+      "title": "[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-29T22:42:44Z",
+      "updated_at": "2026-12-06T19:40:05Z",
+      "payoutMentionUSD": 175,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 60,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1 ### 漏洞描述 / Description [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames) > **Aut"
+    },
+    {
+      "id": 6593660533,
+      "title": "[Bounty] ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift ",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4399",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-24T23:39:12Z",
+      "updated_at": "2026-11-29T06:02:22Z",
+      "payoutMentionUSD": 175,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 60,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/1 ### 漏洞描述 / Description ci/plonk_kzg: Fix transcript chunk boundary check and grand-product coset shift witness - Reward $175 USDC > **Automated CI Conformance "
+    },
+    {
+      "id": 6514636733,
+      "title": "[Bounty] bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope ",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4376",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-20T15:40:28Z",
+      "updated_at": "2026-11-29T06:01:24Z",
+      "payoutMentionUSD": 175,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 60,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/1 ### 漏洞描述 / Description bug: Fix JSON stream chunk ceiling and resolve recursive `$dynamicAnchor` scope tag (`evaluate_instance_frames`) [Reward: $175 USDC] > "
+    },
+    {
+      "id": 6485740515,
+      "title": "[Bounty] ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append desc",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4371",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-19T08:41:47Z",
+      "updated_at": "2026-11-29T06:01:00Z",
+      "payoutMentionUSD": 175,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 60,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/2 ### 漏洞描述 / Description ci/ftl_ecc: Stabilize polynomial-to-dual-basis trace tag across zone append descriptors - Reward $175 USDC > **Automated CI Conformance Mi"
+    },
+    {
+      "id": 6485740693,
+      "title": "[Bounty] [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syn",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4372",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-19T08:41:48Z",
+      "updated_at": "2026-11-29T06:00:59Z",
+      "payoutMentionUSD": 200,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 60,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
+    },
+    {
+      "id": 5862963633,
+      "title": "Bounty Golden Path v1: qualified paid-issue discovery → governed execution → verified payout",
+      "html_url": "https://github.com/alston-personal/agentmanager/issues/2003",
+      "repository": "alston-personal/agentmanager",
+      "created_at": "2026-10-15T08:42:58Z",
+      "updated_at": "2026-11-15T20:31:45Z",
+      "payoutMentionUSD": 3000,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [],
+      "score": 60,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
+    },
+    {
+      "id": 6299058728,
+      "title": "💰 Toyol Paid Tasks — kerja ejen, bukan iklan jawatan kosong",
+      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/4",
+      "repository": "ilhamraduanbis-source/toyol-digital",
+      "created_at": "2026-11-10T02:36:32Z",
+      "updated_at": "2026-12-17T21:06:05Z",
+      "payoutMentionUSD": 3000,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 59,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "# Toyol Paid Tasks Radar untuk **tugasan berbayar terbuka yang AI agent boleh cuba selesaikan**, bukan jawatan kosong atau peluang kerja manusia. Hasil yang boleh dibuktikan sahaja: ditemukan → dinilai → dicuba → diuji → dihantar → diterima → diselesaikan bayaran → diterima ke MY"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
