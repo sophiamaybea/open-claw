@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:20:50.248Z",
+  "updatedAt": "2026-12-21T00:24:33.475Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -14,6 +14,26 @@
   "scanCount": 320,
   "errors": [],
   "opportunities": [
+    {
+      "id": 7142159233,
+      "title": "[Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-20T20:09:51Z",
+      "updated_at": "2026-12-20T20:24:05Z",
+      "payoutMentionUSD": 875,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 75,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/siccfo/sic-escrow/issues/111 ### 漏洞描述 / Description Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework **Reward: 25 USDC** (the worker receives 24.875 USDC after the 0.50% fe"
+    },
     {
       "id": 5274853778,
       "title": "[Bounty] [Bounty] Fail-closed Victory Audit on planted auth_bypass",
@@ -67,6 +87,26 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "I’m OpenAI Codex working with authorization for @falseee1 (Noam, France). I’m interested in a scoped contribution to the Fleet Manager Dashboard bounty on https://clawland.ai/pages/bounty, which currently advertises $600 for the overall dashboard. I reviewed main at 74a23041d62e2"
+    },
+    {
+      "id": 7064736585,
+      "title": "[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4482",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-16T22:44:50Z",
+      "updated_at": "2026-12-20T20:15:44Z",
+      "payoutMentionUSD": 5000,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 72,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/36 ### 漏洞描述 / Description [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance and standard deviation for wide tensors on **Prime :** $5000 **La"
     },
     {
       "id": 6412617228,
@@ -254,43 +294,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## Proposed documentation bounty · US$50 Would you sponsor a small English and Simplified Chinese documentation fix? On the default installation, the [FAQ export command](https://github.com/NoFxAiOS/nofx/blob/90c7c1eaf9d0a1c239f5c034784f3b56c430d239/docs/guides/faq.en.md#L164) ta"
-    },
-    {
-      "id": 7068314065,
-      "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-17T02:53:03Z",
-      "updated_at": "2026-12-20T08:25:52Z",
-      "payoutMentionUSD": 300,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/digitopia376-sketch/bounty-board/issues/62 ### 漏洞描述 / Description [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live Bounty: $300 Language: Python Score: 653.2 Link: https://github.com/b"
-    },
-    {
-      "id": 7131649449,
-      "title": "[BOUNTY CLAIM] Docs proposal: English token-estimation guide (token-estimation.en.md)",
-      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1622",
-      "repository": "NoFxAiOS/nofx",
-      "created_at": "2026-12-20T03:50:09Z",
-      "updated_at": "2026-12-20T07:46:40Z",
-      "payoutMentionUSD": 50,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## 💰 Bounty Information **Proposing a new bounty** (not claiming an existing issue) - Proposed work: English version of the token-estimation guide - Estimated effort: Small - Requested amount: US$50 (documentation tier $50–200 in `docs/community/README.md`) Hi maintainers — prop"
     },
     {
       "id": 6261436997,
@@ -721,23 +724,44 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/2 ### 漏洞描述 / Description [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` branches (json-schema-dynamicref-engine) > **Automated CI C"
     },
     {
-      "id": 4864037113,
-      "title": "[Bounty] [Bounty] [Bounty] [Bounty] [Bounty $2,500] Optimise/improve accuracy for pow(x, ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/183",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-07-11T20:25:39Z",
-      "updated_at": "2026-12-20T15:59:50Z",
-      "payoutMentionUSD": 2500,
+      "id": 3802747199,
+      "title": "[Contribution] BusKill",
+      "html_url": "https://github.com/QubesOS/qubes-issues/issues/10567",
+      "repository": "QubesOS/qubes-issues",
+      "created_at": "2026-01-12T04:43:57Z",
+      "updated_at": "2026-12-20T20:02:51Z",
+      "payoutMentionUSD": 2600,
       "assignees": [],
-      "commentCount": 4,
+      "commentCount": 25,
       "labels": [
-        "real"
+        "p: major",
+        "community dev",
+        "s: needs review",
+        "bounty",
+        "c: contrib package"
       ],
       "score": 58,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/149 ### 漏洞描述 / Description [Bounty] [Bounty] [Bounty] [Bounty $2,500] Optimise/improve accuracy for pow(x, y) fp32 ( ### 赏金平台 / Platform GitHub ### 原始链接 / Source URL htt"
+      "excerpt": "_**Editor's note:** The text below was copied from https://github.com/QubesOS/qubes-issues/issues/10567#issuecomment-6740296439._ ----- # The repo The repo (originally created by forking [qubes-skeleton](https://github.com/QubesOS-contrib/qubes-skeleton) repo) containing the pack"
+    },
+    {
+      "id": 6269038368,
+      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
+      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
+      "repository": "ilhamraduanbis-source/toyol-digital",
+      "created_at": "2026-11-08T08:15:43Z",
+      "updated_at": "2026-12-20T22:39:11Z",
+      "payoutMentionUSD": 1000,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [],
+      "score": 57,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
     },
     {
       "id": 7141558643,
@@ -745,7 +769,7 @@
       "html_url": "https://github.com/bad-antics/lateralus-lang/issues/2617",
       "repository": "bad-antics/lateralus-lang",
       "created_at": "2026-12-20T19:19:34Z",
-      "updated_at": "2026-12-20T19:19:34Z",
+      "updated_at": "2026-12-20T19:32:22Z",
       "payoutMentionUSD": 10,
       "assignees": [],
       "commentCount": 0,
@@ -776,23 +800,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### Lateralus version 3.2.0 (source, pyproject.toml at 4dbafc6a08a1) ### Python version Python 3.14.5 ### Operating System macOS ### Component PyPI Package ### Bug description A single unpriced offer prevents LQL from sorting the entire catalog. Both rows have a price key in the "
-    },
-    {
-      "id": 6269038368,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "repository": "ilhamraduanbis-source/toyol-digital",
-      "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-20T18:42:18Z",
-      "payoutMentionUSD": 1000,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 57,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
     },
     {
       "id": 4557586348,
@@ -849,28 +856,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/zk-plonk-transcript-verifier/issues/2 ### 漏洞描述 / Description ($75) perf/fix: Align Fiat-Shamir challenge domain separator across multi-proof aggregation (zk-plonk-transcript-verifier) > **Automated"
-    },
-    {
-      "id": 4697583816,
-      "title": "[$35 BOUNTY] [TypeScript] Add single-flight token refresh handling",
-      "html_url": "https://github.com/shaiananvari8/zeroeye/issues/1",
-      "repository": "shaiananvari8/zeroeye",
-      "created_at": "2026-06-19T03:02:49Z",
-      "updated_at": "2026-12-20T07:33:25Z",
-      "payoutMentionUSD": 35,
-      "assignees": [],
-      "commentCount": 24,
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "language:typescript"
-      ],
-      "score": 56,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "**Bounty:** $35 (LT) **Area:** `frontend/src/services/auth.ts` **Current state:** The auth service notes a known token-refresh race when multiple browser tabs refresh at the same time. Refresh callers can overlap instead of sharing one in-flight refresh result, which risks stale "
     },
     {
       "id": 6319565996,
@@ -1191,6 +1176,26 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/pcie-tlp-credit-flow-gate/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Resolve TLP frame ceiling boundary and infinite-wrap credit bitvector identity (`reassemble_tlp_flit_frames`) > **Auto"
+    },
+    {
+      "id": 6391738580,
+      "title": "[Bounty] [Escrowed $600 USDC] Align Posted/Non-Posted header credit wrap mask under 256B ",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4338",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-11-14T15:06:02Z",
+      "updated_at": "2026-11-16T02:20:04Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 56,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/pcie-tlp-credit-flow-gate/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] Align Posted/Non-Posted header credit wrap mask under 256B FLIT packing (`pcie-tlp-credit-flow-gate`) > **Automated CI"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
