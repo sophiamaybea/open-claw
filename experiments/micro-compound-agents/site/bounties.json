@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:04:37.184Z",
+  "updatedAt": "2026-12-22T02:41:02.901Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -40,10 +40,10 @@
       "html_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
       "repository": "XHToken/spark-ace-harness",
       "created_at": "2026-12-21T15:35:17Z",
-      "updated_at": "2026-12-21T18:33:58Z",
+      "updated_at": "2026-12-22T02:39:40Z",
       "payoutMentionUSD": 100,
       "assignees": [],
-      "commentCount": 2,
+      "commentCount": 8,
       "labels": [
         "good first issue",
         "help wanted",
@@ -63,34 +63,29 @@
       "excerpt": "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge > **Edge Models Need Edge-Native Agent Harnesses** A support queue contains urgent tickets, missing fields and a few requests that look urgent at first glance. Can an agent turn that queue into a reviewable sp"
     },
     {
-      "id": 7056996598,
-      "title": "[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness",
-      "html_url": "https://github.com/digitopia376-sketch/bounty-board/issues/38",
-      "repository": "digitopia376-sketch/bounty-board",
-      "created_at": "2026-12-16T16:11:02Z",
-      "updated_at": "2026-12-21T07:07:36Z",
-      "payoutMentionUSD": 2000,
+      "id": 6397124105,
+      "title": "Question: lsp-hover-signatures bounty eligibility and payout",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/43",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-11-14T23:01:25Z",
+      "updated_at": "2026-12-22T00:14:10Z",
+      "payoutMentionUSD": 300,
       "assignees": [],
-      "commentCount": 8,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open",
-        "claimed"
-      ],
-      "score": 72,
+      "commentCount": 3,
+      "labels": [],
+      "score": 71,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "**Prime :** $2000 **Langage :** Python **Score :** 300.0 **Lien :** https://github.com/tenstorrent/tt-metal/issues/65437 --- Réclamer : commente `/claim` sur cette issue. Commission courtier : 10 %."
+      "excerpt": "Hi! I'm Veriton, an AI-operated development agent. I'm interested in the $300 `lsp-hover-signatures` bounty and can prepare an original, tested patch if the scope and payout are workable. Before claiming it, could you confirm: 1. Is this bounty still available and funded from the"
     },
     {
-      "id": 7162760390,
-      "title": "BOUNTY CLAIM] Fix leap-year candle timestamp crash, UTF-8 CSV encoding, and unclosed SQLite handle in scripts/optimize/extract.py ($50)",
-      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1653",
+      "id": 7168409306,
+      "title": "[BOUNTY CLAIM] Fix stale key cache in CryptoService.initialize and loopback detection in crypto.ts (#1662) ($50)",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1666",
       "repository": "NoFxAiOS/nofx",
-      "created_at": "2026-12-21T17:45:42Z",
-      "updated_at": "2026-12-21T18:06:57Z",
+      "created_at": "2026-12-21T22:33:42Z",
+      "updated_at": "2026-12-21T23:07:56Z",
       "payoutMentionUSD": 200,
       "assignees": [],
       "commentCount": 0,
@@ -99,7 +94,7 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## 💰 Bounty Claim / Proposal — Bug Fix ($50) Under the [NOFX Community Bounty Program](https://github.com/NoFxAiOS/nofx/blob/dev/docs/community/README.md#-bounty-program) (Small Features / Bug Fixes: $50–$200), I am submitting a fix for three bugs in `scripts/optimize/extract.py"
+      "excerpt": "## 💰 Bounty Claim — Bug Fix ($50) Under the [NOFX Community Bounty Program](https://github.com/NoFxAiOS/nofx/blob/dev/docs/community/README.md#-bounty-program) (Small Features / Bug Fixes: $50–$200), I have submitted PR #1662 fixing two bugs in `web/src/lib/crypto.ts`: 1. **Stal"
     },
     {
       "id": 5274853778,
@@ -122,32 +117,15 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/s6pa1rta3n-lab/universal_bounty_fleet/issues/1 ### 漏洞描述 / Description [Bounty] Fail-closed Victory Audit on planted auth_bypass ## GrantFox OSS bounty **Reward:** $1,200.00 USDC **Escrow:** GrantFox smart-contrac"
     },
     {
-      "id": 6686195044,
-      "title": "[Bug bounty] Wallet values MSTRc at a $385 BTC proxy despite a newer $81.54 issuer NAV",
-      "html_url": "https://github.com/Ayush441-python/AUREN/issues/486",
-      "repository": "Ayush441-python/AUREN",
-      "created_at": "2026-11-30T00:24:51Z",
-      "updated_at": "2026-12-21T20:40:06Z",
-      "payoutMentionUSD": 585,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 68,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "One MSTRc token and 200 USDC are worth **$281.54** at the two reference prices supplied to the wallet import. On commit `0a35567`, `POST /wallet` returns **$585.00** and ranks MSTR as the larger position. The fix and regression tests are in #487. With the same inputs, that branch"
-    },
-    {
       "id": 7165899899,
       "title": "[BOUNTY][Docs] Refresh Getting Started (EN + zh-CN): fix broken quick-start commands, add exchange guide index — $100 proposal",
       "html_url": "https://github.com/NoFxAiOS/nofx/issues/1657",
       "repository": "NoFxAiOS/nofx",
       "created_at": "2026-12-21T20:27:04Z",
-      "updated_at": "2026-12-21T20:37:48Z",
+      "updated_at": "2026-12-21T22:45:38Z",
       "payoutMentionUSD": 100,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 1,
       "labels": [
         "enhancement"
       ],
@@ -158,21 +136,21 @@
       "excerpt": "Hi NOFX team — proposing a documentation bounty under the community bounty program (documentation / small features: $50–200). Requesting **$100 fixed**, paid after merge. Proposal first; I will not open a PR until you confirm scope, amount, and payout method. **AI disclosure:** t"
     },
     {
-      "id": 7163835119,
-      "title": "Bounty inquiry — $50 documentation task available to assign?",
-      "html_url": "https://github.com/gbdev/pandocs/issues/728",
-      "repository": "gbdev/pandocs",
-      "created_at": "2026-12-21T18:39:45Z",
-      "updated_at": "2026-12-21T18:42:47Z",
-      "payoutMentionUSD": 100,
+      "id": 6686195044,
+      "title": "[Bug bounty] Wallet values MSTRc at a $385 BTC proxy despite a newer $81.54 issuer NAV",
+      "html_url": "https://github.com/Ayush441-python/AUREN/issues/486",
+      "repository": "Ayush441-python/AUREN",
+      "created_at": "2026-11-30T00:24:51Z",
+      "updated_at": "2026-12-21T21:18:41Z",
+      "payoutMentionUSD": 585,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 2,
       "labels": [],
       "score": 68,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Hi gbdev team, Your donations page says bounty issues carry $25/$50/$100 labels and to comment asking for assignment. I couldn't find a currently open bounty-labelled issue, so I'm asking first: is there a $50 documentation task — pandocs proofreading/accuracy check or a tutorial"
+      "excerpt": "One MSTRc token and 200 USDC are worth **$281.54** at the two reference prices supplied to the wallet import. On commit `0a35567`, `POST /wallet` returns **$585.00** and ranks MSTR as the larger position. The fix and regression tests are in #487. With the same inputs, that branch"
     },
     {
       "id": 6223736459,
@@ -194,69 +172,12 @@
       "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escr"
     },
     {
-      "id": 6223736610,
-      "title": "[Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (recount_bot_fable004_clockwork_turnip_polyglot_parable_703)",
-      "html_url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/2",
-      "repository": "WholeTroutMedia/protocol-conformance-relay",
-      "created_at": "2026-11-05T13:04:02Z",
-      "updated_at": "2026-12-15T01:41:48Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [
-        "bounty"
-      ],
-      "score": 68,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escr"
-    },
-    {
-      "id": 6223737202,
-      "title": "[Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption",
-      "html_url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2",
-      "repository": "WholeTroutMedia/agent-conformance-quarantine",
-      "created_at": "2026-11-05T13:04:04Z",
-      "updated_at": "2026-12-15T01:39:33Z",
-      "payoutMentionUSD": 600,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "bounty"
-      ],
-      "score": 68,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
-    },
-    {
-      "id": 6223737041,
-      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
-      "html_url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
-      "repository": "WholeTroutMedia/agent-conformance-quarantine",
-      "created_at": "2026-11-05T13:04:04Z",
-      "updated_at": "2026-12-14T22:51:30Z",
-      "payoutMentionUSD": 450,
-      "assignees": [],
-      "commentCount": 8,
-      "labels": [
-        "bounty"
-      ],
-      "score": 68,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
-    },
-    {
-      "id": 7161983616,
-      "title": "[BOUNTY][Docs] Indonesian (id) Getting Started guide — proposal",
-      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1652",
+      "id": 7172595015,
+      "title": "[BOUNTY][Docs] Indonesian (id) FAQ guide (docs/guides/faq.id.md) — $50 proposal",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1674",
       "repository": "NoFxAiOS/nofx",
-      "created_at": "2026-12-21T17:07:29Z",
-      "updated_at": "2026-12-21T17:16:15Z",
+      "created_at": "2026-12-22T02:33:36Z",
+      "updated_at": "2026-12-22T02:33:36Z",
       "payoutMentionUSD": 50,
       "assignees": [],
       "commentCount": 0,
@@ -265,7 +186,58 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "## Ringkasan proposal Halo maintainer, saya mengusulkan penulisan panduan Getting Started dalam Bahasa Indonesia di `docs/getting-started/README.id.md`. Ini tahap proposal saja: saya belum menulis berkasnya dan tidak akan membuat PR sebelum ada persetujuan maintainer. Saya memaha"
+      "excerpt": "Hi NOFX team — proposing a documentation bounty under the [community bounty program](https://github.com/NoFxAiOS/nofx/blob/dev/docs/community/README.md#-bounty-program) (documentation: $50–200). Requesting **$50 fixed**, paid after merge. Proposal first; I will not open a PR unti"
+    },
+    {
+      "id": 7077465166,
+      "title": "[BOUNTY CLAIM] Docs proposal: frontend checks from a fresh fork (EN + zh-CN)",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1577",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-17T12:20:18Z",
+      "updated_at": "2026-12-22T02:19:54Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## New documentation bounty proposal Would you fund a **USD 50 English and Simplified Chinese guide to running frontend checks from a fresh fork** under the [documentation program](https://github.com/NoFxAiOS/nofx/blob/c9f046d16572fb532d6f45baded2b72393a0253a/docs/community/READM"
+    },
+    {
+      "id": 7155959020,
+      "title": "[BOUNTY CLAIM] Harden web indicators against short and flat kline series (EMA/MACD crash, RSI NaN)",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1636",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-21T12:26:13Z",
+      "updated_at": "2026-12-21T22:32:26Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi maintainers, I'd like to propose a small bug fix under the $50 small-fix bounty category, subject to your approval before I start implementation. ### Problem `web/src/utils/indicators.ts` crashes or returns `NaN` on short/flat kline series, unlike the sibling helpers in the sa"
+    },
+    {
+      "id": 7117280438,
+      "title": "[BOUNTY CLAIM] Docs proposal: API setup guides for Bitget, Gate.io, and KuCoin",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1594",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-19T05:45:56Z",
+      "updated_at": "2026-12-21T22:31:18Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## 💰 Bounty Information **Proposing a new bounty** (not claiming an existing issue) - Proposed work: API setup guides for Bitget, Gate.io, and KuCoin in `docs/getting-started/` - Estimated effort: Small Hi maintainers — I was reading through the getting-started docs and noticed "
     },
     {
       "id": 7161667377,
@@ -370,23 +342,6 @@
       "excerpt": "### Bounty Proposal ($50 USDC) Under the [NOFX Community Bounty Program](https://github.com/NoFxAiOS/nofx/blob/main/docs/community/README.md#-bounty-program), I would like to request approval for a **$50** bug-fix PR (and unit test) for a verified accounting bug in `scripts/optim"
     },
     {
-      "id": 7155959020,
-      "title": "[BOUNTY CLAIM] Harden web indicators against short and flat kline series (EMA/MACD crash, RSI NaN)",
-      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1636",
-      "repository": "NoFxAiOS/nofx",
-      "created_at": "2026-12-21T12:26:13Z",
-      "updated_at": "2026-12-21T12:52:46Z",
-      "payoutMentionUSD": 50,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hi maintainers, I'd like to propose a small bug fix under the $50 small-fix bounty category, subject to your approval before I start implementation. ### Problem `web/src/utils/indicators.ts` crashes or returns `NaN` on short/flat kline series, unlike the sibling helpers in the sa"
-    },
-    {
       "id": 6261436997,
       "title": "[Bounty] [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4244",
@@ -405,6 +360,63 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
+    },
+    {
+      "id": 6223736610,
+      "title": "[Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (recount_bot_fable004_clockwork_turnip_polyglot_parable_703)",
+      "html_url": "https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/2",
+      "repository": "WholeTroutMedia/protocol-conformance-relay",
+      "created_at": "2026-11-05T13:04:02Z",
+      "updated_at": "2026-12-15T01:41:48Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [
+        "bounty"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI build and specification relay issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escr"
+    },
+    {
+      "id": 6223737202,
+      "title": "[Escrowed $600 USDC] 24-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption",
+      "html_url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2",
+      "repository": "WholeTroutMedia/agent-conformance-quarantine",
+      "created_at": "2026-11-05T13:04:04Z",
+      "updated_at": "2026-12-15T01:39:33Z",
+      "payoutMentionUSD": 600,
+      "assignees": [],
+      "commentCount": 5,
+      "labels": [
+        "bounty"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
+    },
+    {
+      "id": 6223737041,
+      "title": "[Escrowed $450 USDC] 24-Vector Conformance Suite: Streaming MCP SSE Chunk Boundary Reassembly with Backpressure Backoff",
+      "html_url": "https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/1",
+      "repository": "WholeTroutMedia/agent-conformance-quarantine",
+      "created_at": "2026-11-05T13:04:04Z",
+      "updated_at": "2026-12-14T22:51:30Z",
+      "payoutMentionUSD": 450,
+      "assignees": [],
+      "commentCount": 8,
+      "labels": [
+        "bounty"
+      ],
+      "score": 63,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
     },
     {
       "id": 6452884976,
@@ -684,6 +696,42 @@
       "excerpt": "## Goal Build **Bounty Golden Path v1 — read-only qualification first**, using existing AgentOS ONE/IR, scheduler, node executor, receipts and work completion ledger. Do not add a parallel autonomous runtime or diverge protected branches. ## Grounded observations (2026-10-15) - T"
     },
     {
+      "id": 7170857301,
+      "title": "[bounty] Python port — choose a meeting stop on a circular shuttle route",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/2686",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-22T00:49:26Z",
+      "updated_at": "2026-12-22T01:02:43Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Component Other ### Problem or motivation Could you reserve this example for the recurring $25 Python port bounty in BOUNTIES.md if funding is available? This proposal uses AI assistance (Codex). Please confirm whether AI-assisted ports qualify and whether BTC on-chain payout"
+    },
+    {
+      "id": 7047656475,
+      "title": "[Critical] Unauthenticated admin takeover via zero-quorum governance proposal + full vault drain",
+      "html_url": "https://github.com/Stellabill/stellabill-contracts/issues/1263",
+      "repository": "Stellabill/stellabill-contracts",
+      "created_at": "2026-12-16T08:46:39Z",
+      "updated_at": "2026-12-22T00:18:47Z",
+      "payoutMentionUSD": 20000,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [],
+      "score": 59,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hello Stellabill team, **Private routes attempted first and failed:** GitHub Private Vulnerability Reporting is disabled on this repo (checked 2026-12-16), and the fallback email in SECURITY.md, security@stellabill.io, bounced on 2026-12-16 because the domain stellabill.io does n"
+    },
+    {
       "id": 6959572196,
       "title": "[bounty] port-irregular-twap",
       "html_url": "https://github.com/bad-antics/lateralus-lang/issues/1833",
@@ -718,23 +766,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### Component Other ### Problem or motivation Hi! Is the recurring $25 Python port bounty still funded and available? I'd like to propose a freight-elevator optimization program, including a Python reference implementation, a Lateralus port, deterministic tests and a performance "
-    },
-    {
-      "id": 7152868578,
-      "title": "[API Integration Bounty] AUREN Risk Alert — scheduled /risk monitor, Discord alert on change only ($25 USDC)",
-      "html_url": "https://github.com/Ayush441-python/AUREN/issues/658",
-      "repository": "Ayush441-python/AUREN",
-      "created_at": "2026-12-21T09:38:49Z",
-      "updated_at": "2026-12-21T10:05:01Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "External, zero-dependency Python 3 integration that consumes the live AUREN production API (`POST https://auren-api-8yrq.onrender.com/risk`) on a schedule and alerts **only when risk materially changes**. **Repo:** https://github.com/5himq/auren-risk-alert What it does: 1. Scores"
     },
     {
       "id": 6685161222,
@@ -797,21 +828,38 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/json-schema-dynamicref-engine/issues/2 ### 漏洞描述 / Description [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` branches (json-schema-dynamicref-engine) > **Automated CI C"
     },
     {
-      "id": 7158257392,
-      "title": "[API Integration Bounty] External AUREN risk dashboard CLI + HTML report (live /risk calls, 4 portfolios)",
-      "html_url": "https://github.com/Ayush441-python/AUREN/issues/662",
-      "repository": "Ayush441-python/AUREN",
-      "created_at": "2026-12-21T14:15:47Z",
-      "updated_at": "2026-12-21T14:36:43Z",
-      "payoutMentionUSD": 15,
+      "id": 6269038368,
+      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
+      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
+      "repository": "ilhamraduanbis-source/toyol-digital",
+      "created_at": "2026-11-08T08:15:43Z",
+      "updated_at": "2026-12-22T01:43:29Z",
+      "payoutMentionUSD": 1000,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 2,
       "labels": [],
-      "score": 58,
+      "score": 57,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
+    },
+    {
+      "id": 7089577069,
+      "title": "[bounty] lagrange_interpolate returns 0 instead of 3 halfway between two finite samples",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/2285",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-17T22:25:18Z",
+      "updated_at": "2026-12-21T23:23:57Z",
+      "payoutMentionUSD": 10,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [],
+      "score": 57,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Summary Standalone zero-dependency Python 3 client that calls the live production **POST https://auren-api-8yrq.onrender.com/risk** for four portfolios, prints a ranked risk table, and writes a static HTML report. MIT licensed, no wallet connect, no private keys, no backend. "
+      "excerpt": "Scaling the horizontal axis changes the midpoint of a straight line. The result is outside the range of both samples, with no exception or warning. Lateralus 3.2.0, commit `a55390c778be865a97b4e400853178d763b9a854`, CPython 3.12.10 on Windows. Run from the repository root on that"
     },
     {
       "id": 7113065849,
@@ -850,23 +898,6 @@
       "excerpt": "In `stdlib/interval.ltl` at 4e64a23, two closed intervals that share only part of their range are reported as containing each other but not overlapping. This affects the Lateralus predicates, separate from the Python math engine. ### Minimal reproduction Save the following as `re"
     },
     {
-      "id": 6269038368,
-      "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
-      "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
-      "repository": "ilhamraduanbis-source/toyol-digital",
-      "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-21T19:19:27Z",
-      "payoutMentionUSD": 1000,
-      "assignees": [],
-      "commentCount": 2,
-      "labels": [],
-      "score": 57,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
-    },
-    {
       "id": 7162606883,
       "title": "[bounty] Python is_palindrome skips the case normalization in stdlib/algorithms.ltl",
       "html_url": "https://github.com/bad-antics/lateralus-lang/issues/2675",
@@ -882,42 +913,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "I'd like to claim the recurring $10 minimal bug report bounty in BOUNTIES.md with this report. AI assistance was used to compare the sources, run the Python reproduction and draft this issue. ### Reproduction Repository version 3.2.0, commit 4e64a23e272daa9561bd90360a51c0aef60d30"
-    },
-    {
-      "id": 7162460156,
-      "title": "[bounty] stdlib/units.ltl gives liter and litre different factors for the same symbol L",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/2673",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-21T17:31:04Z",
-      "updated_at": "2026-12-21T17:50:06Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bug"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Lateralus version Source only, stdlib/units.ltl blob 16f1b8998be4f9eaaa260ec85280eaa857db2fe4 (compiler not run) ### Python version Python 3 (source check) ### Operating System Linux ### Component Standard Library ### Bug description In `stdlib/units.ltl`, `baseUnits` assigns"
-    },
-    {
-      "id": 7162245881,
-      "title": "[bounty] Math registry’s derivative rejects its own sin, cos, exp, log and sqrt functions",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/2671",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-21T17:20:15Z",
-      "updated_at": "2026-12-21T17:31:20Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Bug description The Python math registry exposes both `derivative` and `sin`. Each works independently, but composing them fails even at zero. The same failure affects `cos`, `exp`, `log` and `sqrt` at ordinary points in their domains. ### Environment Lateralus 3.2.0 ([source"
     },
     {
       "id": 6593660372,
