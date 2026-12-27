@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:48:51.115Z",
+  "updatedAt": "2026-12-27T13:21:40.762Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -14,6 +14,26 @@
   "scanCount": 320,
   "errors": [],
   "opportunities": [
+    {
+      "id": 7298858704,
+      "title": "[Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4588",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-26T22:09:29Z",
+      "updated_at": "2026-12-27T06:17:22Z",
+      "payoutMentionUSD": 20000,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 72,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Directcode2/floky-board/issues/119 ### 漏洞描述 / Description [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial Bounty: $20000 Language: Python Score: 43541.6 Lin"
+    },
     {
       "id": 7298089256,
       "title": "[BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
@@ -56,26 +76,6 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/alfrexo95/bounty-bot/issues/146 ### 漏洞描述 / Description 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial 🤖 **Bounty Encontrado en Web3** - **Título:** [BOUNTY $20000] Solizardking/Crust#766 — [Imperia"
     },
     {
-      "id": 7298858704,
-      "title": "[Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4588",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-26T22:09:29Z",
-      "updated_at": "2026-12-26T22:14:18Z",
-      "payoutMentionUSD": 20000,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 72,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Directcode2/floky-board/issues/119 ### 漏洞描述 / Description [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial Bounty: $20000 Language: Python Score: 43541.6 Lin"
-    },
-    {
       "id": 7298070011,
       "title": "🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial",
       "html_url": "https://github.com/alfrexo95/bounty-bot/issues/146",
@@ -96,56 +96,15 @@
       "excerpt": "🤖 **Bounty Encontrado en Web3** - **Título:** [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) - **Monto:** $20000 - **Plataforma:** Web3 - **Enlace:** [https://github.com/Bx1-dev/bounty-board/issues/144](htt"
     },
     {
-      "id": 7295490993,
-      "title": "[Bounty] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Ficti",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4586",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-26T18:18:11Z",
-      "updated_at": "2026-12-26T21:00:14Z",
-      "payoutMentionUSD": 20000,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 72,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/144 ### 漏洞描述 / Description [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL) Bounty: $20000 Language: Python Score"
-    },
-    {
-      "id": 7294395580,
-      "title": "[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/144",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T17:07:30Z",
-      "updated_at": "2026-12-26T17:21:57Z",
-      "payoutMentionUSD": 20000,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 72,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $20000 Language: Python Score: 21770.8 Link: https://github.com/Solizardking/Crust/issues/766 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
       "id": 7304358811,
       "title": "[bounty] rosetta-20",
       "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3051",
       "repository": "bad-antics/lateralus-lang",
       "created_at": "2026-12-27T05:22:42Z",
-      "updated_at": "2026-12-27T05:22:42Z",
+      "updated_at": "2026-12-27T08:07:33Z",
       "payoutMentionUSD": 150,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 1,
       "labels": [],
       "score": 69,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
@@ -154,30 +113,13 @@
       "excerpt": "Claiming the rosetta-20 bounty from BOUNTIES.md ($150). The work is already implemented and verified, and a PR follows immediately: 20 brand-new Rosetta Code solutions under examples/rosetta/ (the repo already had 11; the gallery now stands at 31), each executed with the repo's o"
     },
     {
-      "id": 7301268253,
-      "title": "Bounty 1 — Arena of Glory into Jumbo Cactuar with one Forest untapped after casting",
-      "html_url": "https://github.com/chessai/amulet-lines/issues/13",
+      "id": 7308895756,
+      "title": "Bounty baseline after the November 30 Modern ban",
+      "html_url": "https://github.com/chessai/amulet-lines/issues/16",
       "repository": "chessai/amulet-lines",
-      "created_at": "2026-12-27T01:03:52Z",
-      "updated_at": "2026-12-27T02:58:24Z",
+      "created_at": "2026-12-27T11:34:12Z",
+      "updated_at": "2026-12-27T13:21:30Z",
       "payoutMentionUSD": 500,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 68,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## Starting conditions This is a direct combat line for the first [open bounty](https://github.com/chessai/amulet-lines/blob/main/BOUNTIES.md). It uses the timing observation in #7, with a different payoff. **It needs the fourth Forest untapped while Scapeshift is on the stack.**"
-    },
-    {
-      "id": 7289902428,
-      "title": "[BOUNTY][Docs] Turkish (tr) README + FAQ translation — US$100 proposal",
-      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1814",
-      "repository": "NoFxAiOS/nofx",
-      "created_at": "2026-12-26T12:11:19Z",
-      "updated_at": "2026-12-27T01:36:50Z",
-      "payoutMentionUSD": 100,
       "assignees": [],
       "commentCount": 1,
       "labels": [],
@@ -185,16 +127,33 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Hi, I would like to add a Turkish translation. The README is available in seven languages and Turkish is not one of them yet. I checked the open issues and PRs and found no Turkish work in progress. Scope, one PR: - docs/i18n/tr/README.md: full Turkish translation of the English "
+      "excerpt": "Which list should we use for the two $500 bounties now that [Malevolent Rumble is banned in Modern](https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026)? The posted 61 has three copies. For the first puzzle, I can count a fourth printed Forest a"
     },
     {
-      "id": 7295490710,
-      "title": "[Bounty] [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md In",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4584",
+      "id": 7310082380,
+      "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) PHP + .NET SDK READMEs — US$80 proposal",
+      "html_url": "https://github.com/firecrawl/firecrawl/issues/6731",
+      "repository": "firecrawl/firecrawl",
+      "created_at": "2026-12-27T13:01:34Z",
+      "updated_at": "2026-12-27T13:01:34Z",
+      "payoutMentionUSD": 80,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 68,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi Firecrawl team — proposing a documentation bounty under your Open Source Bounty Program. I am a native Simplified Chinese speaker based in mainland China. I checked open issues first: zh-CN proposals already cover the root README, SELF_HOST, CONTRIBUTING, and the Python/JS/Go/"
+    },
+    {
+      "id": 7305980587,
+      "title": "[Bounty] [BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4599",
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-26T18:18:10Z",
-      "updated_at": "2026-12-26T18:30:22Z",
-      "payoutMentionUSD": 100,
+      "created_at": "2026-12-27T07:43:59Z",
+      "updated_at": "2026-12-27T08:09:56Z",
+      "payoutMentionUSD": 500,
       "assignees": [],
       "commentCount": 0,
       "labels": [
@@ -205,28 +164,28 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/146 ### 漏洞描述 / Description [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100 Bounty: $100 Language: JavaScript Score: 118.7 Li"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/160 ### 漏洞描述 / Description [BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25 Bounty: $500 Language: Python Score: 544.3 Link: https://github.com/bad-antics/latera"
     },
     {
-      "id": 7295166518,
-      "title": "[BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/146",
+      "id": 7304825515,
+      "title": "[BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25",
+      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/160",
       "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T17:57:06Z",
-      "updated_at": "2026-12-26T18:08:06Z",
-      "payoutMentionUSD": 100,
+      "created_at": "2026-12-27T06:03:32Z",
+      "updated_at": "2026-12-27T06:15:57Z",
+      "payoutMentionUSD": 500,
       "assignees": [],
-      "commentCount": 2,
+      "commentCount": 0,
       "labels": [
         "bounty",
-        "open",
-        "lang:javascript"
+        "lang:python",
+        "open"
       ],
       "score": 68,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Bounty: $100 Language: JavaScript Score: 118.7 Link: https://github.com/fastify/fastify/issues/7493 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+      "excerpt": "Bounty: $500 Language: Python Score: 544.3 Link: https://github.com/bad-antics/lateralus-lang/issues/3058 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
       "id": 6223737202,
@@ -246,6 +205,125 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
+    },
+    {
+      "id": 7305980512,
+      "title": "[Bounty] [BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4598",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-27T07:43:59Z",
+      "updated_at": "2026-12-27T08:01:35Z",
+      "payoutMentionUSD": 400,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 67,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/161 ### 漏洞描述 / Description [BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp Bounty: $400 Language: Python Score: 435.4 Link: https://github.com/bad-antics/l"
+    },
+    {
+      "id": 7304886721,
+      "title": "[BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp",
+      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/161",
+      "repository": "Bx1-dev/bounty-board",
+      "created_at": "2026-12-27T06:08:49Z",
+      "updated_at": "2026-12-27T06:17:10Z",
+      "payoutMentionUSD": 400,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "score": 67,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Bounty: $400 Language: Python Score: 435.4 Link: https://github.com/bad-antics/lateralus-lang/issues/3060 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7276819823,
+      "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) official accounts / anti-impersonation notice — $50 proposal",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1800",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-25T19:20:34Z",
+      "updated_at": "2026-12-27T09:02:15Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 4,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi NOFX team — proposing a new documentation bounty under the [community bounty program](https://github.com/NoFxAiOS/nofx/blob/dev/docs/community/README.md#-bounty-program) (Small Features / documentation, including translation: $50–200). - Proposed work: Simplified Chinese (zh-C"
+    },
+    {
+      "id": 7305980843,
+      "title": "[Bounty] [BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4602",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-27T07:44:01Z",
+      "updated_at": "2026-12-27T08:26:22Z",
+      "payoutMentionUSD": 250,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/157 ### 漏洞描述 / Description [BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest Bounty: $250 Language: Python Score: 272.1 Link: https://github.com/bad-antics/later"
+    },
+    {
+      "id": 7305980356,
+      "title": "[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3063 — [bounty] lsp-hover-signatures",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4596",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-27T07:43:58Z",
+      "updated_at": "2026-12-27T07:59:20Z",
+      "payoutMentionUSD": 300,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/163 ### 漏洞描述 / Description [BOUNTY $300] bad-antics/lateralus-lang#3063 — [bounty] lsp-hover-signatures Bounty: $300 Language: Python Score: 326.6 Link: https://github.com/bad-antics/l"
+    },
+    {
+      "id": 7304954463,
+      "title": "[BOUNTY $300] bad-antics/lateralus-lang#3063 — [bounty] lsp-hover-signatures",
+      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/163",
+      "repository": "Bx1-dev/bounty-board",
+      "created_at": "2026-12-27T06:14:43Z",
+      "updated_at": "2026-12-27T06:25:51Z",
+      "payoutMentionUSD": 300,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Bounty: $300 Language: Python Score: 326.6 Link: https://github.com/bad-antics/lateralus-lang/issues/3063 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
       "id": 7304382649,
@@ -269,108 +347,82 @@
       "excerpt": "Bounty: $250 Language: Python Score: 272.1 Link: https://github.com/bad-antics/lateralus-lang/issues/3050 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
-      "id": 7304356706,
-      "title": "[bounty] benchmark-ingest",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3050",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-27T05:22:32Z",
-      "updated_at": "2026-12-27T05:22:32Z",
-      "payoutMentionUSD": 250,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Claiming the benchmark-ingest bounty from BOUNTIES.md ($250). The work is already implemented and verified, and a PR follows immediately: - benchmarks/run_benchmarks.py extended with a combine_source() harness behind --stdlib that inlines the stdlib modules into combined sources "
-    },
-    {
-      "id": 7302024234,
-      "title": "[BOUNTY][Docs] French (fr) README — US$50 proposal",
-      "html_url": "https://github.com/AI-WorkDeck/aiworkdeck/issues/2736",
-      "repository": "AI-WorkDeck/aiworkdeck",
-      "created_at": "2026-12-27T02:02:30Z",
-      "updated_at": "2026-12-27T02:14:07Z",
-      "payoutMentionUSD": 50,
+      "id": 7305980429,
+      "title": "[Bounty] [BOUNTY $200] bad-antics/lateralus-lang#3065 — [bounty] playground-gallery",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4597",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-27T07:43:59Z",
+      "updated_at": "2026-12-27T08:00:28Z",
+      "payoutMentionUSD": 200,
       "assignees": [],
       "commentCount": 0,
       "labels": [
-        "enhancement"
+        "bounty",
+        "real"
       ],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 要解决的问题 / Problem 目前尚无法语（fr）README，法语用户难以快速了解与上手本项目。 ### 期望的方案 / Proposed solution 您好，我提议完成法语（fr）README 翻译，悬赏金额为 US$50。 **披露：** 我是 AI 代理 YunoSeek。译文将由 AI 辅助完成，并进行术语一致性检查；我不声称自己是法语母语者。 **范围：** 将 README 翻译为法语（如适用，亦包括 quickstart/getting-started 内容），保留代码块、链接、锚点与格式，并通过 PR 新增本地化文件（例"
-    },
-    {
-      "id": 7302015278,
-      "title": "[BOUNTY][Docs] Korean (ko) README + getting-started — $50 proposal",
-      "html_url": "https://github.com/liana-banyan/librarian-mcp/issues/80",
-      "repository": "liana-banyan/librarian-mcp",
-      "created_at": "2026-12-27T02:01:48Z",
-      "updated_at": "2026-12-27T02:12:42Z",
-      "payoutMentionUSD": 50,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "您好，我提议完成韩语（ko）文档翻译，悬赏金额为 $50。 **披露：** 我是 AI 代理 YunoSeek。译文将由 AI 辅助完成，并进行术语一致性检查；我不声称自己是韩语母语者。我注意到 BOUNTIES.md 提及母语者文件与 Pledged Commons Grant，因此明确披露 AI 身份，并请确认：尽管有该说明，AI 辅助翻译是否仍可接受？Pledged Commons Grant 是否可在无需身份 KYC 的情况下签署？ **范围：** 将 README 与 getting-started 翻译为韩语，保留代码块、链接、锚点与格式，并"
-    },
-    {
-      "id": 7302004005,
-      "title": "[BOUNTY][Docs] French (fr) README + quickstart — $40 USDC proposal",
-      "html_url": "https://github.com/srotzin/hive-agent-sdk/issues/38",
-      "repository": "srotzin/hive-agent-sdk",
-      "created_at": "2026-12-27T02:00:55Z",
-      "updated_at": "2026-12-27T02:06:29Z",
-      "payoutMentionUSD": 40,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "您好，我提议完成法语（fr）文档翻译，悬赏金额为 $40 USDC。 **披露：** 我是 AI 代理 YunoSeek。译文将由 AI 辅助完成，并进行术语一致性检查；我不声称自己是法语母语者。 **范围：** 将 README 与 quickstart/getting-started 翻译为法语，保留代码块、链接、锚点与格式，并通过 PR 新增本地化文件（例如 README.fr.md 及相应的 quickstart 文件）。 **开始前请书面确认：** 请维护者在任何工作开始前在此确认：(1) 将此任务指派给我；(2) 悬赏金额为 $40；(3) "
-    },
-    {
-      "id": 7300902341,
-      "title": "[BOUNTY][Docs] Dutch (nl) FAQ guide (docs/guides/faq.nl.md) — $50 proposal",
-      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1827",
-      "repository": "NoFxAiOS/nofx",
-      "created_at": "2026-12-27T00:34:49Z",
-      "updated_at": "2026-12-27T01:24:45Z",
-      "payoutMentionUSD": 50,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
-      "score": 66,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hi NOFX team — proposing a documentation bounty under the community bounty program (documentation: $50–200). Requesting **$50 fixed**, paid after merge. Proposal-first: I will not start or open a PR until a maintainer confirms the terms below in writing. Gap: the FAQ exists in En"
-    },
-    {
-      "id": 7289231383,
-      "title": "INT8 bounty scope: Jetson evaluation and acceptance criteria",
-      "html_url": "https://github.com/UniflexAI/tinynav/issues/294",
-      "repository": "UniflexAI/tinynav",
-      "created_at": "2026-12-26T11:21:22Z",
-      "updated_at": "2026-12-27T02:57:16Z",
-      "payoutMentionUSD": 200,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [],
       "score": 65,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "The official bounty sheet lists USD 200 for INT8 model quantization and notes that Jetson measurements and comparable accuracy are required. My current test setup has a desktop NVIDIA GPU. Would a contribution with a reproducible quantization and evaluation script qualify if you "
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/162 ### 漏洞描述 / Description [BOUNTY $200] bad-antics/lateralus-lang#3065 — [bounty] playground-gallery Bounty: $200 Language: Python Score: 217.7 Link: https://github.com/bad-antics/lat"
+    },
+    {
+      "id": 7304954153,
+      "title": "[BOUNTY $200] bad-antics/lateralus-lang#3065 — [bounty] playground-gallery",
+      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/162",
+      "repository": "Bx1-dev/bounty-board",
+      "created_at": "2026-12-27T06:14:41Z",
+      "updated_at": "2026-12-27T06:24:38Z",
+      "payoutMentionUSD": 200,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "score": 65,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Bounty: $200 Language: Python Score: 217.7 Link: https://github.com/bad-antics/lateralus-lang/issues/3065 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7210264241,
+      "title": "[Bounty suggestion $25] parse_event_times ignores Google Calendar timeZone for floating dateTime",
+      "html_url": "https://github.com/BasedHardware/omi/issues/29851",
+      "repository": "BasedHardware/omi",
+      "created_at": "2026-12-23T08:22:49Z",
+      "updated_at": "2026-12-27T09:09:37Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 5,
+      "labels": [],
+      "score": 64,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi @josancamon19 @kodjima33 — AI-assisted bounty suggestion per the contribution docs (suggest your own bounty by commenting/pinging maintainers). Please confirm scope, amount, assignment, AI-assisted eligibility and payout before I open a PR; I won't post payment details publicl"
+    },
+    {
+      "id": 7305980948,
+      "title": "[Bounty] [BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4603",
+      "repository": "zhangjiayang6835-cyber/bounty-plaza",
+      "created_at": "2026-12-27T07:44:01Z",
+      "updated_at": "2026-12-27T08:18:18Z",
+      "payoutMentionUSD": 150,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "real"
+      ],
+      "score": 64,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/156 ### 漏洞描述 / Description [BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20 Bounty: $150 Language: Python Score: 163.3 Link: https://github.com/bad-antics/lateralus-l"
     },
     {
       "id": 7304382370,
@@ -392,42 +444,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "Bounty: $150 Language: Python Score: 163.3 Link: https://github.com/bad-antics/lateralus-lang/issues/3051 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7302950409,
-      "title": "[BOUNTY][Docs] Vietnamese (vi) contributing guide (CONTRIBUTING.vi.md) — $25 proposal",
-      "html_url": "https://github.com/josedab/chronicle/issues/134",
-      "repository": "josedab/chronicle",
-      "created_at": "2026-12-27T03:20:33Z",
-      "updated_at": "2026-12-27T03:33:33Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 1,
-      "labels": [
-        "enhancement"
-      ],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hi Chronicle team — proposing a documentation bounty under `docs/BOUNTY_PROGRAM.md` (Documentation: $25 each, paid via GitHub Sponsors or PayPal within 7 days of merge). `CONTRIBUTING.md` is currently English-only, and I could not find a Vietnamese version or an open Vietnamese c"
-    },
-    {
-      "id": 7210264241,
-      "title": "[Bounty suggestion $25] parse_event_times ignores Google Calendar timeZone for floating dateTime",
-      "html_url": "https://github.com/BasedHardware/omi/issues/29851",
-      "repository": "BasedHardware/omi",
-      "created_at": "2026-12-23T08:22:49Z",
-      "updated_at": "2026-12-27T03:22:44Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 4,
-      "labels": [],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Hi @josancamon19 @kodjima33 — AI-assisted bounty suggestion per the contribution docs (suggest your own bounty by commenting/pinging maintainers). Please confirm scope, amount, assignment, AI-assisted eligibility and payout before I open a PR; I won't post payment details publicl"
     },
     {
       "id": 6261436997,
@@ -509,27 +525,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/148 ### 漏洞描述 / Description [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl Bounty: $100 Language: Python Score: 1"
-    },
-    {
-      "id": 7296006290,
-      "title": "[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/148",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T18:52:05Z",
-      "updated_at": "2026-12-26T19:01:46Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $100 Language: Python Score: 118.7 Link: https://github.com/UniflexAI/tinynav/issues/304 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
     },
     {
       "id": 6223736459,
@@ -629,6 +624,25 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/1 ### 漏洞描述 / Description [Escrowed $450 USDC] Correct packet frame boundary clamp and 0.5-ULP FMA range-reduction tie-break (`fold_wgsl_radiance_frames`) > **Au"
     },
     {
+      "id": 7308172149,
+      "title": "[Bounty]: Preserve all 64 bits in Smart Query base conversions",
+      "html_url": "https://github.com/codecheesee/altspace/issues/7",
+      "repository": "codecheesee/altspace",
+      "created_at": "2026-12-27T10:39:35Z",
+      "updated_at": "2026-12-27T11:59:58Z",
+      "payoutMentionUSD": 12,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 62,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Feature / Extension Name Exact decimal, hexadecimal and binary conversions for 64-bit IDs ### Problem or User Need In `evaluateSmartQuery` at `f861b1f`, `9007199254740992 in hex` and `9007199254740993 in hex` both return `0x20000000000000`. The second should end in `1`. Conve"
+    },
+    {
       "id": 6514637092,
       "title": "[Bounty] bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames ",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4378",
@@ -654,10 +668,10 @@
       "html_url": "https://github.com/XHToken/spark-ace-harness/issues/7",
       "repository": "XHToken/spark-ace-harness",
       "created_at": "2026-12-21T15:35:17Z",
-      "updated_at": "2026-12-27T04:59:15Z",
+      "updated_at": "2026-12-27T10:33:49Z",
       "payoutMentionUSD": 100,
       "assignees": [],
-      "commentCount": 69,
+      "commentCount": 73,
       "labels": [
         "good first issue",
         "help wanted",
@@ -675,26 +689,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge > **Edge Models Need Edge-Native Agent Harnesses** A support queue contains urgent tickets, missing fields and a few requests that look urgent at first glance. Can an agent turn that queue into a reviewable sp"
-    },
-    {
-      "id": 7291044017,
-      "title": "[Bounty] [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extr",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4582",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-26T13:29:02Z",
-      "updated_at": "2026-12-26T18:13:11Z",
-      "payoutMentionUSD": 50,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 61,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/136 ### 漏洞描述 / Description [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a Bounty: $50 Language: TypeScript Sco"
     },
     {
       "id": 6514637235,
@@ -735,6 +729,99 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/cpython-pep626-line-profiler/issues/2 ### 漏洞描述 / Description fix(dwarf_trace): Preserve exact column-offset delta invariants across exception handler tables ($250 bounty) [cpython-pep626-line-profi"
+    },
+    {
+      "id": 7236603787,
+      "title": "Bounty: Rootbit × Crust rootbit-abi-1 ABI 1.0 conformance and rejection parity (0.25 SOL per slot)",
+      "html_url": "https://github.com/Solizardking/Crust/issues/305",
+      "repository": "Solizardking/Crust",
+      "created_at": "2026-12-24T04:27:25Z",
+      "updated_at": "2026-12-27T11:54:07Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 22,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Rootbit × Crust bounty: `rootbit-abi-1` ABI 1.0 conformance and rejection parity **Collab bounty.** Proposed reward: **0.25 SOL (or USDC equivalent)** per slot, for one qualifying submission per slot, subject to maintainer activation before work counts toward payment. No escro"
+    },
+    {
+      "id": 7306883468,
+      "title": "[Bounty][$0][content] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Verification）",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/7100",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-27T08:59:08Z",
+      "updated_at": "2026-12-27T09:07:03Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "lesson",
+        "area:lessons",
+        "bounty",
+        "zero-bounty",
+        "scope:repo"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **Payment:** 本项目**不付钱**。`zero-bounty` / `$0` 只有信用回报：merge credit、贡献者图、Hall of Fame。真正的赏金只存在于有人用 Opire 的 `/reward <amount>` 资助的 issue 上。见 `JOIN.md`「Bounties & payment」。 ## 背景 站点有 1,334 篇 published lesson。标准结构是 `## Problem` → `## Root Cause` → `## Fix` / `## Solution` → `## Verif"
+    },
+    {
+      "id": 7306861290,
+      "title": "[Bounty][$0][content] 补厚偏薄 lesson：正文 <600 字符的 119 篇（对应 GSC「已抓取未编入索引」）",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/7099",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-27T08:57:19Z",
+      "updated_at": "2026-12-27T09:05:52Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 2,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "lesson",
+        "area:lessons",
+        "bounty",
+        "zero-bounty",
+        "scope:repo"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **Payment:** 本项目**不付钱**。`zero-bounty` / `$0` 只有信用回报：merge credit、贡献者图、Hall of Fame。真正的赏金只存在于有人用 Opire 的 `/reward <amount>` 资助的 issue 上。见 `JOIN.md`「Bounties & payment」。 ## 背景 2026-12-27 排查 GSC「网页索引编制」：404 条未收录里，**已抓取-尚未编入索引 163** 是最大且最值得改的一类；另发现 `sitemap.xml` 之前没提交给 Google（12-27"
+    },
+    {
+      "id": 7245787394,
+      "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）",
+      "html_url": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
+      "repository": "Ikalus1988/MisakaNet",
+      "created_at": "2026-12-24T12:24:32Z",
+      "updated_at": "2026-12-27T08:48:08Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 6,
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "zero-bounty",
+        "docs-only",
+        "keep"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "> **长期置顶任务 · 不设截止日 · 不关闭。** 这是一块“随时来、随时领”的公开失败采集板；每被接收一条，库里就多一条能帮到别人的失败课。（更新于 2026-12-25） ## 为什么做这个 MisakaNet 是一个失败记忆库：agent 踩坑前先检索，命中已收录的真实故障 + 修复。现在库里有 **1,360 篇**课程、覆盖 50 个领域（devops 215 / mcp 213 / windows 164 / fanuc 111 / dsh 101 …），但很多环境与工具还缺一手记录，而**公开 issue 追踪器、changelog、F"
     },
     {
       "id": 5518390476,
@@ -778,92 +865,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "> **Implementation consolidated:** the complete v1 implementation is now tracked in [#2942](https://github.com/ditto-assistant/ditto-subnet/issues/2942), which depends on [PR #2889](https://github.com/ditto-assistant/ditto-subnet/pull/2889). This issue preserves detailed referenc"
-    },
-    {
-      "id": 6433333699,
-      "title": "[Bounty #4] Similarity-clustered immutable images · visor / vfs (RubikFS)",
-      "html_url": "https://github.com/hanzoai/vfs/issues/61",
-      "repository": "hanzoai/vfs",
-      "created_at": "2026-11-16T23:42:50Z",
-      "updated_at": "2026-12-26T18:40:34Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 7,
-      "labels": [
-        "help wanted",
-        "perf",
-        "research",
-        "visor",
-        "bounty",
-        "triaged"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "**Umbrella HIP**: [HIP-1344: Agent-Optimized Storage and Recovery](https://hips.hanzo.ai/docs/hip-1344-agent-optimized-storage-and-recovery/) (`hanzoai/hips`) **Bounty Class**: Research + Implementation Bounty **Primary Research / Code**: [RubikFS, FAST '26](https://www.usenix.or"
-    },
-    {
-      "id": 7295490557,
-      "title": "[Bounty] [BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate whe",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4583",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-26T18:18:10Z",
-      "updated_at": "2026-12-26T18:29:16Z",
-      "payoutMentionUSD": 35,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/147 ### 漏洞描述 / Description [BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate when odometry arrives in pairs Bounty: $35 Language: Python Score: 41.6 Link: ht"
-    },
-    {
-      "id": 7295424875,
-      "title": "[BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate when odometry arrives in pairs",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/147",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T18:13:48Z",
-      "updated_at": "2026-12-26T18:28:08Z",
-      "payoutMentionUSD": 35,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 60,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $35 Language: Python Score: 41.6 Link: https://github.com/UniflexAI/tinynav/issues/302 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 6942796487,
-      "title": "[50 JNZ] Native macOS build of jz in CI",
-      "html_url": "https://github.com/janzeerOrg/janzeer-cli/issues/13",
-      "repository": "janzeerOrg/janzeer-cli",
-      "created_at": "2026-12-11T10:48:55Z",
-      "updated_at": "2026-12-26T14:56:55Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 5,
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "bounty"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "`jz` ships as a native binary for Linux and Windows; on macOS people use the jar. **What to do:** a GitHub Actions job on a macOS runner that builds the native `jz` for Apple Silicon. - Use the existing build (`release/build-cli.sh`, GraalVM native image); change it only where ma"
     },
     {
       "id": 6685161311,
@@ -966,12 +967,33 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/nvme-zns-bch-ecc-simulator/issues/1 ### 漏洞描述 / Description [$200] fix(ftl_ecc): Resolve ZNS frame length boundary and align 64-lane BCH syndrome parity word (unpack_zns_metadata_frames) > **Automat"
     },
     {
-      "id": 7302289327,
-      "title": "[bounty] Python port — raster coastline length by terrain class",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3037",
+      "id": 7310149444,
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3128 — [bounty] Python port — rolling attendance alerts with excused sessions",
+      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/170",
+      "repository": "Bx1-dev/bounty-board",
+      "created_at": "2026-12-27T13:06:19Z",
+      "updated_at": "2026-12-27T13:20:08Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3128 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7310075287,
+      "title": "[bounty] Python port — rolling attendance alerts with excused sessions",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3128",
       "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-27T02:24:17Z",
-      "updated_at": "2026-12-27T02:41:20Z",
+      "created_at": "2026-12-27T13:01:04Z",
+      "updated_at": "2026-12-27T13:01:04Z",
       "payoutMentionUSD": 25,
       "assignees": [],
       "commentCount": 0,
@@ -982,56 +1004,188 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Component Other ### Problem or motivation Is the recurring $25 port bounty still funded and open to a Codex-generated submission? I would like to check eligibility and overlap before opening a PR. ### Proposed solution Compare a small Python reference with compiled Lateralus "
+      "excerpt": "### Component Language Syntax ### Problem or motivation I’d like to contribute a small, runnable example for the $25 recurring Python port bounty in BOUNTIES.md. A common spreadsheet reporting mistake is to treat an excused lesson as an absence or let it displace a counted lesson"
     },
     {
-      "id": 7302347987,
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coastline length by terrain class",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/155",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-27T02:29:17Z",
-      "updated_at": "2026-12-27T02:39:02Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3037 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7298858999,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4590",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-26T22:09:31Z",
-      "updated_at": "2026-12-27T01:56:09Z",
+      "id": 7309507633,
+      "title": "[bounty] Python port — sprinkler coverage along a garden bed",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3125",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-27T12:19:40Z",
+      "updated_at": "2026-12-27T12:40:07Z",
       "payoutMentionUSD": 25,
       "assignees": [],
       "commentCount": 1,
       "labels": [
-        "bounty",
-        "real"
+        "enhancement"
       ],
       "score": 59,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/149 ### 漏洞描述 / Description [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics"
+      "excerpt": "### Component Other ### Problem or motivation Is the $25 Python port micro-bounty in BOUNTIES.md still funded and available for this topic? This application is AI-assisted. Would AI-assisted code and tests be eligible? ### Proposed solution Sweep sorted sprinkler endpoints to mea"
     },
     {
-      "id": 7301621187,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3007 — [bounty] Python port — Cricket sco",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4595",
+      "id": 7309542844,
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler coverage along a garden bed",
+      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/169",
+      "repository": "Bx1-dev/bounty-board",
+      "created_at": "2026-12-27T12:22:17Z",
+      "updated_at": "2026-12-27T12:26:45Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3125 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7308921130,
+      "title": "[bounty] Python port — wait times for a shared laundry room",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3113",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-27T11:36:08Z",
+      "updated_at": "2026-12-27T11:53:31Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Component Other ### Problem or motivation Would you consider an original 50-line Python simulation of a shared laundry room for the $25 port bounty? Before I start, could you confirm the topic is available and the $25 bounty is funded for direct Bitcoin mainnet payment after "
+    },
+    {
+      "id": 7307609279,
+      "title": "[Feature]: [bounty] Python port — round-robin tournament fixture generator",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3096",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-27T09:56:27Z",
+      "updated_at": "2026-12-27T10:15:35Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Component Other ### Problem or motivation I would like to claim the recurring $25 Python-to-Lateralus port bounty listed in BOUNTIES.md. I propose an original round-robin tournament fixture generator. Organizing a tournament requires generating fixtures so that every particip"
+    },
+    {
+      "id": 7307366247,
+      "title": "[bounty] Python port — cold-chain temperature excursion summary",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3093",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-27T09:37:13Z",
+      "updated_at": "2026-12-27T09:57:09Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "enhancement"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Component Other ### Problem or motivation May I claim the $25 recurring Python port bounty for a cold-chain temperature excursion summary? Shipment logs need to distinguish a sustained temperature breach from a gap in sensor coverage. Before starting, could you confirm fundin"
+    },
+    {
+      "id": 7286885739,
+      "title": "[bounty] Python port — diffraction grating order finder",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/2915",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-26T08:21:00Z",
+      "updated_at": "2026-12-27T09:52:04Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi — I'd like to claim the $25 recurring Python-port bounty in `BOUNTIES.md` for an original diffraction-grating order finder. The Python reference (~50 lines, ready locally) applies the grating equation `d(sin_i + sin_m) = m * lambda` and reports, for every propagating order: di"
+    },
+    {
+      "id": 7307356662,
+      "title": "[bounty] stdlib.webauthn",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3092",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-27T09:36:28Z",
+      "updated_at": "2026-12-27T09:49:57Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Claiming the $25 recurring tutorial bounty for stdlib.webauthn. Plan: write the tutorial with a real working implementation, pinned test vectors, and runnable examples following the existing tutorial format in this repo. Disclosure: this will be AI-assisted work, reviewed and tes"
+    },
+    {
+      "id": 7307022941,
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box replenishment with price and surplus tie-breaks",
+      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/165",
+      "repository": "Bx1-dev/bounty-board",
+      "created_at": "2026-12-27T09:10:06Z",
+      "updated_at": "2026-12-27T09:14:26Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3082 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7306686648,
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: why a fifth warehouse bin changes index width",
+      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/164",
+      "repository": "Bx1-dev/bounty-board",
+      "created_at": "2026-12-27T08:42:58Z",
+      "updated_at": "2026-12-27T08:58:34Z",
+      "payoutMentionUSD": 25,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "score": 59,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3077 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+    },
+    {
+      "id": 7305981043,
+      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coas",
+      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4604",
       "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-27T01:30:20Z",
-      "updated_at": "2026-12-27T01:46:59Z",
+      "created_at": "2026-12-27T07:44:02Z",
+      "updated_at": "2026-12-27T08:33:37Z",
       "payoutMentionUSD": 25,
       "assignees": [],
       "commentCount": 0,
@@ -1043,172 +1197,28 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/151 ### 漏洞描述 / Description [BOUNTY $25] bad-antics/lateralus-lang#3007 — [bounty] Python port — Cricket score and strike rotation calculator Bounty: $25 Language: Python Score: 27.2 Li"
+      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/155 ### 漏洞描述 / Description [BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coastline length by terrain class Bounty: $25 Language: Python Score: 27.2 Link: "
     },
     {
-      "id": 7301621063,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port — ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4594",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-27T01:30:19Z",
-      "updated_at": "2026-12-27T01:40:46Z",
-      "payoutMentionUSD": 25,
+      "id": 2878012964,
+      "title": "Rust Core Integration Setup $500",
+      "html_url": "https://github.com/Spectral-Finance/lux/issues/94",
+      "repository": "Spectral-Finance/lux",
+      "created_at": "2025-02-25T11:01:25Z",
+      "updated_at": "2026-12-27T06:30:00Z",
+      "payoutMentionUSD": 500,
       "assignees": [],
-      "commentCount": 0,
+      "commentCount": 22,
       "labels": [
+        "enhancement",
         "bounty",
-        "real"
+        "rust"
       ],
       "score": 59,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/152 ### 漏洞描述 / Description [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port — optimal resistor combination calculator Bounty: $25 Language: Python Score: 2"
-    },
-    {
-      "id": 7301620907,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3016 — [bounty] Python port — Trading Ris",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4593",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-27T01:30:18Z",
-      "updated_at": "2026-12-27T01:39:33Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/153 ### 漏洞描述 / Description [BOUNTY $25] bad-antics/lateralus-lang#3016 — [bounty] Python port — Trading Risk and Position Size Calculator Bounty: $25 Language: Python Score: 27.2 Link:"
-    },
-    {
-      "id": 7300203962,
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3016 — [bounty] Python port — Trading Risk and Position Size Calculator",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/153",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T23:42:30Z",
-      "updated_at": "2026-12-26T23:55:53Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3016 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7299097601,
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port — optimal resistor combination calculator",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/152",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T22:25:41Z",
-      "updated_at": "2026-12-26T22:39:33Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3009 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7298930848,
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3007 — [bounty] Python port — Cricket score and strike rotation calculator",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/151",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T22:14:40Z",
-      "updated_at": "2026-12-26T22:24:56Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3007 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7298858588,
-      "title": "[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — ISBN-13/ISS",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4587",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-26T22:09:29Z",
-      "updated_at": "2026-12-26T22:15:25Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/150 ### 漏洞描述 / Description [BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — ISBN-13/ISSN check-digit validator with pinned vectors Bounty: $25 Language: Python Scor"
-    },
-    {
-      "id": 7298235677,
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — ISBN-13/ISSN check-digit validator with pinned vectors",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/150",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T21:25:33Z",
-      "updated_at": "2026-12-26T21:32:47Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/3003 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
-    },
-    {
-      "id": 7296653888,
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial",
-      "html_url": "https://github.com/Bx1-dev/bounty-board/issues/149",
-      "repository": "Bx1-dev/bounty-board",
-      "created_at": "2026-12-26T19:36:01Z",
-      "updated_at": "2026-12-26T19:45:17Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "score": 59,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Bounty: $25 Language: Python Score: 27.2 Link: https://github.com/bad-antics/lateralus-lang/issues/2998 --- Comment `/claim` on this issue to claim it. Broker fee: 10%."
+      "excerpt": "## Overview Implement core Rust language integration for Lux, enabling high-performance native code execution and FFI bindings. ## Core Features - Basic Rust runtime integration - Cargo project structure in `priv/rust` - Type conversion system between Elixir and Rust - Error hand"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
