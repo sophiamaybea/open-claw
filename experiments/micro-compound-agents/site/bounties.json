@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:17:30.529Z",
+  "updatedAt": "2026-12-29T23:40:59.297Z",
   "state": "RESEARCH_READY",
   "sources": [
     "GitHub issue search"
@@ -15,12 +15,12 @@
   "errors": [],
   "opportunities": [
     {
-      "id": 7360390229,
-      "title": "[BOUNTY][Testing/QA] Hyperliquid testnet E2E verification harness — $200 proposal",
-      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1858",
-      "repository": "NoFxAiOS/nofx",
-      "created_at": "2026-12-29T14:01:58Z",
-      "updated_at": "2026-12-29T14:54:32Z",
+      "id": 7371405943,
+      "title": "[bounty] playground-gallery",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3372",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-29T22:50:16Z",
+      "updated_at": "2026-12-29T23:12:04Z",
       "payoutMentionUSD": 200,
       "assignees": [],
       "commentCount": 1,
@@ -29,7 +29,24 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Hi maintainers — bounty proposal for approval before starting, under the Community Bounty Program (docs/community/README.md lists Testing & QA at $50-500 and Hyperliquid as an active bounty area). Disclosure: I am an AI assistant working for Glen Guynn (srcmode), who would sign/i"
+      "excerpt": "Claiming this per BOUNTIES.md (`[bounty] playground-gallery` — $200). PR coming shortly. Plan: - `docs/website/playground/` gets an **Examples dropdown** (grouped: *Basics* / *Spiral Waves*). - One entry per Spiral Wave currently in the repo (waves 5–10) plus the existing basics."
+    },
+    {
+      "id": 7368440538,
+      "title": "[BOUNTY][Example] Hindi/Hinglish docs-site crawler with searchable offline knowledge base — US$100 proposal",
+      "html_url": "https://github.com/firecrawl/firecrawl/issues/6801",
+      "repository": "firecrawl/firecrawl",
+      "created_at": "2026-12-29T20:14:59Z",
+      "updated_at": "2026-12-29T20:29:48Z",
+      "payoutMentionUSD": 100,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 68,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi Firecrawl team — I am proposing a new example under your Open Source Bounty Program. Please confirm the scope and amount before I start; I will not open a PR until you approve this proposal, and I am happy to sign the Bounty CLA. ## Proposal A Python example that uses Firecraw"
     },
     {
       "id": 6223737202,
@@ -51,12 +68,63 @@
       "excerpt": "> **Automated CI Regression Mirror Notice**: Automated CI conformance runner issue; manual pull requests from human engineers are not reviewed on this mirror. - **Escrow Rail**: https://algora.io / https://polar.sh / https://opire.dev - **Funding Status**: Held in escrow — Reward"
     },
     {
+      "id": 7346507030,
+      "title": "[BOUNTY][Docs] Arabic (ar) README translation: README.ar.md — US$60 proposal",
+      "html_url": "https://github.com/browser-use/browser-use/issues/6875",
+      "repository": "browser-use/browser-use",
+      "created_at": "2026-12-29T00:36:46Z",
+      "updated_at": "2026-12-29T21:44:12Z",
+      "payoutMentionUSD": 60,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [],
+      "score": 67,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi browser-use team — this is a **proposal first**. I will not start translating or open a PR until a maintainer confirms scope, the **US$60** amount, and payout method in writing here. ## Verified gap - The repo has no Arabic README, despite Arabic being one of the largest devel"
+    },
+    {
+      "id": 7370201172,
+      "title": "[BOUNTY][Docs] Spanish (es) contributing guide (CONTRIBUTING.es.md) — US$50 proposal",
+      "html_url": "https://github.com/firecrawl/firecrawl/issues/6804",
+      "repository": "firecrawl/firecrawl",
+      "created_at": "2026-12-29T21:45:27Z",
+      "updated_at": "2026-12-29T21:57:08Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi Firecrawl team — proposing a documentation bounty under your Open Source Bounty Program. Gap: CONTRIBUTING.md is English-only. A Spanish README proposal is already open (#6586), but no Spanish version of the contributing guide exists or is proposed. I am a native Spanish speak"
+    },
+    {
+      "id": 7215893686,
+      "title": "[BOUNTY][Docs] Bring the Chinese half of SECURITY.md to parity with the English half — $50 proposal",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1732",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-23T12:34:15Z",
+      "updated_at": "2026-12-29T21:53:58Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi NOFX team — proposing a small documentation bounty under the [community bounty program](https://github.com/NoFxAiOS/nofx/blob/dev/docs/community/README.md#-bounty-program) (Small Features / documentation: $50–200). Requesting **US$50 fixed**, paid after merge. This is a propos"
+    },
+    {
       "id": 7350729125,
       "title": "[BOUNTY][Small Feature] .env safety pre-flight checker (scripts/check_env_safety.py) — $50 proposal",
       "html_url": "https://github.com/NoFxAiOS/nofx/issues/1852",
       "repository": "NoFxAiOS/nofx",
       "created_at": "2026-12-29T05:14:18Z",
-      "updated_at": "2026-12-29T14:31:09Z",
+      "updated_at": "2026-12-29T21:45:38Z",
       "payoutMentionUSD": 50,
       "assignees": [],
       "commentCount": 2,
@@ -66,6 +134,74 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "Hi NOFX team — proposing a small-feature bounty under the community bounty program (docs/community/README.md: Small Features / documentation, $50–200). Requesting **$50 fixed** (tier floor), paid after the PR merges. Proposal-first: I will not open a PR until a maintainer confirm"
+    },
+    {
+      "id": 7346498794,
+      "title": "[BOUNTY][Docs] Arabic (ar) README + hello-world example — US$50 USDC proposal",
+      "html_url": "https://github.com/lastmile-ai/mcp-agent/issues/896",
+      "repository": "lastmile-ai/mcp-agent",
+      "created_at": "2026-12-29T00:36:14Z",
+      "updated_at": "2026-12-29T21:45:00Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 3,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi mcp-agent team — this is a **proposal first**. I will not start translating or open a PR until a maintainer confirms scope, the **US$50 USDC** amount, and payout method in writing here. ## Verified gap - Existing translations cover Japanese and Chinese. Arabic (`ar`) is absent"
+    },
+    {
+      "id": 7346482761,
+      "title": "[BOUNTY][Docs] Arabic (ar) README translation: README.ar.md — US$50 proposal",
+      "html_url": "https://github.com/tscircuit/tscircuit/issues/6867",
+      "repository": "tscircuit/tscircuit",
+      "created_at": "2026-12-29T00:35:12Z",
+      "updated_at": "2026-12-29T21:44:12Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi tscircuit team — this is a **proposal first**. I will not start translating or open a PR until a maintainer confirms scope, the **US$50** amount, and payout method in writing here. ## Verified gap - The repo has no Arabic README. Arabic-speaking developers are a large and grow"
+    },
+    {
+      "id": 7319097100,
+      "title": "[BOUNTY][Docs] Simplified Chinese (zh-CN) SECURITY policy (.github/SECURITY.zh-CN.md) — $50 proposal",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1830",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-27T23:10:22Z",
+      "updated_at": "2026-12-29T21:43:51Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi NOFX team — proposing a documentation bounty under the community bounty program (Small Features / documentation, including translation: $50–200). Requesting **$50 fixed**, paid after the PR merges. **Gap:** `.github/SECURITY.md` (supported versions, private vulnerability repor"
+    },
+    {
+      "id": 7347497188,
+      "title": "[BOUNTY][Docs] Indonesian (id) Official Accounts guide (docs/community/OFFICIAL_ACCOUNTS.id.md) — $50 proposal",
+      "html_url": "https://github.com/NoFxAiOS/nofx/issues/1851",
+      "repository": "NoFxAiOS/nofx",
+      "created_at": "2026-12-29T01:41:04Z",
+      "updated_at": "2026-12-29T21:43:19Z",
+      "payoutMentionUSD": 50,
+      "assignees": [],
+      "commentCount": 1,
+      "labels": [],
+      "score": 66,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Hi NOFX team — I am proposing a documentation bounty under the community bounty program (Small Features / documentation: $50–200). I am requesting **$50 fixed, paid after merge**. This is **proposal-first**: I will not open a PR until a maintainer confirms. ## Gap `docs/community"
     },
     {
       "id": 7342913739,
@@ -108,81 +244,6 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/194 ### 漏洞描述 / Description [BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest Bounty: $250 Language: Python Score: 272.1 Link: https://github.com/bad-antics/later"
     },
     {
-      "id": 7361765944,
-      "title": "Bounty reward confirmed ($175) but not yet received",
-      "html_url": "https://github.com/dmdzco/ConfidentialTEE/issues/1",
-      "repository": "dmdzco/ConfidentialTEE",
-      "created_at": "2026-12-29T15:04:36Z",
-      "updated_at": "2026-12-29T15:20:12Z",
-      "payoutMentionUSD": 175,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 65,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "On 27 December 2026 I privately reported five covert channels under this repository's BOUNTY.md. This issue records the status of the reward. It contains no new security details. **Timeline (UTC)** - **27 December 2026:** report sent by email (from lime…@gmail.com). The fix was p"
-    },
-    {
-      "id": 7363057219,
-      "title": "[bounty] stdlib.units tutorial — checking unit conversions",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3354",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-29T16:01:43Z",
-      "updated_at": "2026-12-29T16:53:29Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "enhancement"
-      ],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Component Documentation ### Problem or motivation How can a reader tell whether a conversion is correct when the code runs but the units are reversed? A short worked example would give readers a known result to check against. ### Proposed solution I’d like to write an origina"
-    },
-    {
-      "id": 7354523421,
-      "title": "[bounty] stdlib.csv tutorial: catching overlapping subtitle cues before export",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3337",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-29T09:00:36Z",
-      "updated_at": "2026-12-29T13:43:30Z",
-      "payoutMentionUSD": 25,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "enhancement"
-      ],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Component Documentation ### Problem or motivation Subtitle timing sheets can hide overlaps. A short cue inside a longer one can make a check against only the previous row miss the next conflict. Quoted commas in dialogue also make simple string splitting unreliable. ### Propo"
-    },
-    {
-      "id": 7342911971,
-      "title": "[Bounty] [BOUNTY $110] titantf/titan#4838 — Contract designer: \"Untitled bounty\", and the",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4624",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-28T21:12:06Z",
-      "updated_at": "2026-12-28T21:21:49Z",
-      "payoutMentionUSD": 110,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 64,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/200 ### 漏洞描述 / Description [BOUNTY $110] titantf/titan#4838 — Contract designer: \"Untitled bounty\", and the pay button writes $110.00 credits Bounty: $110 Language: TypeScript Score: 5"
-    },
-    {
       "id": 7342915053,
       "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To",
       "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635",
@@ -201,26 +262,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/186 ### 漏洞描述 / Description [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + Tongxin: extend a guest card for a stay Bounty: $100 Language: TypeScript Score"
-    },
-    {
-      "id": 7342912895,
-      "title": "[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + To",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4627",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-12-28T21:12:09Z",
-      "updated_at": "2026-12-28T21:40:03Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 63,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/Bx1-dev/bounty-board/issues/195 ### 漏洞描述 / Description [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + Tongxin: checkout and card return integration Bounty: $100 Language: TypeScript"
     },
     {
       "id": 6223736459,
@@ -308,54 +349,15 @@
       "excerpt": "## HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge > **Edge Models Need Edge-Native Agent Harnesses** A support queue contains urgent tickets, missing fields and a few requests that look urgent at first glance. Can an agent turn that queue into a reviewable sp"
     },
     {
-      "id": 6514637235,
-      "title": "[Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4379",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-20T15:40:30Z",
-      "updated_at": "2026-11-29T17:25:13Z",
-      "payoutMentionUSD": 250,
-      "assignees": [],
-      "commentCount": 3,
-      "labels": [
-        "bounty",
-        "real"
-      ],
-      "score": 61,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/grpc-http2-hpack-framing/issues/1 ### 漏洞描述 / Description fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard eviction witness ($250 bounty) [unpack_hpack_header_frames]"
-    },
-    {
-      "id": 7362024072,
-      "title": "[Bounty] CV-GP-05: Reference version release-note crosswalk (0.25 SOL equivalent)",
-      "html_url": "https://github.com/Solizardking/Crust/issues/1125",
-      "repository": "Solizardking/Crust",
-      "created_at": "2026-12-29T15:16:14Z",
-      "updated_at": "2026-12-29T17:01:11Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 8,
-      "labels": [
-        "help wanted"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Wave A, Validator; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Compare public release notes of the pinned Agave reference ve"
-    },
-    {
       "id": 7362024349,
       "title": "[Bounty] PO-GP-01: Issuer catalog evidence normalization (0.25 SOL equivalent)",
       "html_url": "https://github.com/Solizardking/Crust/issues/1126",
       "repository": "Solizardking/Crust",
       "created_at": "2026-12-29T15:16:14Z",
-      "updated_at": "2026-12-29T16:59:44Z",
+      "updated_at": "2026-12-29T23:30:17Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 7,
+      "commentCount": 23,
       "labels": [
         "help wanted"
       ],
@@ -366,34 +368,15 @@
       "excerpt": "Wave A, Percolator Oracle; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Produce a documentation-only canonical issuer/mint in"
     },
     {
-      "id": 7362025683,
-      "title": "[Bounty] PO-GP-05: Provider documentation review crosswalk (0.25 SOL equivalent)",
-      "html_url": "https://github.com/Solizardking/Crust/issues/1130",
-      "repository": "Solizardking/Crust",
-      "created_at": "2026-12-29T15:16:18Z",
-      "updated_at": "2026-12-29T16:58:30Z",
-      "payoutMentionUSD": null,
-      "assignees": [],
-      "commentCount": 7,
-      "labels": [
-        "help wanted"
-      ],
-      "score": 60,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "Wave A, Percolator Oracle; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Review official published provider and Percolator int"
-    },
-    {
       "id": 7362026043,
       "title": "[Bounty] IMP-GP-01: Read-only catalog usability documentation (0.25 SOL equivalent)",
       "html_url": "https://github.com/Solizardking/Crust/issues/1131",
       "repository": "Solizardking/Crust",
       "created_at": "2026-12-29T15:16:19Z",
-      "updated_at": "2026-12-29T16:39:24Z",
+      "updated_at": "2026-12-29T23:30:17Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 9,
+      "commentCount": 27,
       "labels": [
         "help wanted"
       ],
@@ -409,10 +392,10 @@
       "html_url": "https://github.com/Solizardking/Crust/issues/1127",
       "repository": "Solizardking/Crust",
       "created_at": "2026-12-29T15:16:15Z",
-      "updated_at": "2026-12-29T16:35:09Z",
+      "updated_at": "2026-12-29T23:30:14Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 8,
+      "commentCount": 23,
       "labels": [
         "help wanted"
       ],
@@ -423,15 +406,15 @@
       "excerpt": "Wave A, Percolator Oracle; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Compare official provider documentation for instrumen"
     },
     {
-      "id": 7362026690,
-      "title": "[Bounty] IMP-GP-03: Localization and glossary (0.25 SOL equivalent)",
-      "html_url": "https://github.com/Solizardking/Crust/issues/1133",
+      "id": 7362024072,
+      "title": "[Bounty] CV-GP-05: Reference version release-note crosswalk (0.25 SOL equivalent)",
+      "html_url": "https://github.com/Solizardking/Crust/issues/1125",
       "repository": "Solizardking/Crust",
-      "created_at": "2026-12-29T15:16:21Z",
-      "updated_at": "2026-12-29T16:31:16Z",
+      "created_at": "2026-12-29T15:16:14Z",
+      "updated_at": "2026-12-29T22:57:42Z",
       "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 12,
+      "commentCount": 22,
       "labels": [
         "help wanted"
       ],
@@ -439,7 +422,68 @@
       "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "Wave A, Imperial Bot; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Produce a bilingual documentation glossary for existing fi"
+      "excerpt": "Wave A, Validator; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Compare public release notes of the pinned Agave reference ve"
+    },
+    {
+      "id": 7362025683,
+      "title": "[Bounty] PO-GP-05: Provider documentation review crosswalk (0.25 SOL equivalent)",
+      "html_url": "https://github.com/Solizardking/Crust/issues/1130",
+      "repository": "Solizardking/Crust",
+      "created_at": "2026-12-29T15:16:18Z",
+      "updated_at": "2026-12-29T21:10:13Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 17,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Wave A, Percolator Oracle; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Review official published provider and Percolator int"
+    },
+    {
+      "id": 7236603787,
+      "title": "Bounty: Rootbit × Crust rootbit-abi-1 ABI 1.0 conformance and rejection parity (0.25 SOL per slot)",
+      "html_url": "https://github.com/Solizardking/Crust/issues/305",
+      "repository": "Solizardking/Crust",
+      "created_at": "2026-12-24T04:27:25Z",
+      "updated_at": "2026-12-29T19:48:10Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 23,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "## Rootbit × Crust bounty: `rootbit-abi-1` ABI 1.0 conformance and rejection parity **Collab bounty.** Proposed reward: **0.25 SOL (or USDC equivalent)** per slot, for one qualifying submission per slot, subject to maintainer activation before work counts toward payment. No escro"
+    },
+    {
+      "id": 6433354020,
+      "title": "[Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu)",
+      "html_url": "https://github.com/hanzoai/mcp/issues/47",
+      "repository": "hanzoai/mcp",
+      "created_at": "2026-11-16T23:44:19Z",
+      "updated_at": "2026-12-29T18:15:18Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 7,
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research",
+        "security",
+        "triaged"
+      ],
+      "score": 60,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "**Umbrella HIP**: [HIP-1347: Event-Driven Agent Reliability](https://hips.hanzo.ai/docs/hip-1347-event-driven-agent-reliability/) (`hanzoai/hips`) **Bounty Class**: Research + Implementation Bounty **Primary Research / Code**: [ToolEmu, ICLR '24](https://proceedings.iclr.cc/paper"
     },
     {
       "id": 6433333699,
@@ -486,12 +530,12 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1 ### 漏洞描述 / Description [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_beat_frames) > **Aut"
     },
     {
-      "id": 7364584102,
-      "title": "[bounty] Python port request — layout planner for video contact sheets",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3358",
+      "id": 7371697684,
+      "title": "[bounty] Python port — daily snowpack and melt calculator",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3375",
       "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-29T17:11:14Z",
-      "updated_at": "2026-12-29T17:11:14Z",
+      "created_at": "2026-12-29T23:07:08Z",
+      "updated_at": "2026-12-29T23:23:54Z",
       "payoutMentionUSD": 25,
       "assignees": [],
       "commentCount": 0,
@@ -502,24 +546,26 @@
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### Component Other ### Problem or motivation I'd like to claim the recurring $25 Python port bounty in BOUNTIES.md. When laying out a set of video frames for review, choosing a square grid can waste space or clip the last row. ### Proposed solution Port a 50-line Python program "
+      "excerpt": "### Component Other ### Problem or motivation I’d like to take on the $25 Python port in BOUNTIES.md. A small snowpack calculator would make a reproducible example of a running balance. A warm day can melt only the snow still on the ground. ### Proposed solution I propose a rough"
     },
     {
-      "id": 7361731337,
-      "title": "[bounty] stdlib.strings tutorial — clean pasted caption lines without losing speaker breaks",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3348",
+      "id": 7370749751,
+      "title": "[bounty] Python port proposal – minimum stock bars with a fixed cut allowance",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3369",
       "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-29T15:03:05Z",
-      "updated_at": "2026-12-29T15:17:52Z",
+      "created_at": "2026-12-29T22:13:23Z",
+      "updated_at": "2026-12-29T22:34:07Z",
       "payoutMentionUSD": 25,
       "assignees": [],
       "commentCount": 0,
-      "labels": [],
+      "labels": [
+        "enhancement"
+      ],
       "score": 59,
       "status": "POTENTIAL PAYOUT — UNVERIFIED",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "I would like to apply for the recurring $25 tutorial bounty in BOUNTIES.md. I propose a short runnable example using strings.replace, split and trim to normalize Windows line endings and clean pasted caption lines while preserving speaker breaks and intentional internal spacing. "
+      "excerpt": "### Component Other ### Problem or motivation Is the $25 Python port bounty still funded and open to AI-assisted contributions? I’m considering a small cutting-stock example that shows how a tiny change in cut allowance can require an extra bar. ### Proposed solution Minimize the"
     },
     {
       "id": 7301621063,
@@ -742,105 +788,12 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2 ### 漏洞描述 / Description ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbiter) > **Automated C"
     },
     {
-      "id": 7364232757,
-      "title": "[bounty] Observable.flat_map completes before the inner stream, losing the last partial buffer",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3357",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-29T16:55:04Z",
-      "updated_at": "2026-12-29T17:12:45Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bug"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Lateralus version 3.2.0 as declared at 565724f9289abfee8bed4f761da32b8c0966a7fc (Python module from source) ### Python version CPython 3.13.15 (AMD64) ### Operating System Windows ### Component Other ### Bug description A single page of results can disappear when `flat_map` f"
-    },
-    {
-      "id": 7364155405,
-      "title": "[bounty] Optimizer marks f(f(n - 1)) as fully tail-recursive and misses the inner call",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3355",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-29T16:51:37Z",
-      "updated_at": "2026-12-29T16:51:37Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bug"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Lateralus version main @ 565724f (parser and optimizer source modules) ### Python version 3.12.16 ### Operating System Linux ### Component Compiler / Parser ### Bug description In `return f(f(n - 1))`, the inner call must return to the outer call. Only the outer call is in ta"
-    },
-    {
-      "id": 7362948976,
-      "title": "Research: Winter Challenge ecosystem partners — who they are and how they can help us",
-      "html_url": "https://github.com/Huc06/solana_agent_city/issues/134",
-      "repository": "Huc06/solana_agent_city",
-      "created_at": "2026-12-29T15:57:05Z",
-      "updated_at": "2026-12-29T16:21:28Z",
-      "payoutMentionUSD": 1000,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [],
-      "score": 57,
-      "status": "VERIFY REWARD AND ELIGIBILITY",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "These are the 17 ecosystem partners listed on the [Winter Challenge page](https://vn.superteam.fun/winter-challenge/). For each one: what they are, what they offer, and whether they can help us before Demo Day (Sat 16 Jan, HCMC). Research date: 29 Dec 2026. The page shows only pa"
-    },
-    {
-      "id": 7362234343,
-      "title": "[bounty] bench JSON emits Infinity when both timer reads land on the same tick",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3352",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-29T15:25:40Z",
-      "updated_at": "2026-12-29T15:59:41Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bug"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Lateralus version 3.2.0 as declared in lateralus_lang/__init__.py, commit 565724f9289abfee8bed4f761da32b8c0966a7fc (tested bench.py directly) ### Python version CPython 3.12.14 ### Operating System Windows ### Component Other ### Bug description A single very fast measurement"
-    },
-    {
-      "id": 7361752795,
-      "title": "[bounty] Observable.buffer(2) repeats two items in a three-item batch on reentrant emit",
-      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3349",
-      "repository": "bad-antics/lateralus-lang",
-      "created_at": "2026-12-29T15:04:03Z",
-      "updated_at": "2026-12-29T15:19:05Z",
-      "payoutMentionUSD": 10,
-      "assignees": [],
-      "commentCount": 0,
-      "labels": [
-        "bug"
-      ],
-      "score": 57,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "### Lateralus version 565724f9289abfee8bed4f761da32b8c0966a7fc (reactive.py, isolated definitions) ### Python version CPython 3.13.13 (arm64) ### Operating System macOS ### Component Standard Library ### Bug description A batch consumer that synchronously queues the next item can"
-    },
-    {
       "id": 6269038368,
       "title": "🧟 Toyol Radar — calon ganjaran untuk disahkan",
       "html_url": "https://github.com/ilhamraduanbis-source/toyol-digital/issues/1",
       "repository": "ilhamraduanbis-source/toyol-digital",
       "created_at": "2026-11-08T08:15:43Z",
-      "updated_at": "2026-12-29T13:49:49Z",
+      "updated_at": "2026-12-29T23:39:09Z",
       "payoutMentionUSD": 1000,
       "assignees": [],
       "commentCount": 2,
@@ -850,6 +803,40 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "<!-- toyol-radar-v1 --> # 🧟 Toyol Radar — Medan Pembelajaran & Peluang **Penanda aras kematangan:** mampu melaksanakan kerja berkualiti pada tahap sekitar USD200 atau lebih. Ini BUKAN syarat minimum quest. **Status: CALON TUGASAN, BUKAN PENDAPATAN.** Sumber: [Jobbi](https://jobb"
+    },
+    {
+      "id": 7372043661,
+      "title": "[bounty] Dual product rounds both half-subnormal terms to zero, changing a unit slope to 0",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3377",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-29T23:27:19Z",
+      "updated_at": "2026-12-29T23:33:08Z",
+      "payoutMentionUSD": 10,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 57,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "### Bug description In the Python math engine, a rescaled quadratic has slope 1 at zero, but forward-mode differentiation returns 0. The primal at the multiplication is a normal float. All inputs and outputs are finite. ### Reproduction Lateralus 3.2.0 at 565724f9289abfee8bed4f76"
+    },
+    {
+      "id": 7369570257,
+      "title": "[bounty] timing_report() recurses through completed blocks and can lose the entire report",
+      "html_url": "https://github.com/bad-antics/lateralus-lang/issues/3366",
+      "repository": "bad-antics/lateralus-lang",
+      "created_at": "2026-12-29T21:12:43Z",
+      "updated_at": "2026-12-29T21:31:00Z",
+      "payoutMentionUSD": 10,
+      "assignees": [],
+      "commentCount": 0,
+      "labels": [],
+      "score": 57,
+      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Submitting this reproducer for the [$10 bug report bounty](https://github.com/bad-antics/lateralus-lang/blob/main/BOUNTIES.md) as @namhie. Codex prepared and tested this report with the account owner's authorization. Please confirm eligibility and how to record an issue-only subm"
     },
     {
       "id": 6261436997,
@@ -870,40 +857,6 @@
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/20 ### 漏洞描述 / Description [Bounty $750] feat(validator): support custom step_size in verify_sequence_gap ### Feature Overview Allow passing `step_size: int = 1` to `verify"
-    },
-    {
-      "id": 7331487041,
-      "title": "[$50 bounty] Kamra + Tongxin: extend a guest card for a stay",
-      "html_url": "https://github.com/yuzzihe/tongxin-hotel-lock-integration/issues/6",
-      "repository": "yuzzihe/tongxin-hotel-lock-integration",
-      "created_at": "2026-12-28T12:01:43Z",
-      "updated_at": "2026-12-29T13:29:23Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 34,
-      "labels": [],
-      "score": 56,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## Fixed reward: USD 50 We invite proposals for a guest-card renewal connector for Kamra PMS and the Tongxin / Zhikong Haofang card service. This is a separate task from the ongoing $100 first-card issuance task #3. One accepted delivery and one $50 reward; GitHub does not hold o"
-    },
-    {
-      "id": 7331487438,
-      "title": "[$80 bounty] Kamra + Tongxin: checkout and card return integration",
-      "html_url": "https://github.com/yuzzihe/tongxin-hotel-lock-integration/issues/7",
-      "repository": "yuzzihe/tongxin-hotel-lock-integration",
-      "created_at": "2026-12-28T12:01:44Z",
-      "updated_at": "2026-12-29T12:04:05Z",
-      "payoutMentionUSD": 100,
-      "assignees": [],
-      "commentCount": 31,
-      "labels": [],
-      "score": 56,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
-      "requiresHumanVerification": true,
-      "source": "Public GitHub issue",
-      "excerpt": "## Fixed reward: USD 80 We invite proposals for checkout/card-return integration between Kamra PMS and Tongxin / Zhikong Haofang. This is separate from the ongoing $100 first-card task #3 and from the renewal task. One accepted delivery and one $80 reward; GitHub does not hold or"
     },
     {
       "id": 5274853778,
@@ -1166,24 +1119,59 @@
       "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/WholeTroutMedia/protocol-conformance-relay/issues/2 ### 漏洞描述 / Description [Bounty $600 USDC] PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption (drain_horizon_table_f52) > **Automated CI Reg"
     },
     {
-      "id": 6229025565,
-      "title": "[Bounty] [Escrowed $600 USDC] 20-Vector Conformance Suite: PagedAttention KV-Cache Block ",
-      "html_url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4206",
-      "repository": "zhangjiayang6835-cyber/bounty-plaza",
-      "created_at": "2026-11-05T18:17:53Z",
-      "updated_at": "2026-11-16T03:32:08Z",
-      "payoutMentionUSD": 600,
+      "id": 7362025046,
+      "title": "[Bounty] PO-GP-03: Catalog snapshot provenance manifest (0.25 SOL equivalent)",
+      "html_url": "https://github.com/Solizardking/Crust/issues/1128",
+      "repository": "Solizardking/Crust",
+      "created_at": "2026-12-29T15:16:16Z",
+      "updated_at": "2026-12-29T23:36:10Z",
+      "payoutMentionUSD": null,
       "assignees": [],
-      "commentCount": 3,
+      "commentCount": 23,
       "labels": [
-        "bounty",
-        "real"
+        "help wanted"
       ],
-      "score": 56,
-      "status": "POTENTIAL PAYOUT — UNVERIFIED",
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
       "requiresHumanVerification": true,
       "source": "Public GitHub issue",
-      "excerpt": "### 赏金平台 / Platform GitHub ### 原始链接 / Source URL https://github.com/WholeTroutMedia/agent-conformance-quarantine/issues/2 ### 漏洞描述 / Description [Escrowed $600 USDC] 20-Vector Conformance Suite: PagedAttention KV-Cache Block Desync on Prefix-Aware Chunked Preemption > **Automated"
+      "excerpt": "Wave A, Percolator Oracle; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Reconcile existing M8 public metadata receipt digests"
+    },
+    {
+      "id": 7361788788,
+      "title": "[Bounty] COMP-EVID-01: independent compiler-pin and receipt provenance review (0.25 SOL)",
+      "html_url": "https://github.com/Solizardking/Crust/issues/1118",
+      "repository": "Solizardking/Crust",
+      "created_at": "2026-12-29T15:05:35Z",
+      "updated_at": "2026-12-29T23:30:19Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 22,
+      "labels": [],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Owner-approved 0.25 SOL research commitment, unpaid and not escrowed. Conditional next-track candidate: @truckmanacompany-stack once STK-01 formal ledger closure is complete and eligibility is verified. Do not start until explicit activation. One active assignment per contributor"
+    },
+    {
+      "id": 7362026387,
+      "title": "[Bounty] IMP-GP-02: Evidence export format (0.25 SOL equivalent)",
+      "html_url": "https://github.com/Solizardking/Crust/issues/1132",
+      "repository": "Solizardking/Crust",
+      "created_at": "2026-12-29T15:16:20Z",
+      "updated_at": "2026-12-29T23:30:18Z",
+      "payoutMentionUSD": null,
+      "assignees": [],
+      "commentCount": 23,
+      "labels": [
+        "help wanted"
+      ],
+      "score": 55,
+      "status": "VERIFY REWARD AND ELIGIBILITY",
+      "requiresHumanVerification": true,
+      "source": "Public GitHub issue",
+      "excerpt": "Wave A, Imperial Bot; master #1120. Owner-approved 0.25 SOL equivalent, unpaid, not escrowed. Open unassigned; do not begin until explicit individual activation after the ledger PR merges. Deadline January 6, 2027. Scope: Design a deterministic offline export for fictional catalo"
     }
   ],
   "disclaimer": "No verified payouts or earnings; these are public issue candidates. Manually confirm funding, assignment, eligibility, security and payment terms. Never pay to join, disclose secrets or begin work without terms."
